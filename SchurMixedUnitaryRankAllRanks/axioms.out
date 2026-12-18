@@ -1,0 +1,526 @@
+@SchurMixedUnitaryRankAllRanks.hadamard : {n : ℕ} →
+  Matrix (Fin n) (Fin n) ℂ → Matrix (Fin n) (Fin n) ℂ → Matrix (Fin n) (Fin n) ℂ
+'SchurMixedUnitaryRankAllRanks.hadamard' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix : {n : ℕ} → Matrix (Fin n) (Fin n) ℂ → Prop
+'SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp : {n : ℕ} → Matrix (Fin n) (Fin n) ℂ → ℕ → Prop
+'SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.HasToroidalDecomp : {n : ℕ} → Matrix (Fin n) (Fin n) ℂ → ℕ → Prop
+'SchurMixedUnitaryRankAllRanks.HasToroidalDecomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank : {n : ℕ} → Matrix (Fin n) (Fin n) ℂ → ℕ → Prop
+'SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3 : ℂ
+'SchurMixedUnitaryRankAllRanks.zeta3' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.seedChirp : Fin 2 → Fin 3 → Fin 3 → ℂ
+'SchurMixedUnitaryRankAllRanks.seedChirp' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftParam : (r : ℕ) → Fin (r - 3) → ℝ
+'SchurMixedUnitaryRankAllRanks.liftParam' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedFrame : (r : ℕ) → Matrix (Fin r) (Fin (2 * r)) ℂ
+'SchurMixedUnitaryRankAllRanks.liftedFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftShift : (r : ℕ) → Fin 2 → Fin 3 → Fin (r - 3) → ℂ
+'SchurMixedUnitaryRankAllRanks.liftShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftOffset : (r : ℕ) → Fin 2 → Fin 3 → Fin (r - 3) → ℂ
+'SchurMixedUnitaryRankAllRanks.liftOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedPreimage : (r : ℕ) → Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → Fin r → ℂ
+'SchurMixedUnitaryRankAllRanks.liftedPreimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedAtomVec : (r : ℕ) → Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → Fin (2 * r) → ℂ
+'SchurMixedUnitaryRankAllRanks.liftedAtomVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedAtomMat : (r : ℕ) →
+  Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → Matrix (Fin (2 * r)) (Fin (2 * r)) ℂ
+'SchurMixedUnitaryRankAllRanks.liftedAtomMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedChannelMatrix : (r : ℕ) →
+  (Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ) → Matrix (Fin (2 * r)) (Fin (2 * r)) ℂ
+'SchurMixedUnitaryRankAllRanks.liftedChannelMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.r4WitnessWeights : Fin 2 × Fin 3 × (Fin (4 - 3) → Bool) → ℝ
+'SchurMixedUnitaryRankAllRanks.r4WitnessWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.mul_star_self_eq_normSq : ∀ (z : ℂ), z * star z = ↑(Complex.normSq z)
+'SchurMixedUnitaryRankAllRanks.mul_star_self_eq_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.star_mul_self_eq_normSq : ∀ (z : ℂ), star z * z = ↑(Complex.normSq z)
+'SchurMixedUnitaryRankAllRanks.star_mul_self_eq_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.mul_star_re : ∀ (z : ℂ), (z * star z).re = Complex.normSq z
+'SchurMixedUnitaryRankAllRanks.mul_star_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.mul_star_eq_one_of_norm_eq_one : ∀ {z : ℂ}, ‖z‖ = 1 → z * star z = 1
+'SchurMixedUnitaryRankAllRanks.mul_star_eq_one_of_norm_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SchurMixedUnitaryRankAllRanks.star_mul_eq_one_of_norm_eq_one : ∀ {z : ℂ}, ‖z‖ = 1 → star z * z = 1
+'SchurMixedUnitaryRankAllRanks.star_mul_eq_one_of_norm_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SchurMixedUnitaryRankAllRanks.norm_eq_one_of_mul_star_eq_one : ∀ {z : ℂ}, z * star z = 1 → ‖z‖ = 1
+'SchurMixedUnitaryRankAllRanks.norm_eq_one_of_mul_star_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.norm_eq_one_iff_normSq_eq_one : ∀ (z : ℂ), ‖z‖ = 1 ↔ Complex.normSq z = 1
+'SchurMixedUnitaryRankAllRanks.norm_eq_one_iff_normSq_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.real_smul_matrix_eq_complex_smul : ∀ {m n : ℕ} (r : ℝ) (M : Matrix (Fin m) (Fin n) ℂ),
+  r • M = ↑r • M
+'SchurMixedUnitaryRankAllRanks.real_smul_matrix_eq_complex_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal : ∀ {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ),
+  SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix B →
+    ∀ (N : ℕ),
+      SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp B N ↔ SchurMixedUnitaryRankAllRanks.HasToroidalDecomp B N
+'SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SchurMixedUnitaryRankAllRanks.isCorrelationMatrix_of_toroidal : ∀ {n N : ℕ} (w : Fin N → ℝ) (x : Fin N → Fin n → ℂ),
+  (∀ (a : Fin N), 0 ≤ w a) →
+    ∑ a, w a = 1 →
+      (∀ (a : Fin N) (i : Fin n), ‖x a i‖ = 1) →
+        SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix (∑ a, ↑(w a) • Matrix.vecMulVec (x a) (star (x a)))
+'SchurMixedUnitaryRankAllRanks.isCorrelationMatrix_of_toroidal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@SchurMixedUnitaryRankAllRanks.caratheodory_toroidal : ∀ {n K : ℕ},
+  0 < n →
+    ∀ (S : Submodule ℝ (Matrix (Fin n) (Fin n) ℂ)),
+      Module.finrank ℝ ↥S ≤ K →
+        ∀ {M : ℕ} (w : Fin M → ℝ) (x : Fin M → Fin n → ℂ),
+          (∀ (a : Fin M), 0 < w a) →
+            ∑ a, w a = 1 →
+              (∀ (a : Fin M) (i : Fin n), ‖x a i‖ = 1) →
+                (∀ (a : Fin M), Matrix.vecMulVec (x a) (star (x a)) ∈ S) →
+                  ∃ N ≤ K,
+                    SchurMixedUnitaryRankAllRanks.HasToroidalDecomp (∑ a, ↑(w a) • Matrix.vecMulVec (x a) (star (x a)))
+                      N
+'SchurMixedUnitaryRankAllRanks.caratheodory_toroidal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.exists_rat_pos_sum_lt_avoid_hyperplanes : ∀ {D : ℕ},
+  0 < D →
+    ∀ (L : List ((Fin D → ℝ) × ℝ)),
+      (∀ p ∈ L, ∃ k, p.1 k ≠ 0) → ∃ q, (∀ (k : Fin D), 0 < q k) ∧ ∑ k, q k < 1 ∧ ∀ p ∈ L, ∑ k, p.1 k * ↑(q k) ≠ p.2
+'SchurMixedUnitaryRankAllRanks.exists_rat_pos_sum_lt_avoid_hyperplanes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3_eq_exp_ofReal_mul_I : SchurMixedUnitaryRankAllRanks.zeta3 =
+  Complex.exp (↑(2 * Real.pi / 3) * Complex.I)
+'SchurMixedUnitaryRankAllRanks.zeta3_eq_exp_ofReal_mul_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3_norm : ‖SchurMixedUnitaryRankAllRanks.zeta3‖ = 1
+'SchurMixedUnitaryRankAllRanks.zeta3_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3_ne_zero : SchurMixedUnitaryRankAllRanks.zeta3 ≠ 0
+'SchurMixedUnitaryRankAllRanks.zeta3_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3_pow_three : SchurMixedUnitaryRankAllRanks.zeta3 ^ 3 = 1
+'SchurMixedUnitaryRankAllRanks.zeta3_pow_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3_ne_one : SchurMixedUnitaryRankAllRanks.zeta3 ≠ 1
+'SchurMixedUnitaryRankAllRanks.zeta3_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3_sum_zero : 1 + SchurMixedUnitaryRankAllRanks.zeta3 +
+    SchurMixedUnitaryRankAllRanks.zeta3 ^ 2 =
+  0
+'SchurMixedUnitaryRankAllRanks.zeta3_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.star_zeta3 : star SchurMixedUnitaryRankAllRanks.zeta3 =
+  SchurMixedUnitaryRankAllRanks.zeta3 ^ 2
+'SchurMixedUnitaryRankAllRanks.star_zeta3' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.star_zeta3_sq : star (SchurMixedUnitaryRankAllRanks.zeta3 ^ 2) =
+  SchurMixedUnitaryRankAllRanks.zeta3
+'SchurMixedUnitaryRankAllRanks.star_zeta3_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3_re : SchurMixedUnitaryRankAllRanks.zeta3.re = -(1 / 2)
+'SchurMixedUnitaryRankAllRanks.zeta3_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3_im : SchurMixedUnitaryRankAllRanks.zeta3.im = √3 / 2
+'SchurMixedUnitaryRankAllRanks.zeta3_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3_im_pos : 0 < SchurMixedUnitaryRankAllRanks.zeta3.im
+'SchurMixedUnitaryRankAllRanks.zeta3_im_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3_sq_ne_one : SchurMixedUnitaryRankAllRanks.zeta3 ^ 2 ≠ 1
+'SchurMixedUnitaryRankAllRanks.zeta3_sq_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.zeta3_ne_sq : SchurMixedUnitaryRankAllRanks.zeta3 ≠
+  SchurMixedUnitaryRankAllRanks.zeta3 ^ 2
+'SchurMixedUnitaryRankAllRanks.zeta3_ne_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.eq_one_or_zeta3_of_cube_eq_one : ∀ {u : ℂ},
+  u ^ 3 = 1 → u = 1 ∨ u = SchurMixedUnitaryRankAllRanks.zeta3 ∨ u = SchurMixedUnitaryRankAllRanks.zeta3 ^ 2
+'SchurMixedUnitaryRankAllRanks.eq_one_or_zeta3_of_cube_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.seedChirp_norm : ∀ (t : Fin 2) (j i : Fin 3),
+  ‖SchurMixedUnitaryRankAllRanks.seedChirp t j i‖ = 1
+'SchurMixedUnitaryRankAllRanks.seedChirp_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.seedChirp_zero : ∀ (t : Fin 2) (j : Fin 3),
+  SchurMixedUnitaryRankAllRanks.seedChirp t j 0 = 1
+'SchurMixedUnitaryRankAllRanks.seedChirp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.seedChirp_vals : (SchurMixedUnitaryRankAllRanks.seedChirp 0 0 1 =
+      SchurMixedUnitaryRankAllRanks.zeta3 ∧
+    SchurMixedUnitaryRankAllRanks.seedChirp 0 0 2 = SchurMixedUnitaryRankAllRanks.zeta3) ∧
+  (SchurMixedUnitaryRankAllRanks.seedChirp 0 1 1 = SchurMixedUnitaryRankAllRanks.zeta3 ^ 2 ∧
+      SchurMixedUnitaryRankAllRanks.seedChirp 0 1 2 = 1) ∧
+    (SchurMixedUnitaryRankAllRanks.seedChirp 0 2 1 = 1 ∧
+        SchurMixedUnitaryRankAllRanks.seedChirp 0 2 2 = SchurMixedUnitaryRankAllRanks.zeta3 ^ 2) ∧
+      (SchurMixedUnitaryRankAllRanks.seedChirp 1 0 1 = SchurMixedUnitaryRankAllRanks.zeta3 ^ 2 ∧
+          SchurMixedUnitaryRankAllRanks.seedChirp 1 0 2 = SchurMixedUnitaryRankAllRanks.zeta3 ^ 2) ∧
+        (SchurMixedUnitaryRankAllRanks.seedChirp 1 1 1 = 1 ∧
+            SchurMixedUnitaryRankAllRanks.seedChirp 1 1 2 = SchurMixedUnitaryRankAllRanks.zeta3) ∧
+          SchurMixedUnitaryRankAllRanks.seedChirp 1 2 1 = SchurMixedUnitaryRankAllRanks.zeta3 ∧
+            SchurMixedUnitaryRankAllRanks.seedChirp 1 2 2 = 1
+'SchurMixedUnitaryRankAllRanks.seedChirp_vals' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.dft3Adj : (Fin 3 → ℂ) → Fin 3 → ℂ
+'SchurMixedUnitaryRankAllRanks.dft3Adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.dft3Adj_mul_star_eq : ∀ (z : Fin 3 → ℂ),
+  (∀ (i : Fin 3), ‖z i‖ = 1) →
+    ∀ (k : Fin 3),
+      SchurMixedUnitaryRankAllRanks.dft3Adj z k * star (SchurMixedUnitaryRankAllRanks.dft3Adj z k) =
+        1 +
+          3⁻¹ *
+            (SchurMixedUnitaryRankAllRanks.zeta3 ^ ↑k * (z 0 * star (z 1) + z 1 * star (z 2) + z 2 * star (z 0)) +
+              star (SchurMixedUnitaryRankAllRanks.zeta3 ^ ↑k) *
+                (star (z 0) * z 1 + star (z 1) * z 2 + star (z 2) * z 0))
+'SchurMixedUnitaryRankAllRanks.dft3Adj_mul_star_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.seedChirp_cyclic_sum_zero : ∀ (t : Fin 2) (j : Fin 3),
+  SchurMixedUnitaryRankAllRanks.seedChirp t j 0 * star (SchurMixedUnitaryRankAllRanks.seedChirp t j 1) +
+        SchurMixedUnitaryRankAllRanks.seedChirp t j 1 * star (SchurMixedUnitaryRankAllRanks.seedChirp t j 2) +
+      SchurMixedUnitaryRankAllRanks.seedChirp t j 2 * star (SchurMixedUnitaryRankAllRanks.seedChirp t j 0) =
+    0
+'SchurMixedUnitaryRankAllRanks.seedChirp_cyclic_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.seedChirp_fourier_norm : ∀ (t : Fin 2) (j k : Fin 3),
+  ‖SchurMixedUnitaryRankAllRanks.dft3Adj (SchurMixedUnitaryRankAllRanks.seedChirp t j) k‖ = 1
+'SchurMixedUnitaryRankAllRanks.seedChirp_fourier_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.cyclic3_root_classification : ∀ {u0 u1 u2 : ℂ},
+  u0 + u1 + u2 = 0 →
+    u0 * u1 + u1 * u2 + u2 * u0 = 0 →
+      u0 * u1 * u2 = 1 →
+        (u0 = 1 ∨ u0 = SchurMixedUnitaryRankAllRanks.zeta3 ∨ u0 = SchurMixedUnitaryRankAllRanks.zeta3 ^ 2) ∧
+          (u1 = 1 ∨ u1 = SchurMixedUnitaryRankAllRanks.zeta3 ∨ u1 = SchurMixedUnitaryRankAllRanks.zeta3 ^ 2) ∧
+            (u2 = 1 ∨ u2 = SchurMixedUnitaryRankAllRanks.zeta3 ∨ u2 = SchurMixedUnitaryRankAllRanks.zeta3 ^ 2) ∧
+              u0 ≠ u1 ∧ u1 ≠ u2 ∧ u0 ≠ u2
+'SchurMixedUnitaryRankAllRanks.cyclic3_root_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.p3_biunimodular_classification : ∀ (z : Fin 3 → ℂ),
+  z 0 = 1 →
+    (∀ (i : Fin 3), ‖z i‖ = 1) →
+      (∀ (k : Fin 3), ‖SchurMixedUnitaryRankAllRanks.dft3Adj z k‖ = 1) →
+        ∃ t j, z = SchurMixedUnitaryRankAllRanks.seedChirp t j
+'SchurMixedUnitaryRankAllRanks.p3_biunimodular_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.seedChirp_injective : Function.Injective fun p =>
+  SchurMixedUnitaryRankAllRanks.seedChirp p.1 p.2
+'SchurMixedUnitaryRankAllRanks.seedChirp_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.sum_seedChirp_outer : ∀ (t : Fin 2),
+  ∑ j,
+      Matrix.vecMulVec (SchurMixedUnitaryRankAllRanks.seedChirp t j)
+        (star (SchurMixedUnitaryRankAllRanks.seedChirp t j)) =
+    3 • 1
+'SchurMixedUnitaryRankAllRanks.sum_seedChirp_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.seedSpan5 : Submodule ℝ (Matrix (Fin 3) (Fin 3) ℂ)
+'SchurMixedUnitaryRankAllRanks.seedSpan5' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.mem_seedSpan5_props : ∀ {M : Matrix (Fin 3) (Fin 3) ℂ},
+  M ∈ SchurMixedUnitaryRankAllRanks.seedSpan5 →
+    M.conjTranspose = M ∧ M 0 0 = M 1 1 ∧ M 1 1 = M 2 2 ∧ (M 0 0).im = 0 ∧ M 0 1 + M 1 2 + M 2 0 = 0
+'SchurMixedUnitaryRankAllRanks.mem_seedSpan5_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.seedIdx5 : Fin 5 → Fin 2 × Fin 3
+'SchurMixedUnitaryRankAllRanks.seedIdx5' depends on axioms: [propext]
+SchurMixedUnitaryRankAllRanks.seedSpan5_five_linearIndependent : LinearIndependent ℝ fun k =>
+  Matrix.vecMulVec
+    (SchurMixedUnitaryRankAllRanks.seedChirp (SchurMixedUnitaryRankAllRanks.seedIdx5 k).1
+      (SchurMixedUnitaryRankAllRanks.seedIdx5 k).2)
+    (star
+      (SchurMixedUnitaryRankAllRanks.seedChirp (SchurMixedUnitaryRankAllRanks.seedIdx5 k).1
+        (SchurMixedUnitaryRankAllRanks.seedIdx5 k).2))
+'SchurMixedUnitaryRankAllRanks.seedSpan5_five_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.finrank_seedSpan5 : Module.finrank ℝ ↥SchurMixedUnitaryRankAllRanks.seedSpan5 = 5
+'SchurMixedUnitaryRankAllRanks.finrank_seedSpan5' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.seedSpan5_mulVec_a_injective : ∀ {t : ℝ},
+  0 < t →
+    t < 1 →
+      ∀ {M : Matrix (Fin 3) (Fin 3) ℂ}, M ∈ SchurMixedUnitaryRankAllRanks.seedSpan5 → M.mulVec ![1, ↑t, 0] = 0 → M = 0
+'SchurMixedUnitaryRankAllRanks.seedSpan5_mulVec_a_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftParam_pos : ∀ (r : ℕ),
+  3 ≤ r → ∀ (k : Fin (r - 3)), 0 < SchurMixedUnitaryRankAllRanks.liftParam r k
+'SchurMixedUnitaryRankAllRanks.liftParam_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftParam_lt_one : ∀ (r : ℕ),
+  3 ≤ r → ∀ (k : Fin (r - 3)), SchurMixedUnitaryRankAllRanks.liftParam r k < 1
+'SchurMixedUnitaryRankAllRanks.liftParam_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.liftParam_lt_of_lt : ∀ {r : ℕ},
+  3 ≤ r →
+    ∀ {j k : Fin (r - 3)},
+      j < k → SchurMixedUnitaryRankAllRanks.liftParam r j < SchurMixedUnitaryRankAllRanks.liftParam r k
+'SchurMixedUnitaryRankAllRanks.liftParam_lt_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftShift_norm_bounds : ∀ (r : ℕ),
+  3 ≤ r →
+    ∀ (t : Fin 2) (j : Fin 3) (k : Fin (r - 3)),
+      1 - SchurMixedUnitaryRankAllRanks.liftParam r k ≤ ‖SchurMixedUnitaryRankAllRanks.liftShift r t j k‖ ∧
+        ‖SchurMixedUnitaryRankAllRanks.liftShift r t j k‖ ≤ 1 + SchurMixedUnitaryRankAllRanks.liftParam r k
+'SchurMixedUnitaryRankAllRanks.liftShift_norm_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftShift_normSq_pos : ∀ (r : ℕ),
+  3 ≤ r →
+    ∀ (t : Fin 2) (j : Fin 3) (k : Fin (r - 3)), 0 < Complex.normSq (SchurMixedUnitaryRankAllRanks.liftShift r t j k)
+'SchurMixedUnitaryRankAllRanks.liftShift_normSq_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftShift_normSq_lt_four : ∀ (r : ℕ),
+  3 ≤ r →
+    ∀ (t : Fin 2) (j : Fin 3) (k : Fin (r - 3)), Complex.normSq (SchurMixedUnitaryRankAllRanks.liftShift r t j k) < 4
+'SchurMixedUnitaryRankAllRanks.liftShift_normSq_lt_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftShift_ne_zero : ∀ (r : ℕ),
+  3 ≤ r → ∀ (t : Fin 2) (j : Fin 3) (k : Fin (r - 3)), SchurMixedUnitaryRankAllRanks.liftShift r t j k ≠ 0
+'SchurMixedUnitaryRankAllRanks.liftShift_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftRad : (r : ℕ) → Fin 2 → Fin 3 → Fin (r - 3) → ℝ
+'SchurMixedUnitaryRankAllRanks.liftRad' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.liftRad_sq_inner_pos : ∀ {L : ℂ},
+  0 < Complex.normSq L → Complex.normSq L < 4 → 0 < (Complex.normSq L)⁻¹ - 1 / 4
+'SchurMixedUnitaryRankAllRanks.liftRad_sq_inner_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftRad_pos : ∀ (r : ℕ),
+  3 ≤ r → ∀ (t : Fin 2) (j : Fin 3) (k : Fin (r - 3)), 0 < SchurMixedUnitaryRankAllRanks.liftRad r t j k
+'SchurMixedUnitaryRankAllRanks.liftRad_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftOffset_ne_zero : ∀ (r : ℕ),
+  3 ≤ r → ∀ (t : Fin 2) (j : Fin 3) (k : Fin (r - 3)), SchurMixedUnitaryRankAllRanks.liftOffset r t j k ≠ 0
+'SchurMixedUnitaryRankAllRanks.liftOffset_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.unit_circle_sol_norm : ∀ {L : ℂ},
+  0 < Complex.normSq L →
+    Complex.normSq L < 4 →
+      ∀ (b : Bool),
+        have rad := √((Complex.normSq L)⁻¹ - 1 / 4);
+        have y := -(L / 2) + (if b = true then 1 else -1) * (Complex.I * L * ↑rad);
+        ‖y‖ = 1 ∧ ‖y + L‖ = 1
+'SchurMixedUnitaryRankAllRanks.unit_circle_sol_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.unit_circle_intersection_eq : ∀ {L y : ℂ},
+  0 < Complex.normSq L →
+    Complex.normSq L < 4 →
+      ‖y‖ = 1 →
+        ‖y + L‖ = 1 →
+          ∃ b, y = -(L / 2) + (if b = true then 1 else -1) * (Complex.I * L * ↑√((Complex.normSq L)⁻¹ - 1 / 4))
+'SchurMixedUnitaryRankAllRanks.unit_circle_intersection_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedFrame_topLeft : ∀ (r : ℕ) (i j : Fin r),
+  SchurMixedUnitaryRankAllRanks.liftedFrame r i ⟨↑j, ⋯⟩ = if i = j then 1 else 0
+'SchurMixedUnitaryRankAllRanks.liftedFrame_topLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lt_r : ∀ (r : ℕ) (v : Fin r → ℂ) (μ : Fin (2 * r)) (hμ : ↑μ < r),
+  (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec v μ = v ⟨↑μ, hμ⟩
+'SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lt_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_fourier : ∀ (r : ℕ) (hr : 3 ≤ r) (v : Fin r → ℂ) (k : Fin 3),
+  (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec v ⟨r + ↑k, ⋯⟩ =
+    SchurMixedUnitaryRankAllRanks.dft3Adj (fun i => v ⟨↑i, ⋯⟩) k
+'SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lift : ∀ (r : ℕ) (hr : 3 ≤ r) (v : Fin r → ℂ) (k : Fin (r - 3)),
+  (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec v ⟨r + 3 + ↑k, ⋯⟩ =
+    v ⟨0, ⋯⟩ + ↑(SchurMixedUnitaryRankAllRanks.liftParam r k) * v ⟨1, ⋯⟩ + v ⟨3 + ↑k, ⋯⟩
+'SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedPreimage_lt_three : ∀ (r : ℕ) (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) (i : Fin r)
+  (hi : ↑i < 3),
+  SchurMixedUnitaryRankAllRanks.liftedPreimage r s i = SchurMixedUnitaryRankAllRanks.seedChirp s.1 s.2.1 ⟨↑i, hi⟩
+'SchurMixedUnitaryRankAllRanks.liftedPreimage_lt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedPreimage_ge_three : ∀ (r : ℕ) (hr : 3 ≤ r)
+  (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) (k : Fin (r - 3)),
+  SchurMixedUnitaryRankAllRanks.liftedPreimage r s ⟨3 + ↑k, ⋯⟩ =
+    -(SchurMixedUnitaryRankAllRanks.liftShift r s.1 s.2.1 k / 2) +
+      (if s.2.2 k = true then 1 else -1) * SchurMixedUnitaryRankAllRanks.liftOffset r s.1 s.2.1 k
+'SchurMixedUnitaryRankAllRanks.liftedPreimage_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedPreimage_zero : ∀ (r : ℕ) (hr : 3 ≤ r) (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)),
+  SchurMixedUnitaryRankAllRanks.liftedPreimage r s ⟨0, ⋯⟩ = 1
+'SchurMixedUnitaryRankAllRanks.liftedPreimage_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedAtomVec_unimodular : ∀ (r : ℕ),
+  3 ≤ r →
+    ∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) (μ : Fin (2 * r)),
+      ‖SchurMixedUnitaryRankAllRanks.liftedAtomVec r s μ‖ = 1
+'SchurMixedUnitaryRankAllRanks.liftedAtomVec_unimodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive : ∀ (r : ℕ),
+  3 ≤ r →
+    (∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) (μ : Fin (2 * r)),
+        ‖SchurMixedUnitaryRankAllRanks.liftedAtomVec r s μ‖ = 1) ∧
+      Function.Injective (SchurMixedUnitaryRankAllRanks.liftedAtomMat r) ∧
+        ∀ (x : Fin (2 * r) → ℂ) (v : Fin r → ℂ),
+          (∀ (μ : Fin (2 * r)), ‖x μ‖ = 1) →
+            x = (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec v →
+              ∃ s, Matrix.vecMulVec x (star x) = SchurMixedUnitaryRankAllRanks.liftedAtomMat r s
+'SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedFrame_conj_vecMulVec : ∀ (r : ℕ) (c : Fin r → ℂ),
+  (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose * Matrix.vecMulVec c (star c) *
+      SchurMixedUnitaryRankAllRanks.liftedFrame r =
+    Matrix.vecMulVec ((SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec c)
+      (star ((SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec c))
+'SchurMixedUnitaryRankAllRanks.liftedFrame_conj_vecMulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedYMat : (r : ℕ) → Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → Matrix (Fin r) (Fin r) ℂ
+'SchurMixedUnitaryRankAllRanks.liftedYMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedAtomMat_eq_frame_conj : ∀ (r : ℕ) (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)),
+  SchurMixedUnitaryRankAllRanks.liftedAtomMat r s =
+    (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose * SchurMixedUnitaryRankAllRanks.liftedYMat r s *
+      SchurMixedUnitaryRankAllRanks.liftedFrame r
+'SchurMixedUnitaryRankAllRanks.liftedAtomMat_eq_frame_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedFrame_conj_topLeft : ∀ (r : ℕ) (Y : Matrix (Fin r) (Fin r) ℂ) (a b : Fin r),
+  ((SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose * Y * SchurMixedUnitaryRankAllRanks.liftedFrame r)
+      ⟨↑a, ⋯⟩ ⟨↑b, ⋯⟩ =
+    Y a b
+'SchurMixedUnitaryRankAllRanks.liftedFrame_conj_topLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedFrameConjLin : (r : ℕ) →
+  Matrix (Fin r) (Fin r) ℂ →ₗ[ℝ] Matrix (Fin (2 * r)) (Fin (2 * r)) ℂ
+'SchurMixedUnitaryRankAllRanks.liftedFrameConjLin' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedFrameConjLin_injective : ∀ (r : ℕ),
+  Function.Injective ⇑(SchurMixedUnitaryRankAllRanks.liftedFrameConjLin r)
+'SchurMixedUnitaryRankAllRanks.liftedFrameConjLin_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.hermSubmodule : (r : ℕ) → Submodule ℝ (Matrix (Fin r) (Fin r) ℂ)
+'SchurMixedUnitaryRankAllRanks.hermSubmodule' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.hermEquiv : (r : ℕ) →
+  ↥(SchurMixedUnitaryRankAllRanks.hermSubmodule r) ≃ₗ[ℝ] Fin r × Fin r → ℝ
+'SchurMixedUnitaryRankAllRanks.hermEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.finrank_hermSubmodule : ∀ (r : ℕ),
+  Module.finrank ℝ ↥(SchurMixedUnitaryRankAllRanks.hermSubmodule r) = r * r
+'SchurMixedUnitaryRankAllRanks.finrank_hermSubmodule' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.rowProj : (r : ℕ) → Fin (2 * r) → Matrix (Fin r) (Fin r) ℂ
+'SchurMixedUnitaryRankAllRanks.rowProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.rowProj_conjTranspose : ∀ (r : ℕ) (μ : Fin (2 * r)),
+  (SchurMixedUnitaryRankAllRanks.rowProj r μ).conjTranspose = SchurMixedUnitaryRankAllRanks.rowProj r μ
+'SchurMixedUnitaryRankAllRanks.rowProj_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.frameSpanMapC : (r : ℕ) → (Fin (2 * r) → ℂ) →ₗ[ℂ] Matrix (Fin r) (Fin r) ℂ
+'SchurMixedUnitaryRankAllRanks.frameSpanMapC' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.frameSpanMapR : (r : ℕ) →
+  (Fin (2 * r) → ℝ) →ₗ[ℝ] ↥(SchurMixedUnitaryRankAllRanks.hermSubmodule r)
+'SchurMixedUnitaryRankAllRanks.frameSpanMapR' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedKerGenC : (r : ℕ) → Fin (2 * r) → ℂ
+'SchurMixedUnitaryRankAllRanks.liftedKerGenC' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedKerGenR : (r : ℕ) → Fin (2 * r) → ℝ
+'SchurMixedUnitaryRankAllRanks.liftedKerGenR' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedKerGenC_mem_ker : ∀ (r : ℕ),
+  3 ≤ r → SchurMixedUnitaryRankAllRanks.liftedKerGenC r ∈ (SchurMixedUnitaryRankAllRanks.frameSpanMapC r).ker
+'SchurMixedUnitaryRankAllRanks.liftedKerGenC_mem_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.mem_ker_frameSpanMapC_iff : ∀ (r : ℕ),
+  3 ≤ r →
+    ∀ (c : Fin (2 * r) → ℂ),
+      c ∈ (SchurMixedUnitaryRankAllRanks.frameSpanMapC r).ker ↔
+        ∃ α, c = α • SchurMixedUnitaryRankAllRanks.liftedKerGenC r
+'SchurMixedUnitaryRankAllRanks.mem_ker_frameSpanMapC_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.finrank_ker_frameSpanMapC : ∀ (r : ℕ),
+  3 ≤ r → Module.finrank ℂ ↥(SchurMixedUnitaryRankAllRanks.frameSpanMapC r).ker = 1
+'SchurMixedUnitaryRankAllRanks.finrank_ker_frameSpanMapC' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.finrank_range_frameSpanMapC : ∀ (r : ℕ),
+  3 ≤ r → Module.finrank ℂ ↥(SchurMixedUnitaryRankAllRanks.frameSpanMapC r).range = 2 * r - 1
+'SchurMixedUnitaryRankAllRanks.finrank_range_frameSpanMapC' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.finrank_ker_frameSpanMapR : ∀ (r : ℕ),
+  3 ≤ r → Module.finrank ℝ ↥(SchurMixedUnitaryRankAllRanks.frameSpanMapR r).ker = 1
+'SchurMixedUnitaryRankAllRanks.finrank_ker_frameSpanMapR' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.finrank_range_frameSpanMapR : ∀ (r : ℕ),
+  3 ≤ r → Module.finrank ℝ ↥(SchurMixedUnitaryRankAllRanks.frameSpanMapR r).range = 2 * r - 1
+'SchurMixedUnitaryRankAllRanks.finrank_range_frameSpanMapR' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.diagEvalMap : (r : ℕ) →
+  ↥(SchurMixedUnitaryRankAllRanks.hermSubmodule r) →ₗ[ℝ] Fin (2 * r) → ℝ
+'SchurMixedUnitaryRankAllRanks.diagEvalMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.ker_diagEval_comp_frameSpanR : ∀ (r : ℕ),
+  (SchurMixedUnitaryRankAllRanks.diagEvalMap r ∘ₗ SchurMixedUnitaryRankAllRanks.frameSpanMapR r).ker =
+    (SchurMixedUnitaryRankAllRanks.frameSpanMapR r).ker
+'SchurMixedUnitaryRankAllRanks.ker_diagEval_comp_frameSpanR' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.diffFromZeroMap : (r : ℕ) → 3 ≤ r → (Fin (2 * r) → ℝ) →ₗ[ℝ] Fin (2 * r) → ℝ
+'SchurMixedUnitaryRankAllRanks.diffFromZeroMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.diagDiffMap : (r : ℕ) →
+  3 ≤ r → ↥(SchurMixedUnitaryRankAllRanks.hermSubmodule r) →ₗ[ℝ] Fin (2 * r) → ℝ
+'SchurMixedUnitaryRankAllRanks.diagDiffMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.finrank_ker_diagDiffMap_le : ∀ (r : ℕ) (hr : 3 ≤ r),
+  Module.finrank ℝ ↥(SchurMixedUnitaryRankAllRanks.diagDiffMap r hr).ker ≤ (r - 1) ^ 2 + 1
+'SchurMixedUnitaryRankAllRanks.finrank_ker_diagDiffMap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedYSpan : (r : ℕ) → Submodule ℝ (Matrix (Fin r) (Fin r) ℂ)
+'SchurMixedUnitaryRankAllRanks.liftedYSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedYMat_conjTranspose : ∀ (r : ℕ) (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)),
+  (SchurMixedUnitaryRankAllRanks.liftedYMat r s).conjTranspose = SchurMixedUnitaryRankAllRanks.liftedYMat r s
+'SchurMixedUnitaryRankAllRanks.liftedYMat_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.finrank_liftedYSpan_le : ∀ (r : ℕ),
+  3 ≤ r → Module.finrank ℝ ↥(SchurMixedUnitaryRankAllRanks.liftedYSpan r) ≤ (r - 1) ^ 2 + 1
+'SchurMixedUnitaryRankAllRanks.finrank_liftedYSpan_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.seedBlockProj : (r : ℕ) → 3 ≤ r → Matrix (Fin r) (Fin r) ℂ →ₗ[ℝ] Matrix (Fin 3) (Fin 3) ℂ
+'SchurMixedUnitaryRankAllRanks.seedBlockProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.crossBlockProj : (r : ℕ) → 3 ≤ r → Matrix (Fin r) (Fin r) ℂ →ₗ[ℝ] Fin (r - 3) → Fin 3 → ℂ
+'SchurMixedUnitaryRankAllRanks.crossBlockProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.finrank_liftedYSpan_eq : ∀ (r : ℕ),
+  3 ≤ r → Module.finrank ℝ ↥(SchurMixedUnitaryRankAllRanks.liftedYSpan r) = (r - 1) ^ 2 + 1
+'SchurMixedUnitaryRankAllRanks.finrank_liftedYSpan_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq : ∀ (r : ℕ),
+  3 ≤ r →
+    Module.finrank ℝ ↥(Submodule.span ℝ (Set.range fun s => SchurMixedUnitaryRankAllRanks.liftedAtomMat r s)) =
+      (r - 1) ^ 2 + 1
+'SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedYChannel : (r : ℕ) →
+  (Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ) → Matrix (Fin r) (Fin r) ℂ
+'SchurMixedUnitaryRankAllRanks.liftedYChannel' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_eq_frame_conj : ∀ (r : ℕ)
+  (w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ),
+  SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w =
+    (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose * SchurMixedUnitaryRankAllRanks.liftedYChannel r w *
+      SchurMixedUnitaryRankAllRanks.liftedFrame r
+'SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_eq_frame_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedYChannel_conjTranspose : ∀ (r : ℕ) (w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ),
+  (SchurMixedUnitaryRankAllRanks.liftedYChannel r w).conjTranspose = SchurMixedUnitaryRankAllRanks.liftedYChannel r w
+'SchurMixedUnitaryRankAllRanks.liftedYChannel_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedPreimage_orth_zero : ∀ (r : ℕ),
+  3 ≤ r →
+    ∀ (v : Fin r → ℂ),
+      (∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)),
+          ∑ i, star (SchurMixedUnitaryRankAllRanks.liftedPreimage r s i) * v i = 0) →
+        v = 0
+'SchurMixedUnitaryRankAllRanks.liftedPreimage_orth_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedYChannel_mulVec_injective : ∀ (r : ℕ),
+  3 ≤ r →
+    ∀ (w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ),
+      (∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)), 0 < w s) →
+        Function.Injective ⇑(SchurMixedUnitaryRankAllRanks.liftedYChannel r w).mulVecLin
+'SchurMixedUnitaryRankAllRanks.liftedYChannel_mulVec_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_isCorrelation : ∀ (r : ℕ),
+  3 ≤ r →
+    ∀ (w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ),
+      (∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)), 0 ≤ w s) →
+        ∑ s, w s = 1 →
+          SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w)
+'SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_isCorrelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_rank_eq : ∀ (r : ℕ),
+  3 ≤ r →
+    ∀ (w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ),
+      (∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)), 0 < w s) →
+        (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w).rank = r
+'SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_rank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_opSys_rank_eq : ∀ (r : ℕ),
+  3 ≤ r →
+    ∀ (w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ),
+      (∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)), 0 < w s) →
+        (SchurMixedUnitaryRankAllRanks.hadamard (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w)
+              ((SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w).map star)).rank =
+          2 * r - 1
+'SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_opSys_rank_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks : ∀ (r : ℕ),
+  3 ≤ r →
+    ∀ (w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ),
+      (∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)), 0 < w s) →
+        ∑ s, w s = 1 →
+          SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w) ∧
+            (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w).rank = r ∧
+              (SchurMixedUnitaryRankAllRanks.hadamard (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w)
+                    ((SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w).map star)).rank =
+                2 * r - 1
+'SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SchurMixedUnitaryRankAllRanks.toroidal_atom_in_range_liftedFrame : ∀ {r N : ℕ} (Y : Matrix (Fin r) (Fin r) ℂ)
+  (w : Fin N → ℝ) (x : Fin N → Fin (2 * r) → ℂ),
+  (∀ (a : Fin N), 0 < w a) →
+    (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose * Y * SchurMixedUnitaryRankAllRanks.liftedFrame r =
+        ∑ a, ↑(w a) • Matrix.vecMulVec (x a) (star (x a)) →
+      ∀ (a : Fin N), x a = (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec fun z => x a ⟨↑z, ⋯⟩
+'SchurMixedUnitaryRankAllRanks.toroidal_atom_in_range_liftedFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks : ∀ (r : ℕ),
+  3 ≤ r →
+    ∃ w,
+      (∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)), 0 < w s) ∧
+        ∑ s, w s = 1 ∧
+          SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix
+              (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun s => ↑(w s)) ∧
+            (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun s => ↑(w s)).rank = r ∧
+              (SchurMixedUnitaryRankAllRanks.hadamard
+                      (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun s => ↑(w s))
+                      ((SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun s => ↑(w s)).map star)).rank =
+                  2 * r - 1 ∧
+                SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank
+                  (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun s => ↑(w s)) ((r - 1) ^ 2 + 1)
+'SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten : SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix
+    (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights) ∧
+  (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights).rank = 4 ∧
+    (SchurMixedUnitaryRankAllRanks.hadamard
+            (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights)
+            ((SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights).map
+              star)).rank =
+        7 ∧
+      SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank
+        (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights) 10
+'SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten' depends on axioms: [propext, Classical.choice, Quot.sound]

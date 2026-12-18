@@ -1,0 +1,392 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+public import SchurMixedUnitaryRankAllRanks
+
+/-!
+# Verification Entrypoint
+
+Runs `#check` and `#print axioms` on all 16 specification definitions, all 6
+compared theorems, and all 104 supporting public declarations (126 declarations total).
+-/
+
+#check @SchurMixedUnitaryRankAllRanks.hadamard
+#print axioms SchurMixedUnitaryRankAllRanks.hadamard
+
+#check @SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix
+#print axioms SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix
+
+#check @SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp
+#print axioms SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp
+
+#check @SchurMixedUnitaryRankAllRanks.HasToroidalDecomp
+#print axioms SchurMixedUnitaryRankAllRanks.HasToroidalDecomp
+
+#check @SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank
+#print axioms SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3
+
+#check @SchurMixedUnitaryRankAllRanks.seedChirp
+#print axioms SchurMixedUnitaryRankAllRanks.seedChirp
+
+#check @SchurMixedUnitaryRankAllRanks.liftParam
+#print axioms SchurMixedUnitaryRankAllRanks.liftParam
+
+#check @SchurMixedUnitaryRankAllRanks.liftedFrame
+#print axioms SchurMixedUnitaryRankAllRanks.liftedFrame
+
+#check @SchurMixedUnitaryRankAllRanks.liftShift
+#print axioms SchurMixedUnitaryRankAllRanks.liftShift
+
+#check @SchurMixedUnitaryRankAllRanks.liftOffset
+#print axioms SchurMixedUnitaryRankAllRanks.liftOffset
+
+#check @SchurMixedUnitaryRankAllRanks.liftedPreimage
+#print axioms SchurMixedUnitaryRankAllRanks.liftedPreimage
+
+#check @SchurMixedUnitaryRankAllRanks.liftedAtomVec
+#print axioms SchurMixedUnitaryRankAllRanks.liftedAtomVec
+
+#check @SchurMixedUnitaryRankAllRanks.liftedAtomMat
+#print axioms SchurMixedUnitaryRankAllRanks.liftedAtomMat
+
+#check @SchurMixedUnitaryRankAllRanks.liftedChannelMatrix
+#print axioms SchurMixedUnitaryRankAllRanks.liftedChannelMatrix
+
+#check @SchurMixedUnitaryRankAllRanks.r4WitnessWeights
+#print axioms SchurMixedUnitaryRankAllRanks.r4WitnessWeights
+
+#check @SchurMixedUnitaryRankAllRanks.mul_star_self_eq_normSq
+#print axioms SchurMixedUnitaryRankAllRanks.mul_star_self_eq_normSq
+
+#check @SchurMixedUnitaryRankAllRanks.star_mul_self_eq_normSq
+#print axioms SchurMixedUnitaryRankAllRanks.star_mul_self_eq_normSq
+
+#check @SchurMixedUnitaryRankAllRanks.mul_star_re
+#print axioms SchurMixedUnitaryRankAllRanks.mul_star_re
+
+#check @SchurMixedUnitaryRankAllRanks.mul_star_eq_one_of_norm_eq_one
+#print axioms SchurMixedUnitaryRankAllRanks.mul_star_eq_one_of_norm_eq_one
+
+#check @SchurMixedUnitaryRankAllRanks.star_mul_eq_one_of_norm_eq_one
+#print axioms SchurMixedUnitaryRankAllRanks.star_mul_eq_one_of_norm_eq_one
+
+#check @SchurMixedUnitaryRankAllRanks.norm_eq_one_of_mul_star_eq_one
+#print axioms SchurMixedUnitaryRankAllRanks.norm_eq_one_of_mul_star_eq_one
+
+#check @SchurMixedUnitaryRankAllRanks.norm_eq_one_iff_normSq_eq_one
+#print axioms SchurMixedUnitaryRankAllRanks.norm_eq_one_iff_normSq_eq_one
+
+#check @SchurMixedUnitaryRankAllRanks.real_smul_matrix_eq_complex_smul
+#print axioms SchurMixedUnitaryRankAllRanks.real_smul_matrix_eq_complex_smul
+
+#check @SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal
+#print axioms SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal
+
+#check @SchurMixedUnitaryRankAllRanks.isCorrelationMatrix_of_toroidal
+#print axioms SchurMixedUnitaryRankAllRanks.isCorrelationMatrix_of_toroidal
+
+#check @SchurMixedUnitaryRankAllRanks.caratheodory_toroidal
+#print axioms SchurMixedUnitaryRankAllRanks.caratheodory_toroidal
+
+#check @SchurMixedUnitaryRankAllRanks.exists_rat_pos_sum_lt_avoid_hyperplanes
+#print axioms SchurMixedUnitaryRankAllRanks.exists_rat_pos_sum_lt_avoid_hyperplanes
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3_eq_exp_ofReal_mul_I
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3_eq_exp_ofReal_mul_I
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3_norm
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3_norm
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3_ne_zero
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3_ne_zero
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3_pow_three
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3_pow_three
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3_ne_one
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3_ne_one
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3_sum_zero
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3_sum_zero
+
+#check @SchurMixedUnitaryRankAllRanks.star_zeta3
+#print axioms SchurMixedUnitaryRankAllRanks.star_zeta3
+
+#check @SchurMixedUnitaryRankAllRanks.star_zeta3_sq
+#print axioms SchurMixedUnitaryRankAllRanks.star_zeta3_sq
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3_re
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3_re
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3_im
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3_im
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3_im_pos
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3_im_pos
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3_sq_ne_one
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3_sq_ne_one
+
+#check @SchurMixedUnitaryRankAllRanks.zeta3_ne_sq
+#print axioms SchurMixedUnitaryRankAllRanks.zeta3_ne_sq
+
+#check @SchurMixedUnitaryRankAllRanks.eq_one_or_zeta3_of_cube_eq_one
+#print axioms SchurMixedUnitaryRankAllRanks.eq_one_or_zeta3_of_cube_eq_one
+
+#check @SchurMixedUnitaryRankAllRanks.seedChirp_norm
+#print axioms SchurMixedUnitaryRankAllRanks.seedChirp_norm
+
+#check @SchurMixedUnitaryRankAllRanks.seedChirp_zero
+#print axioms SchurMixedUnitaryRankAllRanks.seedChirp_zero
+
+#check @SchurMixedUnitaryRankAllRanks.seedChirp_vals
+#print axioms SchurMixedUnitaryRankAllRanks.seedChirp_vals
+
+#check @SchurMixedUnitaryRankAllRanks.dft3Adj
+#print axioms SchurMixedUnitaryRankAllRanks.dft3Adj
+
+#check @SchurMixedUnitaryRankAllRanks.dft3Adj_mul_star_eq
+#print axioms SchurMixedUnitaryRankAllRanks.dft3Adj_mul_star_eq
+
+#check @SchurMixedUnitaryRankAllRanks.seedChirp_cyclic_sum_zero
+#print axioms SchurMixedUnitaryRankAllRanks.seedChirp_cyclic_sum_zero
+
+#check @SchurMixedUnitaryRankAllRanks.seedChirp_fourier_norm
+#print axioms SchurMixedUnitaryRankAllRanks.seedChirp_fourier_norm
+
+#check @SchurMixedUnitaryRankAllRanks.cyclic3_root_classification
+#print axioms SchurMixedUnitaryRankAllRanks.cyclic3_root_classification
+
+#check @SchurMixedUnitaryRankAllRanks.p3_biunimodular_classification
+#print axioms SchurMixedUnitaryRankAllRanks.p3_biunimodular_classification
+
+#check @SchurMixedUnitaryRankAllRanks.seedChirp_injective
+#print axioms SchurMixedUnitaryRankAllRanks.seedChirp_injective
+
+#check @SchurMixedUnitaryRankAllRanks.sum_seedChirp_outer
+#print axioms SchurMixedUnitaryRankAllRanks.sum_seedChirp_outer
+
+#check @SchurMixedUnitaryRankAllRanks.seedSpan5
+#print axioms SchurMixedUnitaryRankAllRanks.seedSpan5
+
+#check @SchurMixedUnitaryRankAllRanks.mem_seedSpan5_props
+#print axioms SchurMixedUnitaryRankAllRanks.mem_seedSpan5_props
+
+#check @SchurMixedUnitaryRankAllRanks.seedIdx5
+#print axioms SchurMixedUnitaryRankAllRanks.seedIdx5
+
+#check @SchurMixedUnitaryRankAllRanks.seedSpan5_five_linearIndependent
+#print axioms SchurMixedUnitaryRankAllRanks.seedSpan5_five_linearIndependent
+
+#check @SchurMixedUnitaryRankAllRanks.finrank_seedSpan5
+#print axioms SchurMixedUnitaryRankAllRanks.finrank_seedSpan5
+
+#check @SchurMixedUnitaryRankAllRanks.seedSpan5_mulVec_a_injective
+#print axioms SchurMixedUnitaryRankAllRanks.seedSpan5_mulVec_a_injective
+
+#check @SchurMixedUnitaryRankAllRanks.liftParam_pos
+#print axioms SchurMixedUnitaryRankAllRanks.liftParam_pos
+
+#check @SchurMixedUnitaryRankAllRanks.liftParam_lt_one
+#print axioms SchurMixedUnitaryRankAllRanks.liftParam_lt_one
+
+#check @SchurMixedUnitaryRankAllRanks.liftParam_lt_of_lt
+#print axioms SchurMixedUnitaryRankAllRanks.liftParam_lt_of_lt
+
+#check @SchurMixedUnitaryRankAllRanks.liftShift_norm_bounds
+#print axioms SchurMixedUnitaryRankAllRanks.liftShift_norm_bounds
+
+#check @SchurMixedUnitaryRankAllRanks.liftShift_normSq_pos
+#print axioms SchurMixedUnitaryRankAllRanks.liftShift_normSq_pos
+
+#check @SchurMixedUnitaryRankAllRanks.liftShift_normSq_lt_four
+#print axioms SchurMixedUnitaryRankAllRanks.liftShift_normSq_lt_four
+
+#check @SchurMixedUnitaryRankAllRanks.liftShift_ne_zero
+#print axioms SchurMixedUnitaryRankAllRanks.liftShift_ne_zero
+
+#check @SchurMixedUnitaryRankAllRanks.liftRad
+#print axioms SchurMixedUnitaryRankAllRanks.liftRad
+
+#check @SchurMixedUnitaryRankAllRanks.liftRad_sq_inner_pos
+#print axioms SchurMixedUnitaryRankAllRanks.liftRad_sq_inner_pos
+
+#check @SchurMixedUnitaryRankAllRanks.liftRad_pos
+#print axioms SchurMixedUnitaryRankAllRanks.liftRad_pos
+
+#check @SchurMixedUnitaryRankAllRanks.liftOffset_ne_zero
+#print axioms SchurMixedUnitaryRankAllRanks.liftOffset_ne_zero
+
+#check @SchurMixedUnitaryRankAllRanks.unit_circle_sol_norm
+#print axioms SchurMixedUnitaryRankAllRanks.unit_circle_sol_norm
+
+#check @SchurMixedUnitaryRankAllRanks.unit_circle_intersection_eq
+#print axioms SchurMixedUnitaryRankAllRanks.unit_circle_intersection_eq
+
+#check @SchurMixedUnitaryRankAllRanks.liftedFrame_topLeft
+#print axioms SchurMixedUnitaryRankAllRanks.liftedFrame_topLeft
+
+#check @SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lt_r
+#print axioms SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lt_r
+
+#check @SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_fourier
+#print axioms SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_fourier
+
+#check @SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lift
+#print axioms SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lift
+
+#check @SchurMixedUnitaryRankAllRanks.liftedPreimage_lt_three
+#print axioms SchurMixedUnitaryRankAllRanks.liftedPreimage_lt_three
+
+#check @SchurMixedUnitaryRankAllRanks.liftedPreimage_ge_three
+#print axioms SchurMixedUnitaryRankAllRanks.liftedPreimage_ge_three
+
+#check @SchurMixedUnitaryRankAllRanks.liftedPreimage_zero
+#print axioms SchurMixedUnitaryRankAllRanks.liftedPreimage_zero
+
+#check @SchurMixedUnitaryRankAllRanks.liftedAtomVec_unimodular
+#print axioms SchurMixedUnitaryRankAllRanks.liftedAtomVec_unimodular
+
+#check @SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive
+#print axioms SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive
+
+#check @SchurMixedUnitaryRankAllRanks.liftedFrame_conj_vecMulVec
+#print axioms SchurMixedUnitaryRankAllRanks.liftedFrame_conj_vecMulVec
+
+#check @SchurMixedUnitaryRankAllRanks.liftedYMat
+#print axioms SchurMixedUnitaryRankAllRanks.liftedYMat
+
+#check @SchurMixedUnitaryRankAllRanks.liftedAtomMat_eq_frame_conj
+#print axioms SchurMixedUnitaryRankAllRanks.liftedAtomMat_eq_frame_conj
+
+#check @SchurMixedUnitaryRankAllRanks.liftedFrame_conj_topLeft
+#print axioms SchurMixedUnitaryRankAllRanks.liftedFrame_conj_topLeft
+
+#check @SchurMixedUnitaryRankAllRanks.liftedFrameConjLin
+#print axioms SchurMixedUnitaryRankAllRanks.liftedFrameConjLin
+
+#check @SchurMixedUnitaryRankAllRanks.liftedFrameConjLin_injective
+#print axioms SchurMixedUnitaryRankAllRanks.liftedFrameConjLin_injective
+
+#check @SchurMixedUnitaryRankAllRanks.hermSubmodule
+#print axioms SchurMixedUnitaryRankAllRanks.hermSubmodule
+
+#check @SchurMixedUnitaryRankAllRanks.hermEquiv
+#print axioms SchurMixedUnitaryRankAllRanks.hermEquiv
+
+#check @SchurMixedUnitaryRankAllRanks.finrank_hermSubmodule
+#print axioms SchurMixedUnitaryRankAllRanks.finrank_hermSubmodule
+
+#check @SchurMixedUnitaryRankAllRanks.rowProj
+#print axioms SchurMixedUnitaryRankAllRanks.rowProj
+
+#check @SchurMixedUnitaryRankAllRanks.rowProj_conjTranspose
+#print axioms SchurMixedUnitaryRankAllRanks.rowProj_conjTranspose
+
+#check @SchurMixedUnitaryRankAllRanks.frameSpanMapC
+#print axioms SchurMixedUnitaryRankAllRanks.frameSpanMapC
+
+#check @SchurMixedUnitaryRankAllRanks.frameSpanMapR
+#print axioms SchurMixedUnitaryRankAllRanks.frameSpanMapR
+
+#check @SchurMixedUnitaryRankAllRanks.liftedKerGenC
+#print axioms SchurMixedUnitaryRankAllRanks.liftedKerGenC
+
+#check @SchurMixedUnitaryRankAllRanks.liftedKerGenR
+#print axioms SchurMixedUnitaryRankAllRanks.liftedKerGenR
+
+#check @SchurMixedUnitaryRankAllRanks.liftedKerGenC_mem_ker
+#print axioms SchurMixedUnitaryRankAllRanks.liftedKerGenC_mem_ker
+
+#check @SchurMixedUnitaryRankAllRanks.mem_ker_frameSpanMapC_iff
+#print axioms SchurMixedUnitaryRankAllRanks.mem_ker_frameSpanMapC_iff
+
+#check @SchurMixedUnitaryRankAllRanks.finrank_ker_frameSpanMapC
+#print axioms SchurMixedUnitaryRankAllRanks.finrank_ker_frameSpanMapC
+
+#check @SchurMixedUnitaryRankAllRanks.finrank_range_frameSpanMapC
+#print axioms SchurMixedUnitaryRankAllRanks.finrank_range_frameSpanMapC
+
+#check @SchurMixedUnitaryRankAllRanks.finrank_ker_frameSpanMapR
+#print axioms SchurMixedUnitaryRankAllRanks.finrank_ker_frameSpanMapR
+
+#check @SchurMixedUnitaryRankAllRanks.finrank_range_frameSpanMapR
+#print axioms SchurMixedUnitaryRankAllRanks.finrank_range_frameSpanMapR
+
+#check @SchurMixedUnitaryRankAllRanks.diagEvalMap
+#print axioms SchurMixedUnitaryRankAllRanks.diagEvalMap
+
+#check @SchurMixedUnitaryRankAllRanks.ker_diagEval_comp_frameSpanR
+#print axioms SchurMixedUnitaryRankAllRanks.ker_diagEval_comp_frameSpanR
+
+#check @SchurMixedUnitaryRankAllRanks.diffFromZeroMap
+#print axioms SchurMixedUnitaryRankAllRanks.diffFromZeroMap
+
+#check @SchurMixedUnitaryRankAllRanks.diagDiffMap
+#print axioms SchurMixedUnitaryRankAllRanks.diagDiffMap
+
+#check @SchurMixedUnitaryRankAllRanks.finrank_ker_diagDiffMap_le
+#print axioms SchurMixedUnitaryRankAllRanks.finrank_ker_diagDiffMap_le
+
+#check @SchurMixedUnitaryRankAllRanks.liftedYSpan
+#print axioms SchurMixedUnitaryRankAllRanks.liftedYSpan
+
+#check @SchurMixedUnitaryRankAllRanks.liftedYMat_conjTranspose
+#print axioms SchurMixedUnitaryRankAllRanks.liftedYMat_conjTranspose
+
+#check @SchurMixedUnitaryRankAllRanks.finrank_liftedYSpan_le
+#print axioms SchurMixedUnitaryRankAllRanks.finrank_liftedYSpan_le
+
+#check @SchurMixedUnitaryRankAllRanks.seedBlockProj
+#print axioms SchurMixedUnitaryRankAllRanks.seedBlockProj
+
+#check @SchurMixedUnitaryRankAllRanks.crossBlockProj
+#print axioms SchurMixedUnitaryRankAllRanks.crossBlockProj
+
+#check @SchurMixedUnitaryRankAllRanks.finrank_liftedYSpan_eq
+#print axioms SchurMixedUnitaryRankAllRanks.finrank_liftedYSpan_eq
+
+#check @SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq
+#print axioms SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq
+
+#check @SchurMixedUnitaryRankAllRanks.liftedYChannel
+#print axioms SchurMixedUnitaryRankAllRanks.liftedYChannel
+
+#check @SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_eq_frame_conj
+#print axioms SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_eq_frame_conj
+
+#check @SchurMixedUnitaryRankAllRanks.liftedYChannel_conjTranspose
+#print axioms SchurMixedUnitaryRankAllRanks.liftedYChannel_conjTranspose
+
+#check @SchurMixedUnitaryRankAllRanks.liftedPreimage_orth_zero
+#print axioms SchurMixedUnitaryRankAllRanks.liftedPreimage_orth_zero
+
+#check @SchurMixedUnitaryRankAllRanks.liftedYChannel_mulVec_injective
+#print axioms SchurMixedUnitaryRankAllRanks.liftedYChannel_mulVec_injective
+
+#check @SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_isCorrelation
+#print axioms SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_isCorrelation
+
+#check @SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_rank_eq
+#print axioms SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_rank_eq
+
+#check @SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_opSys_rank_eq
+#print axioms SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_opSys_rank_eq
+
+#check @SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks
+#print axioms SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks
+
+#check @SchurMixedUnitaryRankAllRanks.toroidal_atom_in_range_liftedFrame
+#print axioms SchurMixedUnitaryRankAllRanks.toroidal_atom_in_range_liftedFrame
+
+#check @SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks
+#print axioms SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks
+
+#check @SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten
+#print axioms SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten

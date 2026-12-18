@@ -1,0 +1,43 @@
+# Unconditional Quadratic Mixed-Unitary Rank `(r - 1)² + 1` at Every Choi Rank `r ≥ 3`
+
+Standalone pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization (`SchurMixedUnitaryRankAllRanks`) proving all `6` of `6` tracked compared statements **unconditionally with zero external hypotheses** in `Solution.lean` and the `SchurMixedUnitaryRankAllRanks` library (matching `Challenge.lean` via `comparator.json`) with zero `sorry` outside `Challenge.lean`, zero `native_decide`, targeted Mathlib submodule imports only, and standard axioms `[propext, Classical.choice, Quot.sound]` only.
+
+- **Companion page:** https://mathdiscoveries.org/results/schur-mixed-unitary-rank-all-ranks
+- **Author:** Tyler B. Hughes (generated and checked by AI systems)
+- **Referee status:** No human mathematician has yet refereed the proof.
+
+## Compared Theorems (`Challenge.lean` / `Solution.lean` / `comparator.json`)
+
+1. `SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal` *(unconditional)*: for every `n × n` complex correlation matrix `B` and every `N : ℕ`, the Schur channel `X ↦ hadamard B X` admits a mixed-unitary decomposition of length `N` if and only if `B` admits a toroidal decomposition of length `N` (O'Meara & Pereira, `arXiv:1210.2579v2`, Theorem 5; Harris et al., `arXiv:1807.06491v2`, Theorem 2.2; Girard et al., `arXiv:2003.14405`, Proposition 12).
+2. `SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive` *(unconditional, all integers `r ≥ 3`)*: for the `r × 2r` lifted frame `liftedFrame r` extending the `p = 3` MUB seed by `m = r - 3` unit-circle quadratic fibers with rational parameters `t_k = (k + 1) / (r - 2) ∈ (0, 1)`, all `6 · 2^(r - 3)` lifted atom vectors `liftedAtomVec r s` are unimodular, the map `s ↦ liftedAtomMat r s` is injective, and every unimodular vector `x ∈ ℂ^{2r}` in `range (liftedFrame r)ᴴ` satisfies `x x^* = liftedAtomMat r s` for some `s`.
+3. `SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq` *(unconditional, all integers `r ≥ 3`)*: the real linear span inside `M_{2r}(ℂ)` of the `6 · 2^(r - 3)` lifted rank-1 correlation atoms has exact real dimension `(r - 1)² + 1`.
+4. `SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks` *(unconditional, all integers `r ≥ 3`)*: for every strictly positive probability weight vector `w` on the `6 · 2^(r - 3)` lifted phase rays, `B = liftedChannelMatrix r w` is a `2r × 2r` correlation matrix of Choi rank `r` and Kraus operator-system dimension `rank(B ∘ B̄) = 2r - 1`.
+5. `SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks` *(unconditional headline theorem, all integers `r ≥ 3`)*: for every integer `r ≥ 3` (prime and composite alike, with zero external hypotheses), there exists a strictly positive rational probability weight vector `w` on the `6 · 2^(r - 3)` lifted phase rays yielding a `2r × 2r` Schur correlation matrix of Choi rank `r`, operator-system dimension `2r - 1`, and exact mixed-unitary rank `(r - 1)² + 1`.
+6. `SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten` *(unconditional explicit witness at the first composite Choi rank `r = 4`)*: the explicit rational weight vector `r4WitnessWeights` (`(1, 2, …, 12) / 78`) yields an `8 × 8` Schur correlation matrix of Choi rank `4`, operator-system dimension `7`, and exact mixed-unitary rank `10`.
+
+## Local Verification
+
+```bash
+lake build SchurMixedUnitaryRankAllRanks Challenge Solution SchurMixedUnitaryRankAllRanks.Sanity SchurMixedUnitaryRankAllRanks.Verify
+lake env lean SchurMixedUnitaryRankAllRanks/Verify.lean
+```
+
+`SchurMixedUnitaryRankAllRanks/Verify.lean` runs `126` explicit `#check` and `#print axioms` queries covering all `16` specification definitions, all `6` compared theorems, and all `104` supporting public declarations across `SchurToroidal`, `SeedP3`, `LiftedFrame`, and `Main`. Every declaration depends solely on `[propext, Classical.choice, Quot.sound]`.
+
+`SchurMixedUnitaryRankAllRanks/Sanity.lean` proves `37` public theorems: affirmative and negative tests (`16` affirmative, `16` negative) for all `16` specification definitions in `Challenge.lean`, plus `5` explicit hypothesis-satisfiability (`_nonvacuous`) witnesses for all `5` binder-bearing compared theorems (`r4_explicit_rank_ten` has `0` binders).
+
+## Prior Work
+
+- Corey O'Meara and Rajesh Pereira, *Self-dual maps and symmetric bistochastic matrices*, *Linear and Multilinear Algebra* 61 (2013), 23–34 (`arXiv:1210.2579v2`, `doi:10.1080/03081087.2012.661427`): proves (Theorem 5) that a Schur channel is mixed unitary if and only if its correlation matrix is a convex combination of rank-one correlation matrices, preserving weights and term count in both directions (direct antecedent of `C01`).
+- Samuel J. Harris, Rupert H. Levene, Vern I. Paulsen, Sarah Plosker, and Mizanur Rahaman, *Schur multipliers and mixed unitary maps*, *J. Math. Phys.* 59 (2018), 112201 (`arXiv:1807.06491v2`, `doi:10.1063/1.5066242`): recalls O'Meara and Pereira Theorem 5 (Theorem 2.2) and extends the characterization to factorizable Schur multipliers.
+- Mark Girard, Debbie Leung, Jeremy Levick, Chi-Kwong Li, Vern Paulsen, Yiu Tung Poon, and John Watrous, *On the mixed-unitary rank of quantum channels*, *Commun. Math. Phys.* 394 (2022), 919–951 (`arXiv:2003.14405`, `doi:10.1007/s00220-022-04412-y`): establishes the upper bounds `N ≤ r² - s + 1` (Theorem 3) and `N ≤ r² - r + 1` (Corollary 4), Schur/toroidal equivalence (Proposition 12, formalized in `C01`), and linear lower bounds `N = 2r - 2` (Examples 10, 16, 17).
+- *Quadratic Mixed-Unitary Rank `p² - 2p + 2` for Odd-Prime Schur Channels* (unpublished companion work by Tyler B. Hughes, December 2026): constructs odd-prime `p × 2p` Fourier-MUB Schur channels attaining `N = (p - 1)² + 1` conditional on Haagerup's cyclic `p`-root finiteness theorem (`arXiv:0803.2629`, Theorem 3.5), leaving composite Choi ranks open. The present work uses a distinct fixed three-dimensional seed with an all-rank lift to attain `N = (r - 1)² + 1` unconditionally for every integer `r ≥ 3` with zero external hypotheses, together with an explicit composite-rank `r = 4` witness.
+- Zixuan He, *Nonsaturation of the mixed-unitary rank bound* (`doi:10.5281/zenodo.25145439`, 2026-12-13): proves `N ≤ r² - r` for all Choi ranks `r ≥ 2`, explicitly leaving the optimal rank-only maximum open; combined with `C05`, the maximum mixed-unitary rank among Choi-rank-`r` channels lies in `[(r - 1)² + 1, r² - r]` for every integer `r ≥ 3`.
+- Jon McBee, *The complex cut body on four labels* (`doi:10.5281/zenodo.25158062`, 2026-12-13): proves every `4 × 4` toroidal correlation matrix has toroidal rank `≤ 4`.
+- Uffe Haagerup, *Cyclic `p`-roots of prime lengths `p` and related complex Hadamard matrices* (`arXiv:0803.2629`, 2008): finiteness of prime-length cyclic `p`-roots (background context only; bypassed completely by this lifted `p = 3` construction).
+- Lennart Sinjorgo, Renata Sotirov, and Miguel F. Anjos, *Cuts and semidefinite liftings for the complex cut polytope* (`arXiv:2402.04731v3`, 2024): semidefinite liftings for the complex cut polytope.
+- `facebookresearch/atlas-lean contributors`, `facebookresearch/atlas-lean#45897` (open 2026-12-12): independent Lean 4 formalization of the Girard et al. Theorem 3 upper bound.
+- `the-omega-institute/trureturing-requests contributors`, `the-omega-institute/trureturing-requests#1779` (open 2026-12-07; unrefereed): graph Schur channel tensor powers giving `r = 3^k` and `N = 4^k = r^(log_3 4)`.
+- I. D. Ivonovic (Ivanović, `doi:10.1088/0305-4470/14/12/019`) and W. K. Wootters & B. D. Fields (`doi:10.1016/0003-4916(89)90322-9`) for prime and prime-power MUBs (cited via Girard et al., original texts unread); I. Bengtsson & Å. Ericsson (`arXiv:quant-ph/0410120v1`, 2004) for MUB simplex geometry; H. Führ & Z. Rzeszotnik (`arXiv:1506.06738v1`, 2015) for biunimodular vectors.
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.

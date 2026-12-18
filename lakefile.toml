@@ -1,0 +1,20 @@
+name = "SchurMixedUnitaryRankAllRanks"
+version = "0.1.0"
+defaultTargets = ["SchurMixedUnitaryRankAllRanks", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "SchurMixedUnitaryRankAllRanks"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

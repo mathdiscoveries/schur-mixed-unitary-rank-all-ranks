@@ -1,0 +1,462 @@
+{
+  "schema_version": 2,
+  "target": "SchurMixedUnitaryRankAllRanks",
+  "spec_module": "Challenge",
+  "sources_sha256": "f2ccf6596f41d3f8f116a9ff3250e6d8b85d62f3db5e3911c30c33d08e9767fe",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "physics",
+  "scope": {
+    "axiom_reports": 126,
+    "specification_definitions": 16,
+    "compared_theorems": 6,
+    "supporting": 104,
+    "note": "Verify.lean holds 126 paired #check / #print axioms queries (16 spec definitions, 6 compared theorems, 104 supporting public declarations), no duplicates, and declares nothing."
+  },
+  "open_problems": [],
+  "external_hypotheses": [],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "lean_theorem": "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal",
+      "informal_statement": "For every `n × n` complex correlation matrix `B` and every natural number `N`, the Schur channel `X ↦ hadamard B X` admits a mixed-unitary decomposition of length `N` with strictly positive real weights summing to `1` if and only if `B` admits a toroidal decomposition of length `N` into unimodular rank-1 outer products `x_a x_a^*` with strictly positive real weights summing to `1`.",
+      "lean_statement_sha256": "48afa95dd58d7daeab31b8f6e17180cb58d685bbd8f3bc4b2d0c8699ae020225",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "SchurMixedUnitaryRankAllRanks.Sanity.schur_mixed_unitary_iff_toroidal_nonvacuous"
+    },
+    {
+      "claim_id": "C02",
+      "lean_theorem": "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive",
+      "informal_statement": "For every integer `r ≥ 3`, let `liftedFrame r` be the `r × 2r` frame matrix whose conjugate transpose `T_r = (liftedFrame r)ᴴ : ℂ^r → ℂ^{2r}` maps `(z, y)` to `(z, y, F₃^* z, (y_k + z_0 + t_k z_1)_{k=0}^{r-4})` with `t_k = (k + 1) / (r - 2) ∈ (0, 1)`. Then: (1) every one of the `6 · 2^(r - 3)` lifted atom vectors `liftedAtomVec r s` (`s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)`) satisfies `‖liftedAtomVec r s μ‖ = 1` for all `μ : Fin (2 * r)`; (2) `s ↦ liftedAtomMat r s` is injective; and (3) every unimodular vector `x ∈ ℂ^{2r}` lying in `range T_r` satisfies `x x^* = liftedAtomMat r s` for some `s`.",
+      "lean_statement_sha256": "dba7acfb3eedcdb73577418bf1777e32c4adf5f739991259faffc8af3f926782",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "SchurMixedUnitaryRankAllRanks.Sanity.lifted_atoms_unimodular_and_exhaustive_nonvacuous"
+    },
+    {
+      "claim_id": "C03",
+      "lean_theorem": "SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq",
+      "informal_statement": "For every integer `r ≥ 3`, the real linear span inside `M_{2r}(ℂ)` (viewed as a real vector space) of the `6 · 2^(r - 3)` rank-1 correlation matrix atoms `liftedAtomMat r s` has exact real dimension `(r - 1)² + 1`.",
+      "lean_statement_sha256": "3460de980ee0bd77ffdc2d59f45036e9a10d0ccfb2159b5800c4e97d8cc39c42",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "SchurMixedUnitaryRankAllRanks.Sanity.lifted_span_finrank_eq_nonvacuous"
+    },
+    {
+      "claim_id": "C04",
+      "lean_theorem": "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks",
+      "informal_statement": "For every integer `r ≥ 3` and every strictly positive real weight vector `w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ` summing to `1`, the `2r × 2r` matrix `B = liftedChannelMatrix r w` is a complex correlation matrix with Choi rank `B.rank = r` and Kraus operator-system dimension `(hadamard B (B.map star)).rank = 2 * r - 1`.",
+      "lean_statement_sha256": "7bb54773053c79bd062d5c523fa0373490eab692431f43567d87ba2c1abc25bd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "SchurMixedUnitaryRankAllRanks.Sanity.liftedChannelMatrix_ranks_nonvacuous"
+    },
+    {
+      "claim_id": "C05",
+      "lean_theorem": "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks",
+      "informal_statement": "For every integer `r ≥ 3`, there exists a strictly positive rational probability weight vector `w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℚ` summing to `1` such that `B = liftedChannelMatrix r (fun s => (w s : ℝ))` is a `2r × 2r` complex correlation matrix with Choi rank `r`, Kraus operator-system dimension `2r - 1`, and exact mixed-unitary rank `(r - 1)² + 1`.",
+      "lean_statement_sha256": "350f87265807cfb04b780356a475305320c2f69cc97b393bf95252c183fea448",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "SchurMixedUnitaryRankAllRanks.Sanity.schur_mixed_unitary_rank_all_ranks_nonvacuous"
+    },
+    {
+      "claim_id": "C06",
+      "lean_theorem": "SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten",
+      "informal_statement": "At the first composite Choi rank `r = 4`, for the explicit rational weight vector `r4WitnessWeights` (`(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12) / 78` in chirp-major ordering on the 12 lifted phase rays), the `8 × 8` matrix `B = liftedChannelMatrix 4 r4WitnessWeights` is a complex correlation matrix with Choi rank `4`, Kraus operator-system dimension `7`, and exact mixed-unitary rank `10`.",
+      "lean_statement_sha256": "671ec973bf6d7d6275d927a68c24785984b44602c7ff991a1d45fe97f11df5fe",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": null
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.hadamard",
+      "discipline": "pure-math",
+      "canonical_reference": "Horn and Johnson, Topics in Matrix Analysis, Ch. 5 (Hadamard product)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Entrywise product (A o B)_ij = A_ij B_ij for arbitrary n. No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix",
+      "discipline": "physics",
+      "canonical_reference": "Paulsen, Completely Bounded Maps and Operator Algebras, Ch. 3 (Schur multipliers and positive matrices with unit diagonal); Girard et al., Commun. Math. Phys. 394 (2022), arXiv:2003.14405, Sec. 3 (correlation matrices)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Hermitian, v^* B v >= 0 for all v (real part; real by Hermitian-ness), unit diagonal; arbitrary dimension n, no size or real-entry restriction. No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp",
+      "discipline": "physics",
+      "canonical_reference": "Watrous, The Theory of Quantum Information, Sec. 4.1 (mixed-unitary channels)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Phi(X) = sum_a w_a U_a X U_a^* with w_a > 0, sum w_a = 1, U_a unitary (both U U^* = 1 and U^* U = 1), equality for every X; Phi is the Schur multiplier of B. Strict positivity loses nothing (zero weights can be dropped). No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.HasToroidalDecomp",
+      "discipline": "physics",
+      "canonical_reference": "Girard et al., Commun. Math. Phys. 394 (2022), arXiv:2003.14405, Prop. 12 (decomposition into rank-one unimodular outer products)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "B = sum_a w_a x_a x_a^* with |x_a(i)| = 1 for all i, strictly positive weights summing to 1; Matrix.vecMulVec x (star x) has entries x_i conj(x_j). No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank",
+      "discipline": "physics",
+      "canonical_reference": "Girard et al., Commun. Math. Phys. 394 (2022), arXiv:2003.14405, Sec. 1 (mixed-unitary rank as the least number of unitaries)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Existence of a length-N decomposition and N <= M for every M with a decomposition: N is the minimum. No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.zeta3",
+      "discipline": "pure-math",
+      "canonical_reference": "Standard definition: primitive cube root of unity exp(2 pi i / 3)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Literal Complex.exp (2 pi I / 3). No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.seedChirp",
+      "discipline": "pure-math",
+      "canonical_reference": "Ivanovic (1981), J. Phys. A 14, 3241; Wootters and Fields (1989), Ann. Phys. 191, 363 (quadratic-phase MUB vectors in prime dimension)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "z(l) = zeta3^((t + 1) l^2 + j l), t + 1 in {1, 2}, j in {0, 1, 2}: the six non-standard-basis MUB vectors in C^3 (the a = 0 family is excluded because its Fourier transform is not unimodular). No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.liftParam",
+      "discipline": "pure-math",
+      "canonical_reference": "Standard algebraic/geometric construction defined in Challenge.lean (lifted p = 3 MUB tight-frame extension)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "(k + 1)/(r - 2) in (0, 1) for k < r - 3; distinct values. No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.liftedFrame",
+      "discipline": "pure-math",
+      "canonical_reference": "Standard algebraic/geometric construction defined in Challenge.lean (lifted p = 3 MUB tight-frame extension)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Q^H maps (z, y) to (z, y, F3^* z, (y_k + z_0 + t_k z_1)_k) with F3 the unitary 3-point DFT; checked entry by entry, including conjugation via conjTranspose. No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.liftShift",
+      "discipline": "pure-math",
+      "canonical_reference": "Standard algebraic/geometric construction defined in Challenge.lean (lifted p = 3 MUB tight-frame extension)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "L_k = z_0 + t_k z_1 with z_0 = seedChirp t j 0 = 1; 3/4 <= |L_k|^2 < 4. No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.liftOffset",
+      "discipline": "pure-math",
+      "canonical_reference": "Standard algebraic/geometric construction defined in Challenge.lean (lifted p = 3 MUB tight-frame extension)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "i L sqrt(1/|L|^2 - 1/4); gives the two intersection points of the unit circle and the unit circle centered at -L. No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.liftedPreimage",
+      "discipline": "pure-math",
+      "canonical_reference": "Standard algebraic/geometric construction defined in Challenge.lean (lifted p = 3 MUB tight-frame extension)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "(z, y) with z the seed chirp and y_k = -L_k/2 +/- d_k by sign eps_k. No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.liftedAtomVec",
+      "discipline": "pure-math",
+      "canonical_reference": "Standard algebraic/geometric construction defined in Challenge.lean (lifted p = 3 MUB tight-frame extension)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "x_s = Q^H v_s. No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.liftedAtomMat",
+      "discipline": "pure-math",
+      "canonical_reference": "Standard algebraic/geometric construction defined in Challenge.lean (lifted p = 3 MUB tight-frame extension)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "E_s = x_s x_s^* (rank one). No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix",
+      "discipline": "pure-math",
+      "canonical_reference": "Standard algebraic/geometric construction defined in Challenge.lean (lifted p = 3 MUB tight-frame extension)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "B_w = sum_s w_s E_s; no positivity built in, positivity and normalisation are theorem hypotheses. No hidden toy restriction."
+    },
+    {
+      "decl": "SchurMixedUnitaryRankAllRanks.r4WitnessWeights",
+      "discipline": "pure-math",
+      "canonical_reference": "Standard algebraic/geometric construction defined in Challenge.lean (lifted p = 3 MUB tight-frame extension)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Values 1/78, ..., 12/78, one per label, summing to 1. No hidden toy restriction."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftOffset",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator",
+      "file": "Challenge.lean",
+      "line": 115,
+      "justification": "Real inverse of Complex.normSq (liftShift ...) and 1 / 4. With t_k in (0, 1), |L_k|^2 is (1 + t_k)^2 or 1 - t_k + t_k^2, so 3/4 <= |L_k|^2 < 4: never 0^-1. 1 / 4 is a nonzero constant."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftOffset",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "file": "Challenge.lean",
+      "line": 115,
+      "justification": "Real.sqrt argument 1/|L_k|^2 - 1/4 > 0 because |L_k| < 2, so the negative-argument clamp to 0 is never triggered."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftOffset",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 113,
+      "justification": "r - 3 appears only in the index type Fin (r - 3); under r >= 3 it is exact, and at r = 3 the domain is empty."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftParam",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "file": "Challenge.lean",
+      "line": 87,
+      "justification": "Denominator (r - 2 : N) cast to R. The function is evaluated only on k : Fin (r - 3), nonempty only for r >= 4, where r - 2 >= 2: never division by 0."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftParam",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 86,
+      "justification": "r - 3 (index type) and r - 2 (denominator) are exact for r >= 3; the denominator is only reached for r >= 4."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftShift",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 108,
+      "justification": "r - 3 only in the index type Fin (r - 3); exact under r >= 3."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedAtomMat",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 137,
+      "justification": "r - 3 only in the label type; exact under r >= 3."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedAtomVec",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 132,
+      "justification": "r - 3 only in the label type; exact under r >= 3."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 142,
+      "justification": "r - 3 only in the label type; exact under r >= 3."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 190,
+      "justification": "r - 3 in the weight type and 2 * r - 1 in the consequent; both exact under hr : 3 <= r (2r - 1 >= 5)."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedFrame",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Complex"
+      ],
+      "kind": "division_operator",
+      "file": "Challenge",
+      "line": null,
+      "justification": "Complex inverse of (Real.sqrt 3 : C), a nonzero constant."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedFrame",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api",
+      "file": "Challenge.lean",
+      "line": 97,
+      "justification": "Real.sqrt 3 with a positive constant argument."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedFrame",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 97,
+      "justification": "mu - r is in the branch r <= mu < r + 3, mu - (r + 3) in the branch mu >= r + 3, r - 3 in the guard j < r - 3; none truncates, and the guard always holds where reached (j <= r - 4)."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedPreimage",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator",
+      "file": "Challenge.lean",
+      "line": 125,
+      "justification": "Complex division of liftShift by the nonzero constant 2."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedPreimage",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 120,
+      "justification": "i - 3 sits in the branch not (i < 3), so it is exact; the guard i - 3 < r - 3 always holds there for i < r."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 171,
+      "justification": "r - 3 only in the label type of the existential; exact under hr : 3 <= r."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 181,
+      "justification": "r - 3 in the label type and r - 1 in (r - 1)^2 + 1; both exact under hr : 3 <= r."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.r4WitnessWeights",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator",
+      "file": "Challenge.lean",
+      "line": 149,
+      "justification": "Real division by the nonzero constant 78."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.r4WitnessWeights",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 147,
+      "justification": "4 - 3 reduces to 1; no truncation."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub",
+      "file": "Challenge.lean",
+      "line": 205,
+      "justification": "r - 3 in the weight type, 2 * r - 1 and r - 1 in the consequents; all exact under hr : 3 <= r."
+    },
+    {
+      "declaration": "SchurMixedUnitaryRankAllRanks.zeta3",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator",
+      "file": "Challenge.lean",
+      "line": 78,
+      "justification": "Complex division by the nonzero constant 3."
+    }
+  ]
+}

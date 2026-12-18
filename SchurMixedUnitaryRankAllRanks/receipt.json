@@ -1,0 +1,1891 @@
+{
+  "status": "PASS",
+  "verify_file": "SchurMixedUnitaryRankAllRanks/Verify.lean",
+  "print_axioms_statements": 126,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 115,
+      "kind": "division_operator",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftOffset",
+      "snippet": "(Real.sqrt ((Complex.normSq (liftShift r t j k))⁻¹ - 1 / 4) : ℂ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 115,
+      "kind": "junk_value_api",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftOffset",
+      "api": "Real.sqrt",
+      "snippet": "(Real.sqrt ((Complex.normSq (liftShift r t j k))⁻¹ - 1 / 4) : ℂ)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 113,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftOffset",
+      "snippet": "noncomputable def liftOffset (r : ℕ) (t : Fin 2) (j : Fin 3) (k : Fin (r - 3)) : ℂ :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 87,
+      "kind": "division_operator",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftParam",
+      "snippet": "((k.val + 1 : ℕ) : ℝ) / ((r - 2 : ℕ) : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 86,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftParam",
+      "snippet": "noncomputable def liftParam (r : ℕ) (k : Fin (r - 3)) : ℝ :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 108,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftShift",
+      "snippet": "noncomputable def liftShift (r : ℕ) (t : Fin 2) (j : Fin 3) (k : Fin (r - 3)) : ℂ :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 137,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedAtomMat",
+      "snippet": "(s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) : Matrix (Fin (2 * r)) (Fin (2 * r)) ℂ :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 132,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedAtomVec",
+      "snippet": "(s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) : Fin (2 * r) → ℂ :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 142,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix",
+      "snippet": "(w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ) : Matrix (Fin (2 * r)) (Fin (2 * r)) ℂ :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 190,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks",
+      "snippet": "(w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedFrame",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Complex"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 97,
+      "kind": "junk_value_api",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedFrame",
+      "api": "Real.sqrt",
+      "snippet": "((Real.sqrt 3 : ℂ))⁻¹ * zeta3 ^ ((μ.val - r) * i.val)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 97,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedFrame",
+      "snippet": "((Real.sqrt 3 : ℂ))⁻¹ * zeta3 ^ ((μ.val - r) * i.val)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 125,
+      "kind": "division_operator",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedPreimage",
+      "snippet": "-(liftShift r s.1 s.2.1 ⟨i.val - 3, hk⟩ / 2) +",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 120,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.liftedPreimage",
+      "snippet": "(s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) : Fin r → ℂ :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 171,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive",
+      "snippet": "∃ s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool),",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 181,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq",
+      "snippet": "(Set.range fun s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) =>",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 149,
+      "kind": "division_operator",
+      "declaration": "SchurMixedUnitaryRankAllRanks.r4WitnessWeights",
+      "snippet": "(((2 * (3 * s.1.val + s.2.1.val) + (if s.2.2 ⟨0, Nat.zero_lt_one⟩ then 0 else 1) + 1 : ℕ) : ℝ)) / 78",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 147,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.r4WitnessWeights",
+      "snippet": "noncomputable def r4WitnessWeights : Fin 2 × Fin 3 × (Fin (4 - 3) → Bool) → ℝ :=",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 205,
+      "kind": "nat_truncating_sub",
+      "declaration": "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks",
+      "snippet": "∃ w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℚ,",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 78,
+      "kind": "division_operator",
+      "declaration": "SchurMixedUnitaryRankAllRanks.zeta3",
+      "snippet": "Complex.exp (2 * Real.pi * Complex.I / 3)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 6,
+    "exact_lean_claims": 6,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 6,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "SchurMixedUnitaryRankAllRanks",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "SchurMixedUnitaryRankAllRanks/Sanity.lean",
+  "source_files": 8,
+  "sources_sha256": "f2ccf6596f41d3f8f116a9ff3250e6d8b85d62f3db5e3911c30c33d08e9767fe",
+  "per_file_sha256": {
+    "SchurMixedUnitaryRankAllRanks.lean": "18665f349aeb9f86179326297d9b77fc160871086a3b75562a5a54157215ecea",
+    "SchurMixedUnitaryRankAllRanks/Defs.lean": "9b8995582e38040e1fa44fb357a6e6260f6297d45e03ad28bfca382e645f6f9e",
+    "SchurMixedUnitaryRankAllRanks/LiftedFrame.lean": "bfbde2e7ace3c77aa388fbe9201e47b0458bde8aa54d09249901ecda9cdf8a97",
+    "SchurMixedUnitaryRankAllRanks/Main.lean": "d84c79c3a3ab318b24e6c30b40c4a0e95802ac1d2af20c762d99a9f1215e79c7",
+    "SchurMixedUnitaryRankAllRanks/Sanity.lean": "7e13eca6683cf533c8cfd190401ad7c33fcd42a1677389a7be01dac49ef6671c",
+    "SchurMixedUnitaryRankAllRanks/SchurToroidal.lean": "b3968304ee51c21b0ae9fad2550098e9aa710b2537670bcbce93e3daa5af4ebd",
+    "SchurMixedUnitaryRankAllRanks/SeedP3.lean": "37b489168afd44d6bd8a9694ff915fa956461ec6d3f8d3f66f26fccad46b49fc",
+    "SchurMixedUnitaryRankAllRanks/Verify.lean": "9455768268076ce9e51e42197f3c21f784aacbf2c977c4f766dfee73b3c866e4"
+  },
+  "inputs_sha256": {
+    "SchurMixedUnitaryRankAllRanks/Verify.lean": "9455768268076ce9e51e42197f3c21f784aacbf2c977c4f766dfee73b3c866e4",
+    "SchurMixedUnitaryRankAllRanks.lean": "18665f349aeb9f86179326297d9b77fc160871086a3b75562a5a54157215ecea",
+    "SchurMixedUnitaryRankAllRanks/Defs.lean": "9b8995582e38040e1fa44fb357a6e6260f6297d45e03ad28bfca382e645f6f9e",
+    "SchurMixedUnitaryRankAllRanks/LiftedFrame.lean": "bfbde2e7ace3c77aa388fbe9201e47b0458bde8aa54d09249901ecda9cdf8a97",
+    "SchurMixedUnitaryRankAllRanks/Main.lean": "d84c79c3a3ab318b24e6c30b40c4a0e95802ac1d2af20c762d99a9f1215e79c7",
+    "SchurMixedUnitaryRankAllRanks/SchurToroidal.lean": "b3968304ee51c21b0ae9fad2550098e9aa710b2537670bcbce93e3daa5af4ebd",
+    "SchurMixedUnitaryRankAllRanks/SeedP3.lean": "37b489168afd44d6bd8a9694ff915fa956461ec6d3f8d3f66f26fccad46b49fc",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "c626776b0bc04b03d3e38b4bccf06c4bf21e9c5141684560c743fce50f4b6b84"
+  },
+  "per_file_code_signatures": {
+    "SchurMixedUnitaryRankAllRanks.lean": {
+      "code_sha256": "8e8f3292418d11a20d87f96d8490ebc4f5b0365232018dbef4e13e2d35ed7ff5",
+      "code_lines": 6,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SchurMixedUnitaryRankAllRanks/Defs.lean": {
+      "code_sha256": "d13dc3c0407b5d458303227984fb19bece9c208a6b6771478eba729517d3b889",
+      "code_lines": 77,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SchurMixedUnitaryRankAllRanks/LiftedFrame.lean": {
+      "code_sha256": "8aad9e731cba7329cb145601756f74855e2c57c0adc90c2af3e69654577d4c33",
+      "code_lines": 2355,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "mod_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ],
+        [
+          442,
+          false,
+          "mod_doc"
+        ],
+        [
+          452,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          492,
+          false,
+          "decl_doc"
+        ],
+        [
+          501,
+          false,
+          "decl_doc"
+        ],
+        [
+          584,
+          false,
+          "decl_doc"
+        ],
+        [
+          589,
+          false,
+          "decl_doc"
+        ],
+        [
+          594,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          774,
+          false,
+          "decl_doc"
+        ],
+        [
+          1064,
+          false,
+          "decl_doc"
+        ],
+        [
+          1191,
+          false,
+          "decl_doc"
+        ],
+        [
+          1221,
+          false,
+          "mod_doc"
+        ],
+        [
+          1221,
+          false,
+          "decl_doc"
+        ],
+        [
+          1226,
+          false,
+          "decl_doc"
+        ],
+        [
+          1241,
+          false,
+          "decl_doc"
+        ],
+        [
+          1255,
+          false,
+          "decl_doc"
+        ],
+        [
+          1386,
+          false,
+          "decl_doc"
+        ],
+        [
+          1434,
+          false,
+          "decl_doc"
+        ],
+        [
+          1720,
+          false,
+          "decl_doc"
+        ],
+        [
+          1736,
+          false,
+          "mod_doc"
+        ],
+        [
+          1736,
+          false,
+          "decl_doc"
+        ],
+        [
+          1752,
+          false,
+          "decl_doc"
+        ],
+        [
+          2203,
+          false,
+          "decl_doc"
+        ],
+        [
+          2214,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SchurMixedUnitaryRankAllRanks/Main.lean": {
+      "code_sha256": "3faf860ba2469ce84a16fae84449e9bc4e580c9175920bb50f4dd4a6efd4be6a",
+      "code_lines": 1077,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          431,
+          false,
+          "mod_doc"
+        ],
+        [
+          493,
+          false,
+          "decl_doc"
+        ],
+        [
+          529,
+          false,
+          "decl_doc"
+        ],
+        [
+          550,
+          false,
+          "decl_doc"
+        ],
+        [
+          856,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SchurMixedUnitaryRankAllRanks/Sanity.lean": {
+      "code_sha256": "c6aa8612e11281e4cecaa23e3a3b6e5f0c33e78d99c5a7524f8b5fca1bd595ed",
+      "code_lines": 230,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          56,
+          false,
+          "mod_doc"
+        ],
+        [
+          207,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SchurMixedUnitaryRankAllRanks/SchurToroidal.lean": {
+      "code_sha256": "745ac3e3059ce2103827e2cd5cf5e7bcab69d67d13d1ecf54d2ccb90126a10cc",
+      "code_lines": 511,
+      "doc_slots": [
+        [
+          26,
+          false,
+          "mod_doc"
+        ],
+        [
+          30,
+          false,
+          "mod_doc"
+        ],
+        [
+          55,
+          false,
+          "mod_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "mod_doc"
+        ],
+        [
+          276,
+          false,
+          "mod_doc"
+        ],
+        [
+          424,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SchurMixedUnitaryRankAllRanks/SeedP3.lean": {
+      "code_sha256": "6154fe8900908f2e0c609c24bd7f6c4199e4610effc4061d0c03007a8a07b8a9",
+      "code_lines": 620,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          96,
+          false,
+          "mod_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ],
+        [
+          419,
+          false,
+          "mod_doc"
+        ],
+        [
+          419,
+          false,
+          "decl_doc"
+        ],
+        [
+          457,
+          false,
+          "decl_doc"
+        ],
+        [
+          555,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "SchurMixedUnitaryRankAllRanks/Verify.lean": {
+      "code_sha256": "5574aab5f6466f484c4dbf9e080372ccc63f80da1cfb96fe8d2ef5c3cf10f2f3",
+      "code_lines": 254,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "c626776b0bc04b03d3e38b4bccf06c4bf21e9c5141684560c743fce50f4b6b84",
+    "lakefile.toml": "c13918e1ef8bc8e309d34a176e59b062f59d9a5783585455960c5f3cc8843038"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftedPreimage_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.isMixedUnitaryRank_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.zeta3_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.zeta3_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.lifted_span_finrank_eq_nonvacuous",
+      "SchurMixedUnitaryRankAllRanks.Sanity.seedChirp_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomVec_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.seedChirp_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.hasMixedUnitaryDecomp_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftOffset_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.hadamard_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.isMixedUnitaryRank_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomVec_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.isCorrelationMatrix_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftedChannelMatrix_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.hasToroidalDecomp_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftShift_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftedFrame_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomMat_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftedChannelMatrix_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.hasMixedUnitaryDecomp_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.hasToroidalDecomp_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftedFrame_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftShift_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftOffset_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.schur_mixed_unitary_rank_all_ranks_nonvacuous",
+      "SchurMixedUnitaryRankAllRanks.Sanity.schur_mixed_unitary_iff_toroidal_nonvacuous",
+      "SchurMixedUnitaryRankAllRanks.Sanity.hadamard_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.r4WitnessWeights_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomMat_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.isCorrelationMatrix_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.r4WitnessWeights_pos",
+      "SchurMixedUnitaryRankAllRanks.Sanity.lifted_atoms_unimodular_and_exhaustive_nonvacuous",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftedPreimage_neg",
+      "SchurMixedUnitaryRankAllRanks.Sanity.liftedChannelMatrix_ranks_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 5,
+    "positive_tests": 16,
+    "negative_tests": 16,
+    "errors": []
+  },
+  "declarations_verified": 126,
+  "axioms_stdout_sha256": "6a1ebf6a4fc023523b736efe9363b0281293fa96506bd241b1e23a00990c77b9",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "SchurMixedUnitaryRankAllRanks.hadamard": "{n : Nat} → Matrix (Fin n) (Fin n) Complex → Matrix (Fin n) (Fin n) Complex → Matrix (Fin n) (Fin n) Complex",
+      "SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix": "{n : Nat} → Matrix (Fin n) (Fin n) Complex → Prop",
+      "SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp": "{n : Nat} → Matrix (Fin n) (Fin n) Complex → Nat → Prop",
+      "SchurMixedUnitaryRankAllRanks.HasToroidalDecomp": "{n : Nat} → Matrix (Fin n) (Fin n) Complex → Nat → Prop",
+      "SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank": "{n : Nat} → Matrix (Fin n) (Fin n) Complex → Nat → Prop",
+      "SchurMixedUnitaryRankAllRanks.zeta3": "Complex",
+      "SchurMixedUnitaryRankAllRanks.seedChirp": "Fin 2 → Fin 3 → Fin 3 → Complex",
+      "SchurMixedUnitaryRankAllRanks.liftParam": "(r : Nat) → Fin (instHSub.hSub r 3) → Real",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame": "(r : Nat) → Matrix (Fin r) (Fin (instHMul.hMul 2 r)) Complex",
+      "SchurMixedUnitaryRankAllRanks.liftShift": "(r : Nat) → Fin 2 → Fin 3 → Fin (instHSub.hSub r 3) → Complex",
+      "SchurMixedUnitaryRankAllRanks.liftOffset": "(r : Nat) → Fin 2 → Fin 3 → Fin (instHSub.hSub r 3) → Complex",
+      "SchurMixedUnitaryRankAllRanks.liftedPreimage": "(r : Nat) → Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Fin r → Complex",
+      "SchurMixedUnitaryRankAllRanks.liftedAtomVec": "(r : Nat) → Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Fin (instHMul.hMul 2 r) → Complex",
+      "SchurMixedUnitaryRankAllRanks.liftedAtomMat": "(r : Nat) →   Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) →     Matrix (Fin (instHMul.hMul 2 r)) (Fin (instHMul.hMul 2 r)) Complex",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix": "(r : Nat) →   (Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Real) →     Matrix (Fin (instHMul.hMul 2 r)) (Fin (instHMul.hMul 2 r)) Complex",
+      "SchurMixedUnitaryRankAllRanks.r4WitnessWeights": "Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub 4 3) → Bool)) → Real",
+      "SchurMixedUnitaryRankAllRanks.mul_star_self_eq_normSq": "∀ (z : Complex),   Eq (instHMul.hMul z (StarRing.toStarAddMonoid.star z))     (Complex.ofReal (MonoidWithZeroHom.funLike.coe Complex.normSq z))",
+      "SchurMixedUnitaryRankAllRanks.star_mul_self_eq_normSq": "∀ (z : Complex),   Eq (instHMul.hMul (StarRing.toStarAddMonoid.star z) z)     (Complex.ofReal (MonoidWithZeroHom.funLike.coe Complex.normSq z))",
+      "SchurMixedUnitaryRankAllRanks.mul_star_re": "∀ (z : Complex),   Eq (instHMul.hMul z (StarRing.toStarAddMonoid.star z)).re (MonoidWithZeroHom.funLike.coe Complex.normSq z)",
+      "SchurMixedUnitaryRankAllRanks.mul_star_eq_one_of_norm_eq_one": "∀ {z : Complex}, Eq (Complex.instNorm.norm z) 1 → Eq (instHMul.hMul z (StarRing.toStarAddMonoid.star z)) 1",
+      "SchurMixedUnitaryRankAllRanks.star_mul_eq_one_of_norm_eq_one": "∀ {z : Complex}, Eq (Complex.instNorm.norm z) 1 → Eq (instHMul.hMul (StarRing.toStarAddMonoid.star z) z) 1",
+      "SchurMixedUnitaryRankAllRanks.norm_eq_one_of_mul_star_eq_one": "∀ {z : Complex}, Eq (instHMul.hMul z (StarRing.toStarAddMonoid.star z)) 1 → Eq (Complex.instNorm.norm z) 1",
+      "SchurMixedUnitaryRankAllRanks.norm_eq_one_iff_normSq_eq_one": "∀ (z : Complex), Iff (Eq (Complex.instNorm.norm z) 1) (Eq (MonoidWithZeroHom.funLike.coe Complex.normSq z) 1)",
+      "SchurMixedUnitaryRankAllRanks.real_smul_matrix_eq_complex_smul": "∀ {m n : Nat} (r : Real) (M : Matrix (Fin m) (Fin n) Complex),   Eq (instHSMul.hSMul r M) (instHSMul.hSMul (Complex.ofReal r) M)",
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal": "∀ {n : Nat} (B : Matrix (Fin n) (Fin n) Complex),   SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix B →     ∀ (N : Nat),       Iff (SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp B N)         (SchurMixedUnitaryRankAllRanks.HasToroidalDecomp B N)",
+      "SchurMixedUnitaryRankAllRanks.isCorrelationMatrix_of_toroidal": "∀ {n N : Nat} (w : Fin N → Real) (x : Fin N → Fin n → Complex),   (∀ (a : Fin N), Real.instLE.le 0 (w a)) →     Eq (Finset.univ.sum fun a => w a) 1 →       (∀ (a : Fin N) (i : Fin n), Eq (Complex.instNorm.norm (x a i)) 1) →         SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix           (Finset.univ.sum fun a =>             instHSMul.hSMul (Complex.ofReal (w a)) (Matrix.vecMulVec (x a) (Pi.instStarForall.star (x a))))",
+      "SchurMixedUnitaryRankAllRanks.caratheodory_toroidal": "∀ {n K : Nat},   instLTNat.lt 0 n →     ∀ (S : Submodule Real (Matrix (Fin n) (Fin n) Complex)),       instLENat.le (Module.finrank Real (Subtype fun x => SetLike.instMembership.mem S x)) K →         ∀ {M : Nat} (w : Fin M → Real) (x : Fin M → Fin n → Complex),           (∀ (a : Fin M), Real.instLT.lt 0 (w a)) →             Eq (Finset.univ.sum fun a => w a) 1 →               (∀ (a : Fin M) (i : Fin n), Eq (Complex.instNorm.norm (x a i)) 1) →                 (∀ (a : Fin M), SetLike.instMembership.mem S (Matrix.vecMulVec (x a) (Pi.instStarForall.star (x a)))) →                   Exists fun N =>                     And (instLENat.le N K)                       (SchurMixedUnitaryRankAllRanks.HasToroidalDecomp                         (Finset.univ.sum fun a =>                           instHSMul.hSMul (Complex.ofReal (w a))                             (Matrix.vecMulVec (x a) (Pi.instStarForall.star (x a))))                         N)",
+      "SchurMixedUnitaryRankAllRanks.exists_rat_pos_sum_lt_avoid_hyperplanes": "∀ {D : Nat},   instLTNat.lt 0 D →     ∀ (L : List (Prod (Fin D → Real) Real)),       (∀ (p : Prod (Fin D → Real) Real), List.instMembership.mem L p → Exists fun k => Ne (p.fst k) 0) →         Exists fun q =>           And (∀ (k : Fin D), Rat.instLT.lt 0 (q k))             (And (Rat.instLT.lt (Finset.univ.sum fun k => q k) 1)               (∀ (p : Prod (Fin D → Real) Real),                 List.instMembership.mem L p → Ne (Finset.univ.sum fun k => instHMul.hMul (p.fst k) (q k).cast) p.snd))",
+      "SchurMixedUnitaryRankAllRanks.zeta3_eq_exp_ofReal_mul_I": "Eq SchurMixedUnitaryRankAllRanks.zeta3   (Complex.exp (instHMul.hMul (Complex.ofReal (instHDiv.hDiv (instHMul.hMul 2 Real.pi) 3)) Complex.I))",
+      "SchurMixedUnitaryRankAllRanks.zeta3_norm": "Eq (Complex.instNorm.norm SchurMixedUnitaryRankAllRanks.zeta3) 1",
+      "SchurMixedUnitaryRankAllRanks.zeta3_ne_zero": "Ne SchurMixedUnitaryRankAllRanks.zeta3 0",
+      "SchurMixedUnitaryRankAllRanks.zeta3_pow_three": "Eq (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 3) 1",
+      "SchurMixedUnitaryRankAllRanks.zeta3_ne_one": "Ne SchurMixedUnitaryRankAllRanks.zeta3 1",
+      "SchurMixedUnitaryRankAllRanks.zeta3_sum_zero": "Eq   (instHAdd.hAdd (instHAdd.hAdd 1 SchurMixedUnitaryRankAllRanks.zeta3)     (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2))   0",
+      "SchurMixedUnitaryRankAllRanks.star_zeta3": "Eq (StarRing.toStarAddMonoid.star SchurMixedUnitaryRankAllRanks.zeta3)   (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2)",
+      "SchurMixedUnitaryRankAllRanks.star_zeta3_sq": "Eq (StarRing.toStarAddMonoid.star (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2))   SchurMixedUnitaryRankAllRanks.zeta3",
+      "SchurMixedUnitaryRankAllRanks.zeta3_re": "Eq SchurMixedUnitaryRankAllRanks.zeta3.re (Real.instNeg.neg (1 / 2))",
+      "SchurMixedUnitaryRankAllRanks.zeta3_im": "Eq SchurMixedUnitaryRankAllRanks.zeta3.im (instHDiv.hDiv (Real.sqrt 3) 2)",
+      "SchurMixedUnitaryRankAllRanks.zeta3_im_pos": "Real.instLT.lt 0 SchurMixedUnitaryRankAllRanks.zeta3.im",
+      "SchurMixedUnitaryRankAllRanks.zeta3_sq_ne_one": "Ne (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2) 1",
+      "SchurMixedUnitaryRankAllRanks.zeta3_ne_sq": "Ne SchurMixedUnitaryRankAllRanks.zeta3 (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2)",
+      "SchurMixedUnitaryRankAllRanks.eq_one_or_zeta3_of_cube_eq_one": "∀ {u : Complex},   Eq (instHPow.hPow u 3) 1 →     Or (Eq u 1)       (Or (Eq u SchurMixedUnitaryRankAllRanks.zeta3) (Eq u (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2)))",
+      "SchurMixedUnitaryRankAllRanks.seedChirp_norm": "∀ (t : Fin 2) (j i : Fin 3), Eq (Complex.instNorm.norm (SchurMixedUnitaryRankAllRanks.seedChirp t j i)) 1",
+      "SchurMixedUnitaryRankAllRanks.seedChirp_zero": "∀ (t : Fin 2) (j : Fin 3), Eq (SchurMixedUnitaryRankAllRanks.seedChirp t j 0) 1",
+      "SchurMixedUnitaryRankAllRanks.seedChirp_vals": "And   (And (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 0 0 1) SchurMixedUnitaryRankAllRanks.zeta3)     (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 0 0 2) SchurMixedUnitaryRankAllRanks.zeta3))   (And     (And (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 0 1 1) (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2))       (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 0 1 2) 1))     (And       (And (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 0 2 1) 1)         (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 0 2 2) (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2)))       (And         (And (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 1 0 1) (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2))           (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 1 0 2) (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2)))         (And           (And (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 1 1 1) 1)             (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 1 1 2) SchurMixedUnitaryRankAllRanks.zeta3))           (And (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 1 2 1) SchurMixedUnitaryRankAllRanks.zeta3)             (Eq (SchurMixedUnitaryRankAllRanks.seedChirp 1 2 2) 1))))))",
+      "SchurMixedUnitaryRankAllRanks.dft3Adj": "(Fin 3 → Complex) → Fin 3 → Complex",
+      "SchurMixedUnitaryRankAllRanks.dft3Adj_mul_star_eq": "∀ (z : Fin 3 → Complex),   (∀ (i : Fin 3), Eq (Complex.instNorm.norm (z i)) 1) →     ∀ (k : Fin 3),       Eq         (instHMul.hMul (SchurMixedUnitaryRankAllRanks.dft3Adj z k)           (StarRing.toStarAddMonoid.star (SchurMixedUnitaryRankAllRanks.dft3Adj z k)))         (instHAdd.hAdd 1           (instHMul.hMul (Complex.instInv.inv 3)             (instHAdd.hAdd               (instHMul.hMul (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 k.val)                 (instHAdd.hAdd                   (instHAdd.hAdd (instHMul.hMul (z 0) (StarRing.toStarAddMonoid.star (z 1)))                     (instHMul.hMul (z 1) (StarRing.toStarAddMonoid.star (z 2))))                   (instHMul.hMul (z 2) (StarRing.toStarAddMonoid.star (z 0)))))               (instHMul.hMul (StarRing.toStarAddMonoid.star (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 k.val))                 (instHAdd.hAdd                   (instHAdd.hAdd (instHMul.hMul (StarRing.toStarAddMonoid.star (z 0)) (z 1))                     (instHMul.hMul (StarRing.toStarAddMonoid.star (z 1)) (z 2)))                   (instHMul.hMul (StarRing.toStarAddMonoid.star (z 2)) (z 0)))))))",
+      "SchurMixedUnitaryRankAllRanks.seedChirp_cyclic_sum_zero": "∀ (t : Fin 2) (j : Fin 3),   Eq     (instHAdd.hAdd       (instHAdd.hAdd         (instHMul.hMul (SchurMixedUnitaryRankAllRanks.seedChirp t j 0)           (StarRing.toStarAddMonoid.star (SchurMixedUnitaryRankAllRanks.seedChirp t j 1)))         (instHMul.hMul (SchurMixedUnitaryRankAllRanks.seedChirp t j 1)           (StarRing.toStarAddMonoid.star (SchurMixedUnitaryRankAllRanks.seedChirp t j 2))))       (instHMul.hMul (SchurMixedUnitaryRankAllRanks.seedChirp t j 2)         (StarRing.toStarAddMonoid.star (SchurMixedUnitaryRankAllRanks.seedChirp t j 0))))     0",
+      "SchurMixedUnitaryRankAllRanks.seedChirp_fourier_norm": "∀ (t : Fin 2) (j k : Fin 3),   Eq (Complex.instNorm.norm (SchurMixedUnitaryRankAllRanks.dft3Adj (SchurMixedUnitaryRankAllRanks.seedChirp t j) k)) 1",
+      "SchurMixedUnitaryRankAllRanks.cyclic3_root_classification": "∀ {u0 u1 u2 : Complex},   Eq (instHAdd.hAdd (instHAdd.hAdd u0 u1) u2) 0 →     Eq (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul u0 u1) (instHMul.hMul u1 u2)) (instHMul.hMul u2 u0)) 0 →       Eq (instHMul.hMul (instHMul.hMul u0 u1) u2) 1 →         And           (Or (Eq u0 1)             (Or (Eq u0 SchurMixedUnitaryRankAllRanks.zeta3)               (Eq u0 (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2))))           (And             (Or (Eq u1 1)               (Or (Eq u1 SchurMixedUnitaryRankAllRanks.zeta3)                 (Eq u1 (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2))))             (And               (Or (Eq u2 1)                 (Or (Eq u2 SchurMixedUnitaryRankAllRanks.zeta3)                   (Eq u2 (instHPow.hPow SchurMixedUnitaryRankAllRanks.zeta3 2))))               (And (Ne u0 u1) (And (Ne u1 u2) (Ne u0 u2)))))",
+      "SchurMixedUnitaryRankAllRanks.p3_biunimodular_classification": "∀ (z : Fin 3 → Complex),   Eq (z 0) 1 →     (∀ (i : Fin 3), Eq (Complex.instNorm.norm (z i)) 1) →       (∀ (k : Fin 3), Eq (Complex.instNorm.norm (SchurMixedUnitaryRankAllRanks.dft3Adj z k)) 1) →         Exists fun t => Exists fun j => Eq z (SchurMixedUnitaryRankAllRanks.seedChirp t j)",
+      "SchurMixedUnitaryRankAllRanks.seedChirp_injective": "Function.Injective fun p => SchurMixedUnitaryRankAllRanks.seedChirp p.fst p.snd",
+      "SchurMixedUnitaryRankAllRanks.sum_seedChirp_outer": "∀ (t : Fin 2),   Eq     (Finset.univ.sum fun j =>       Matrix.vecMulVec (SchurMixedUnitaryRankAllRanks.seedChirp t j)         (Pi.instStarForall.star (SchurMixedUnitaryRankAllRanks.seedChirp t j)))     (instHSMul.hSMul 3 1)",
+      "SchurMixedUnitaryRankAllRanks.seedSpan5": "Submodule Real (Matrix (Fin 3) (Fin 3) Complex)",
+      "SchurMixedUnitaryRankAllRanks.mem_seedSpan5_props": "∀ {M : Matrix (Fin 3) (Fin 3) Complex},   SetLike.instMembership.mem SchurMixedUnitaryRankAllRanks.seedSpan5 M →     And (Eq M.conjTranspose M)       (And (Eq (M 0 0) (M 1 1))         (And (Eq (M 1 1) (M 2 2))           (And (Eq (M 0 0).im 0) (Eq (instHAdd.hAdd (instHAdd.hAdd (M 0 1) (M 1 2)) (M 2 0)) 0))))",
+      "SchurMixedUnitaryRankAllRanks.seedIdx5": "Fin 5 → Prod (Fin 2) (Fin 3)",
+      "SchurMixedUnitaryRankAllRanks.seedSpan5_five_linearIndependent": "LinearIndependent Real fun k =>   Matrix.vecMulVec     (SchurMixedUnitaryRankAllRanks.seedChirp (SchurMixedUnitaryRankAllRanks.seedIdx5 k).fst       (SchurMixedUnitaryRankAllRanks.seedIdx5 k).snd)     (Pi.instStarForall.star       (SchurMixedUnitaryRankAllRanks.seedChirp (SchurMixedUnitaryRankAllRanks.seedIdx5 k).fst         (SchurMixedUnitaryRankAllRanks.seedIdx5 k).snd))",
+      "SchurMixedUnitaryRankAllRanks.finrank_seedSpan5": "Eq (Module.finrank Real (Subtype fun x => SetLike.instMembership.mem SchurMixedUnitaryRankAllRanks.seedSpan5 x)) 5",
+      "SchurMixedUnitaryRankAllRanks.seedSpan5_mulVec_a_injective": "∀ {t : Real},   Real.instLT.lt 0 t →     Real.instLT.lt t 1 →       ∀ {M : Matrix (Fin 3) (Fin 3) Complex},         SetLike.instMembership.mem SchurMixedUnitaryRankAllRanks.seedSpan5 M →           Eq (M.mulVec (Matrix.vecCons 1 (Matrix.vecCons (Complex.ofReal t) (Matrix.vecCons 0 Matrix.vecEmpty)))) 0 →             Eq M 0",
+      "SchurMixedUnitaryRankAllRanks.liftParam_pos": "∀ (r : Nat),   instLENat.le 3 r → ∀ (k : Fin (instHSub.hSub r 3)), Real.instLT.lt 0 (SchurMixedUnitaryRankAllRanks.liftParam r k)",
+      "SchurMixedUnitaryRankAllRanks.liftParam_lt_one": "∀ (r : Nat),   instLENat.le 3 r → ∀ (k : Fin (instHSub.hSub r 3)), Real.instLT.lt (SchurMixedUnitaryRankAllRanks.liftParam r k) 1",
+      "SchurMixedUnitaryRankAllRanks.liftParam_lt_of_lt": "∀ {r : Nat},   instLENat.le 3 r →     ∀ {j k : Fin (instHSub.hSub r 3)},       instLTFin.lt j k →         Real.instLT.lt (SchurMixedUnitaryRankAllRanks.liftParam r j) (SchurMixedUnitaryRankAllRanks.liftParam r k)",
+      "SchurMixedUnitaryRankAllRanks.liftShift_norm_bounds": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (t : Fin 2) (j : Fin 3) (k : Fin (instHSub.hSub r 3)),       And         (Real.instLE.le (instHSub.hSub 1 (SchurMixedUnitaryRankAllRanks.liftParam r k))           (Complex.instNorm.norm (SchurMixedUnitaryRankAllRanks.liftShift r t j k)))         (Real.instLE.le (Complex.instNorm.norm (SchurMixedUnitaryRankAllRanks.liftShift r t j k))           (instHAdd.hAdd 1 (SchurMixedUnitaryRankAllRanks.liftParam r k)))",
+      "SchurMixedUnitaryRankAllRanks.liftShift_normSq_pos": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (t : Fin 2) (j : Fin 3) (k : Fin (instHSub.hSub r 3)),       Real.instLT.lt 0 (MonoidWithZeroHom.funLike.coe Complex.normSq (SchurMixedUnitaryRankAllRanks.liftShift r t j k))",
+      "SchurMixedUnitaryRankAllRanks.liftShift_normSq_lt_four": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (t : Fin 2) (j : Fin 3) (k : Fin (instHSub.hSub r 3)),       Real.instLT.lt (MonoidWithZeroHom.funLike.coe Complex.normSq (SchurMixedUnitaryRankAllRanks.liftShift r t j k)) 4",
+      "SchurMixedUnitaryRankAllRanks.liftShift_ne_zero": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (t : Fin 2) (j : Fin 3) (k : Fin (instHSub.hSub r 3)), Ne (SchurMixedUnitaryRankAllRanks.liftShift r t j k) 0",
+      "SchurMixedUnitaryRankAllRanks.liftRad": "(r : Nat) → Fin 2 → Fin 3 → Fin (instHSub.hSub r 3) → Real",
+      "SchurMixedUnitaryRankAllRanks.liftRad_sq_inner_pos": "∀ {L : Complex},   Real.instLT.lt 0 (MonoidWithZeroHom.funLike.coe Complex.normSq L) →     Real.instLT.lt (MonoidWithZeroHom.funLike.coe Complex.normSq L) 4 →       Real.instLT.lt 0 (instHSub.hSub (Real.instInv.inv (MonoidWithZeroHom.funLike.coe Complex.normSq L)) (1 / 4))",
+      "SchurMixedUnitaryRankAllRanks.liftRad_pos": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (t : Fin 2) (j : Fin 3) (k : Fin (instHSub.hSub r 3)),       Real.instLT.lt 0 (SchurMixedUnitaryRankAllRanks.liftRad r t j k)",
+      "SchurMixedUnitaryRankAllRanks.liftOffset_ne_zero": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (t : Fin 2) (j : Fin 3) (k : Fin (instHSub.hSub r 3)), Ne (SchurMixedUnitaryRankAllRanks.liftOffset r t j k) 0",
+      "SchurMixedUnitaryRankAllRanks.unit_circle_sol_norm": "∀ {L : Complex},   Real.instLT.lt 0 (MonoidWithZeroHom.funLike.coe Complex.normSq L) →     Real.instLT.lt (MonoidWithZeroHom.funLike.coe Complex.normSq L) 4 →       ∀ (b : Bool),         have rad := (instHSub.hSub (Real.instInv.inv (MonoidWithZeroHom.funLike.coe Complex.normSq L)) (1 / 4)).sqrt;         have y :=           instHAdd.hAdd (Complex.instNeg.neg (instHDiv.hDiv L 2))             (instHMul.hMul (ite (Eq b Bool.true) 1 (-1))               (instHMul.hMul (instHMul.hMul Complex.I L) (Complex.ofReal rad)));         And (Eq (Complex.instNorm.norm y) 1) (Eq (Complex.instNorm.norm (instHAdd.hAdd y L)) 1)",
+      "SchurMixedUnitaryRankAllRanks.unit_circle_intersection_eq": "∀ {L y : Complex},   Real.instLT.lt 0 (MonoidWithZeroHom.funLike.coe Complex.normSq L) →     Real.instLT.lt (MonoidWithZeroHom.funLike.coe Complex.normSq L) 4 →       Eq (Complex.instNorm.norm y) 1 →         Eq (Complex.instNorm.norm (instHAdd.hAdd y L)) 1 →           Exists fun b =>             Eq y               (instHAdd.hAdd (Complex.instNeg.neg (instHDiv.hDiv L 2))                 (instHMul.hMul (ite (Eq b Bool.true) 1 (-1))                   (instHMul.hMul (instHMul.hMul Complex.I L)                     (Complex.ofReal                       (instHSub.hSub (Real.instInv.inv (MonoidWithZeroHom.funLike.coe Complex.normSq L))                           (1 / 4)).sqrt))))",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_topLeft": "∀ (r : Nat) (i j : Fin r), Eq (SchurMixedUnitaryRankAllRanks.liftedFrame r i ⟨j.val, ⋯⟩) (ite (Eq i j) 1 0)",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lt_r": "∀ (r : Nat) (v : Fin r → Complex) (μ : Fin (instHMul.hMul 2 r)) (hμ : instLTNat.lt μ.val r),   Eq ((SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec v μ) (v ⟨μ.val, hμ⟩)",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_fourier": "∀ (r : Nat) (hr : instLENat.le 3 r) (v : Fin r → Complex) (k : Fin 3),   Eq ((SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec v ⟨instHAdd.hAdd r k.val, ⋯⟩)     (SchurMixedUnitaryRankAllRanks.dft3Adj (fun i => v ⟨i.val, ⋯⟩) k)",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lift": "∀ (r : Nat) (hr : instLENat.le 3 r) (v : Fin r → Complex) (k : Fin (instHSub.hSub r 3)),   Eq ((SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec v ⟨instHAdd.hAdd (instHAdd.hAdd r 3) k.val, ⋯⟩)     (instHAdd.hAdd       (instHAdd.hAdd (v ⟨0, ⋯⟩)         (instHMul.hMul (Complex.ofReal (SchurMixedUnitaryRankAllRanks.liftParam r k)) (v ⟨1, ⋯⟩)))       (v ⟨instHAdd.hAdd 3 k.val, ⋯⟩))",
+      "SchurMixedUnitaryRankAllRanks.liftedPreimage_lt_three": "∀ (r : Nat) (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))) (i : Fin r) (hi : instLTNat.lt i.val 3),   Eq (SchurMixedUnitaryRankAllRanks.liftedPreimage r s i)     (SchurMixedUnitaryRankAllRanks.seedChirp s.fst s.snd.fst ⟨i.val, hi⟩)",
+      "SchurMixedUnitaryRankAllRanks.liftedPreimage_ge_three": "∀ (r : Nat) (hr : instLENat.le 3 r) (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)))   (k : Fin (instHSub.hSub r 3)),   Eq (SchurMixedUnitaryRankAllRanks.liftedPreimage r s ⟨instHAdd.hAdd 3 k.val, ⋯⟩)     (instHAdd.hAdd (Complex.instNeg.neg (instHDiv.hDiv (SchurMixedUnitaryRankAllRanks.liftShift r s.fst s.snd.fst k) 2))       (instHMul.hMul (ite (Eq (s.snd.snd k) Bool.true) 1 (-1))         (SchurMixedUnitaryRankAllRanks.liftOffset r s.fst s.snd.fst k)))",
+      "SchurMixedUnitaryRankAllRanks.liftedPreimage_zero": "∀ (r : Nat) (hr : instLENat.le 3 r) (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))),   Eq (SchurMixedUnitaryRankAllRanks.liftedPreimage r s ⟨0, ⋯⟩) 1",
+      "SchurMixedUnitaryRankAllRanks.liftedAtomVec_unimodular": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))) (μ : Fin (instHMul.hMul 2 r)),       Eq (Complex.instNorm.norm (SchurMixedUnitaryRankAllRanks.liftedAtomVec r s μ)) 1",
+      "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive": "∀ (r : Nat),   instLENat.le 3 r →     And       (∀ (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))) (μ : Fin (instHMul.hMul 2 r)),         Eq (Complex.instNorm.norm (SchurMixedUnitaryRankAllRanks.liftedAtomVec r s μ)) 1)       (And (Function.Injective (SchurMixedUnitaryRankAllRanks.liftedAtomMat r))         (∀ (x : Fin (instHMul.hMul 2 r) → Complex) (v : Fin r → Complex),           (∀ (μ : Fin (instHMul.hMul 2 r)), Eq (Complex.instNorm.norm (x μ)) 1) →             Eq x ((SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec v) →               Exists fun s =>                 Eq (Matrix.vecMulVec x (Pi.instStarForall.star x)) (SchurMixedUnitaryRankAllRanks.liftedAtomMat r s)))",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_conj_vecMulVec": "∀ (r : Nat) (c : Fin r → Complex),   Eq     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose         (Matrix.vecMulVec c (Pi.instStarForall.star c)))       (SchurMixedUnitaryRankAllRanks.liftedFrame r))     (Matrix.vecMulVec ((SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec c)       (Pi.instStarForall.star ((SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec c)))",
+      "SchurMixedUnitaryRankAllRanks.liftedYMat": "(r : Nat) → Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Matrix (Fin r) (Fin r) Complex",
+      "SchurMixedUnitaryRankAllRanks.liftedAtomMat_eq_frame_conj": "∀ (r : Nat) (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))),   Eq (SchurMixedUnitaryRankAllRanks.liftedAtomMat r s)     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose         (SchurMixedUnitaryRankAllRanks.liftedYMat r s))       (SchurMixedUnitaryRankAllRanks.liftedFrame r))",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_conj_topLeft": "∀ (r : Nat) (Y : Matrix (Fin r) (Fin r) Complex) (a b : Fin r),   Eq     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose Y)       (SchurMixedUnitaryRankAllRanks.liftedFrame r) ⟨a.val, ⋯⟩ ⟨b.val, ⋯⟩)     (Y a b)",
+      "SchurMixedUnitaryRankAllRanks.liftedFrameConjLin": "(r : Nat) →   LinearMap (RingHom.id Real) (Matrix (Fin r) (Fin r) Complex)     (Matrix (Fin (instHMul.hMul 2 r)) (Fin (instHMul.hMul 2 r)) Complex)",
+      "SchurMixedUnitaryRankAllRanks.liftedFrameConjLin_injective": "∀ (r : Nat), Function.Injective (LinearMap.instFunLike.coe (SchurMixedUnitaryRankAllRanks.liftedFrameConjLin r))",
+      "SchurMixedUnitaryRankAllRanks.hermSubmodule": "(r : Nat) → Submodule Real (Matrix (Fin r) (Fin r) Complex)",
+      "SchurMixedUnitaryRankAllRanks.hermEquiv": "(r : Nat) →   LinearEquiv (RingHom.id Real)     (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.hermSubmodule r) x)     (Prod (Fin r) (Fin r) → Real)",
+      "SchurMixedUnitaryRankAllRanks.finrank_hermSubmodule": "∀ (r : Nat),   Eq     (Module.finrank Real       (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.hermSubmodule r) x))     (instHMul.hMul r r)",
+      "SchurMixedUnitaryRankAllRanks.rowProj": "(r : Nat) → Fin (instHMul.hMul 2 r) → Matrix (Fin r) (Fin r) Complex",
+      "SchurMixedUnitaryRankAllRanks.rowProj_conjTranspose": "∀ (r : Nat) (μ : Fin (instHMul.hMul 2 r)),   Eq (SchurMixedUnitaryRankAllRanks.rowProj r μ).conjTranspose (SchurMixedUnitaryRankAllRanks.rowProj r μ)",
+      "SchurMixedUnitaryRankAllRanks.frameSpanMapC": "(r : Nat) → LinearMap (RingHom.id Complex) (Fin (instHMul.hMul 2 r) → Complex) (Matrix (Fin r) (Fin r) Complex)",
+      "SchurMixedUnitaryRankAllRanks.frameSpanMapR": "(r : Nat) →   LinearMap (RingHom.id Real) (Fin (instHMul.hMul 2 r) → Real)     (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.hermSubmodule r) x)",
+      "SchurMixedUnitaryRankAllRanks.liftedKerGenC": "(r : Nat) → Fin (instHMul.hMul 2 r) → Complex",
+      "SchurMixedUnitaryRankAllRanks.liftedKerGenR": "(r : Nat) → Fin (instHMul.hMul 2 r) → Real",
+      "SchurMixedUnitaryRankAllRanks.liftedKerGenC_mem_ker": "∀ (r : Nat),   instLENat.le 3 r →     SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.frameSpanMapC r).ker       (SchurMixedUnitaryRankAllRanks.liftedKerGenC r)",
+      "SchurMixedUnitaryRankAllRanks.mem_ker_frameSpanMapC_iff": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (c : Fin (instHMul.hMul 2 r) → Complex),       Iff (SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.frameSpanMapC r).ker c)         (Exists fun α => Eq c (instHSMul.hSMul α (SchurMixedUnitaryRankAllRanks.liftedKerGenC r)))",
+      "SchurMixedUnitaryRankAllRanks.finrank_ker_frameSpanMapC": "∀ (r : Nat),   instLENat.le 3 r →     Eq       (Module.finrank Complex         (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.frameSpanMapC r).ker x))       1",
+      "SchurMixedUnitaryRankAllRanks.finrank_range_frameSpanMapC": "∀ (r : Nat),   instLENat.le 3 r →     Eq       (Module.finrank Complex         (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.frameSpanMapC r).range x))       (instHSub.hSub (instHMul.hMul 2 r) 1)",
+      "SchurMixedUnitaryRankAllRanks.finrank_ker_frameSpanMapR": "∀ (r : Nat),   instLENat.le 3 r →     Eq       (Module.finrank Real         (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.frameSpanMapR r).ker x))       1",
+      "SchurMixedUnitaryRankAllRanks.finrank_range_frameSpanMapR": "∀ (r : Nat),   instLENat.le 3 r →     Eq       (Module.finrank Real         (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.frameSpanMapR r).range x))       (instHSub.hSub (instHMul.hMul 2 r) 1)",
+      "SchurMixedUnitaryRankAllRanks.diagEvalMap": "(r : Nat) →   LinearMap (RingHom.id Real)     (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.hermSubmodule r) x)     (Fin (instHMul.hMul 2 r) → Real)",
+      "SchurMixedUnitaryRankAllRanks.ker_diagEval_comp_frameSpanR": "∀ (r : Nat),   Eq ((SchurMixedUnitaryRankAllRanks.diagEvalMap r).comp (SchurMixedUnitaryRankAllRanks.frameSpanMapR r)).ker     (SchurMixedUnitaryRankAllRanks.frameSpanMapR r).ker",
+      "SchurMixedUnitaryRankAllRanks.diffFromZeroMap": "(r : Nat) →   instLENat.le 3 r → LinearMap (RingHom.id Real) (Fin (instHMul.hMul 2 r) → Real) (Fin (instHMul.hMul 2 r) → Real)",
+      "SchurMixedUnitaryRankAllRanks.diagDiffMap": "(r : Nat) →   instLENat.le 3 r →     LinearMap (RingHom.id Real)       (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.hermSubmodule r) x)       (Fin (instHMul.hMul 2 r) → Real)",
+      "SchurMixedUnitaryRankAllRanks.finrank_ker_diagDiffMap_le": "∀ (r : Nat) (hr : instLENat.le 3 r),   instLENat.le     (Module.finrank Real       (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.diagDiffMap r hr).ker x))     (instHAdd.hAdd (instHPow.hPow (instHSub.hSub r 1) 2) 1)",
+      "SchurMixedUnitaryRankAllRanks.liftedYSpan": "(r : Nat) → Submodule Real (Matrix (Fin r) (Fin r) Complex)",
+      "SchurMixedUnitaryRankAllRanks.liftedYMat_conjTranspose": "∀ (r : Nat) (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))),   Eq (SchurMixedUnitaryRankAllRanks.liftedYMat r s).conjTranspose (SchurMixedUnitaryRankAllRanks.liftedYMat r s)",
+      "SchurMixedUnitaryRankAllRanks.finrank_liftedYSpan_le": "∀ (r : Nat),   instLENat.le 3 r →     instLENat.le       (Module.finrank Real         (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.liftedYSpan r) x))       (instHAdd.hAdd (instHPow.hPow (instHSub.hSub r 1) 2) 1)",
+      "SchurMixedUnitaryRankAllRanks.seedBlockProj": "(r : Nat) →   instLENat.le 3 r → LinearMap (RingHom.id Real) (Matrix (Fin r) (Fin r) Complex) (Matrix (Fin 3) (Fin 3) Complex)",
+      "SchurMixedUnitaryRankAllRanks.crossBlockProj": "(r : Nat) →   instLENat.le 3 r →     LinearMap (RingHom.id Real) (Matrix (Fin r) (Fin r) Complex) (Fin (instHSub.hSub r 3) → Fin 3 → Complex)",
+      "SchurMixedUnitaryRankAllRanks.finrank_liftedYSpan_eq": "∀ (r : Nat),   instLENat.le 3 r →     Eq       (Module.finrank Real         (Subtype fun x => SetLike.instMembership.mem (SchurMixedUnitaryRankAllRanks.liftedYSpan r) x))       (instHAdd.hAdd (instHPow.hPow (instHSub.hSub r 1) 2) 1)",
+      "SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq": "∀ (r : Nat),   instLENat.le 3 r →     Eq       (Module.finrank Real         (Subtype fun x =>           SetLike.instMembership.mem             (Submodule.span Real (Set.range fun s => SchurMixedUnitaryRankAllRanks.liftedAtomMat r s)) x))       (instHAdd.hAdd (instHPow.hPow (instHSub.hSub r 1) 2) 1)",
+      "SchurMixedUnitaryRankAllRanks.liftedYChannel": "(r : Nat) → (Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Real) → Matrix (Fin r) (Fin r) Complex",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_eq_frame_conj": "∀ (r : Nat) (w : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Real),   Eq (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w)     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose         (SchurMixedUnitaryRankAllRanks.liftedYChannel r w))       (SchurMixedUnitaryRankAllRanks.liftedFrame r))",
+      "SchurMixedUnitaryRankAllRanks.liftedYChannel_conjTranspose": "∀ (r : Nat) (w : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Real),   Eq (SchurMixedUnitaryRankAllRanks.liftedYChannel r w).conjTranspose (SchurMixedUnitaryRankAllRanks.liftedYChannel r w)",
+      "SchurMixedUnitaryRankAllRanks.liftedPreimage_orth_zero": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (v : Fin r → Complex),       (∀ (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))),           Eq             (Finset.univ.sum fun i =>               instHMul.hMul (StarRing.toStarAddMonoid.star (SchurMixedUnitaryRankAllRanks.liftedPreimage r s i)) (v i))             0) →         Eq v 0",
+      "SchurMixedUnitaryRankAllRanks.liftedYChannel_mulVec_injective": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (w : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Real),       (∀ (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))), Real.instLT.lt 0 (w s)) →         Function.Injective (LinearMap.instFunLike.coe (SchurMixedUnitaryRankAllRanks.liftedYChannel r w).mulVecLin)",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_isCorrelation": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (w : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Real),       (∀ (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))), Real.instLE.le 0 (w s)) →         Eq (Finset.univ.sum fun s => w s) 1 →           SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w)",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_rank_eq": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (w : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Real),       (∀ (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))), Real.instLT.lt 0 (w s)) →         Eq (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w).rank r",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_opSys_rank_eq": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (w : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Real),       (∀ (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))), Real.instLT.lt 0 (w s)) →         Eq           (SchurMixedUnitaryRankAllRanks.hadamard (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w)               ((SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w).map StarRing.toStarAddMonoid.star)).rank           (instHSub.hSub (instHMul.hMul 2 r) 1)",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks": "∀ (r : Nat),   instLENat.le 3 r →     ∀ (w : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool)) → Real),       (∀ (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))), Real.instLT.lt 0 (w s)) →         Eq (Finset.univ.sum fun s => w s) 1 →           And             (SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w))             (And (Eq (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w).rank r)               (Eq                 (SchurMixedUnitaryRankAllRanks.hadamard (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w)                     ((SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w).map StarRing.toStarAddMonoid.star)).rank                 (instHSub.hSub (instHMul.hMul 2 r) 1)))",
+      "SchurMixedUnitaryRankAllRanks.toroidal_atom_in_range_liftedFrame": "∀ {r N : Nat} (Y : Matrix (Fin r) (Fin r) Complex) (w : Fin N → Real) (x : Fin N → Fin (instHMul.hMul 2 r) → Complex),   (∀ (a : Fin N), Real.instLT.lt 0 (w a)) →     Eq         (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul           (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose             Y)           (SchurMixedUnitaryRankAllRanks.liftedFrame r))         (Finset.univ.sum fun a =>           instHSMul.hSMul (Complex.ofReal (w a)) (Matrix.vecMulVec (x a) (Pi.instStarForall.star (x a)))) →       ∀ (a : Fin N),         Eq (x a) ((SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec fun z => x a ⟨z.val, ⋯⟩)",
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks": "∀ (r : Nat),   instLENat.le 3 r →     Exists fun w =>       And (∀ (s : Prod (Fin 2) (Prod (Fin 3) (Fin (instHSub.hSub r 3) → Bool))), Rat.instLT.lt 0 (w s))         (And (Eq (Finset.univ.sum fun s => w s) 1)           (And             (SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix               (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun s => (w s).cast))             (And (Eq (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun s => (w s).cast).rank r)               (And                 (Eq                   (SchurMixedUnitaryRankAllRanks.hadamard                       (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun s => (w s).cast)                       ((SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun s => (w s).cast).map                         StarRing.toStarAddMonoid.star)).rank                   (instHSub.hSub (instHMul.hMul 2 r) 1))                 (SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank                   (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun s => (w s).cast)                   (instHAdd.hAdd (instHPow.hPow (instHSub.hSub r 1) 2) 1))))))",
+      "SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten": "And   (SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix     (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights))   (And (Eq (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights).rank 4)     (And       (Eq         (SchurMixedUnitaryRankAllRanks.hadamard             (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights)             ((SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights).map               StarRing.toStarAddMonoid.star)).rank         7)       (SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank         (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights) 10)))"
+    },
+    "verify_axiom_queries_count": 126,
+    "trusted_definition_surface": [
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_fourier._proof_2 (SchurMixedUnitaryRankAllRanks.LiftedFrame)",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_fourier._proof_4 (SchurMixedUnitaryRankAllRanks.LiftedFrame)",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lift._proof_2 (SchurMixedUnitaryRankAllRanks.LiftedFrame)",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lift._proof_4 (SchurMixedUnitaryRankAllRanks.LiftedFrame)",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lift._proof_6 (SchurMixedUnitaryRankAllRanks.LiftedFrame)",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_mulVec_lift._proof_8 (SchurMixedUnitaryRankAllRanks.LiftedFrame)",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame_topLeft._proof_1 (SchurMixedUnitaryRankAllRanks.LiftedFrame)"
+    ],
+    "custom_definition_count": 7,
+    "spec_comparator_checked": 22,
+    "spec_comparator_theorems_checked": 6,
+    "spec_comparator_definitions_checked": 16,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal": "∀ {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ), SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix B → ∀ (N : ℕ), SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp B N ↔ SchurMixedUnitaryRankAllRanks.HasToroidalDecomp B N",
+      "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive": "∀ (r : ℕ), 3 ≤ r → (∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) (μ : Fin (2 * r)), ‖SchurMixedUnitaryRankAllRanks.liftedAtomVec r s μ‖ = 1) ∧ Function.Injective (SchurMixedUnitaryRankAllRanks.liftedAtomMat r) ∧ ∀ (x : Fin (2 * r) → ℂ) (v : Fin r → ℂ), (∀ (μ : Fin (2 * r)), ‖x μ‖ = 1) → x = (SchurMixedUnitaryRankAllRanks.liftedFrame r).conjTranspose.mulVec v → ∃ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)), Matrix.vecMulVec x (star x) = SchurMixedUnitaryRankAllRanks.liftedAtomMat r s",
+      "SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq": "∀ (r : ℕ), 3 ≤ r → Module.finrank ℝ ↥(Submodule.span ℝ (Set.range fun (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) => SchurMixedUnitaryRankAllRanks.liftedAtomMat r s)) = (r - 1) ^ 2 + 1",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks": "∀ (r : ℕ), 3 ≤ r → ∀ (w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ), (∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)), 0 < w s) → ∑ s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool), w s = 1 → SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w) ∧ (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w).rank = r ∧ (SchurMixedUnitaryRankAllRanks.hadamard (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w) ((SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r w).map star)).rank = 2 * r - 1",
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks": "∀ (r : ℕ), 3 ≤ r → ∃ (w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℚ), (∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)), 0 < w s) ∧ ∑ s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool), w s = 1 ∧ SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) => ↑(w s)) ∧ (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) => ↑(w s)).rank = r ∧ (SchurMixedUnitaryRankAllRanks.hadamard (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) => ↑(w s)) ((SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) => ↑(w s)).map star)).rank = 2 * r - 1 ∧ SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix r fun (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)) => ↑(w s)) ((r - 1) ^ 2 + 1)",
+      "SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten": "SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights) ∧ (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights).rank = 4 ∧ (SchurMixedUnitaryRankAllRanks.hadamard (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights) ((SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights).map star)).rank = 7 ∧ SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank (SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights) 10"
+    },
+    "statement_sha256": {
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal": "48afa95dd58d7daeab31b8f6e17180cb58d685bbd8f3bc4b2d0c8699ae020225",
+      "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive": "dba7acfb3eedcdb73577418bf1777e32c4adf5f739991259faffc8af3f926782",
+      "SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq": "3460de980ee0bd77ffdc2d59f45036e9a10d0ccfb2159b5800c4e97d8cc39c42",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks": "7bb54773053c79bd062d5c523fa0373490eab692431f43567d87ba2c1abc25bd",
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks": "350f87265807cfb04b780356a475305320c2f69cc97b393bf95252c183fea448",
+      "SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten": "671ec973bf6d7d6275d927a68c24785984b44602c7ff991a1d45fe97f11df5fe"
+    },
+    "binders": {
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal": 4,
+      "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive": 2,
+      "SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq": 2,
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks": 5,
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks": 2,
+      "SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten": 0
+    },
+    "witness_coverage": {
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal": "required",
+      "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive": "required",
+      "SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq": "required",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks": "required",
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks": "required",
+      "SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten": "inapplicable"
+    },
+    "nonvacuity": {
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal": "∃ (n : ℕ) (B : Matrix (Fin n) (Fin n) ℂ) (_ : SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix B) (N : ℕ), True",
+      "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive": "∃ (r : ℕ) (_ : 3 ≤ r), True",
+      "SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq": "∃ (r : ℕ) (_ : 3 ≤ r), True",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks": "∃ (r : ℕ) (_ : 3 ≤ r) (w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ) (_ : ∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)), 0 < w s) (_ : ∑ s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool), w s = 1), True",
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks": "∃ (r : ℕ) (_ : 3 ≤ r), True",
+      "SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten": "True"
+    },
+    "witnesses": {
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks": [
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftedChannelMatrix_ranks_nonvacuous"
+      ],
+      "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive": [
+        "SchurMixedUnitaryRankAllRanks.Sanity.lifted_atoms_unimodular_and_exhaustive_nonvacuous",
+        "SchurMixedUnitaryRankAllRanks.Sanity.lifted_span_finrank_eq_nonvacuous",
+        "SchurMixedUnitaryRankAllRanks.Sanity.schur_mixed_unitary_rank_all_ranks_nonvacuous"
+      ],
+      "SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq": [
+        "SchurMixedUnitaryRankAllRanks.Sanity.lifted_atoms_unimodular_and_exhaustive_nonvacuous",
+        "SchurMixedUnitaryRankAllRanks.Sanity.lifted_span_finrank_eq_nonvacuous",
+        "SchurMixedUnitaryRankAllRanks.Sanity.schur_mixed_unitary_rank_all_ranks_nonvacuous"
+      ],
+      "SchurMixedUnitaryRankAllRanks.r4_explicit_rank_ten": [],
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal": [
+        "SchurMixedUnitaryRankAllRanks.Sanity.schur_mixed_unitary_iff_toroidal_nonvacuous"
+      ],
+      "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks": [
+        "SchurMixedUnitaryRankAllRanks.Sanity.lifted_atoms_unimodular_and_exhaustive_nonvacuous",
+        "SchurMixedUnitaryRankAllRanks.Sanity.lifted_span_finrank_eq_nonvacuous",
+        "SchurMixedUnitaryRankAllRanks.Sanity.schur_mixed_unitary_rank_all_ranks_nonvacuous"
+      ]
+    },
+    "surface": [
+      "SchurMixedUnitaryRankAllRanks.HasToroidalDecomp",
+      "SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp",
+      "SchurMixedUnitaryRankAllRanks.hadamard",
+      "SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame",
+      "SchurMixedUnitaryRankAllRanks.liftParam",
+      "SchurMixedUnitaryRankAllRanks.zeta3",
+      "SchurMixedUnitaryRankAllRanks.liftedAtomMat",
+      "SchurMixedUnitaryRankAllRanks.liftedAtomVec",
+      "SchurMixedUnitaryRankAllRanks.liftedPreimage",
+      "SchurMixedUnitaryRankAllRanks.liftOffset",
+      "SchurMixedUnitaryRankAllRanks.liftShift",
+      "SchurMixedUnitaryRankAllRanks.seedChirp",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix",
+      "SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank",
+      "SchurMixedUnitaryRankAllRanks.r4WitnessWeights"
+    ],
+    "domain_model_surface": [
+      "SchurMixedUnitaryRankAllRanks.HasToroidalDecomp",
+      "SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp",
+      "SchurMixedUnitaryRankAllRanks.hadamard",
+      "SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix",
+      "SchurMixedUnitaryRankAllRanks.liftedFrame",
+      "SchurMixedUnitaryRankAllRanks.liftParam",
+      "SchurMixedUnitaryRankAllRanks.zeta3",
+      "SchurMixedUnitaryRankAllRanks.liftedAtomMat",
+      "SchurMixedUnitaryRankAllRanks.liftedAtomVec",
+      "SchurMixedUnitaryRankAllRanks.liftedPreimage",
+      "SchurMixedUnitaryRankAllRanks.liftOffset",
+      "SchurMixedUnitaryRankAllRanks.liftShift",
+      "SchurMixedUnitaryRankAllRanks.seedChirp",
+      "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix",
+      "SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank",
+      "SchurMixedUnitaryRankAllRanks.r4WitnessWeights"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftOffset",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftOffset",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftOffset",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftParam",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftParam",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftShift",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftedAtomMat",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftedAtomVec",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix_ranks",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftedFrame",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Complex"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftedFrame",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftedFrame",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftedPreimage",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.liftedPreimage",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.lifted_span_finrank_eq",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "SchurMixedUnitaryRankAllRanks.r4WitnessWeights",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.r4WitnessWeights",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_rank_all_ranks",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "SchurMixedUnitaryRankAllRanks.zeta3",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftedPreimage"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftedPreimage_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftedPreimage 4 (0, 0, fun (x : Fin (4 - 3)) => true) 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.isMixedUnitaryRank_neg",
+        "statement": "¬SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank 1 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.zeta3"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.zeta3_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.zeta3 ^ 3 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.zeta3"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.zeta3_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.zeta3 ≠ 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.lifted_span_finrank_eq_nonvacuous",
+        "statement": "∃ (r : ℕ) (_ : 3 ≤ r), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.seedChirp"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.seedChirp_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.seedChirp 0 0 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftedAtomVec"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomVec_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftedAtomVec 4 (0, 0, fun (x : Fin (4 - 3)) => true) 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.seedChirp"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.seedChirp_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.seedChirp 0 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.hasMixedUnitaryDecomp_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftOffset",
+          "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftOffset_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftOffset 4 0 2 ⟨0, SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1⟩ = Complex.I * (3 / 2) * ↑√(7 / 36)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.hadamard"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.hadamard_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.hadamard 1 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.isMixedUnitaryRank_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.IsMixedUnitaryRank 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftedAtomVec"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomVec_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftedAtomVec 4 (0, 0, fun (x : Fin (4 - 3)) => true) 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.isCorrelationMatrix_neg",
+        "statement": "¬SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix",
+          "SchurMixedUnitaryRankAllRanks.r4WitnessWeights"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftedChannelMatrix_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.HasToroidalDecomp"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.hasToroidalDecomp_neg",
+        "statement": "¬SchurMixedUnitaryRankAllRanks.HasToroidalDecomp 1 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftShift",
+          "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftShift_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftShift 4 0 2 ⟨0, SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1⟩ = 3 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftParam",
+          "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftParam 4 ⟨0, SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1⟩ = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftedFrame"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftedFrame_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftedFrame 3 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftedAtomMat"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomMat_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftedAtomMat 4 (0, 0, fun (x : Fin (4 - 3)) => true) 1 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix",
+          "SchurMixedUnitaryRankAllRanks.r4WitnessWeights"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftedChannelMatrix_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftedChannelMatrix 4 SchurMixedUnitaryRankAllRanks.r4WitnessWeights 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.hasMixedUnitaryDecomp_neg",
+        "statement": "¬SchurMixedUnitaryRankAllRanks.HasMixedUnitaryDecomp 1 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.HasToroidalDecomp"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.hasToroidalDecomp_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.HasToroidalDecomp 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftedFrame"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftedFrame_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftedFrame 3 0 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftShift",
+          "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftShift_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftShift 4 0 2 ⟨0, SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1⟩ ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftOffset",
+          "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftOffset_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftOffset 4 0 2 ⟨0, SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1⟩ ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftParam",
+          "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftParam 4 ⟨0, SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos._proof_1⟩ ≠ 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.schur_mixed_unitary_rank_all_ranks_nonvacuous",
+        "statement": "∃ (r : ℕ) (_ : 3 ≤ r), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.schur_mixed_unitary_iff_toroidal_nonvacuous",
+        "statement": "∃ (n : ℕ) (B : Matrix (Fin n) (Fin n) ℂ) (_ : SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix B) (x : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.hadamard"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.hadamard_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.hadamard 1 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.r4WitnessWeights"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.r4WitnessWeights_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.r4WitnessWeights (0, 0, fun (x : Fin (4 - 3)) => false) ≠ 1 / 78"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftedAtomMat"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomMat_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftedAtomMat 4 (0, 0, fun (x : Fin (4 - 3)) => true) 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.isCorrelationMatrix_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.IsCorrelationMatrix 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.r4WitnessWeights"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.r4WitnessWeights_pos",
+        "statement": "SchurMixedUnitaryRankAllRanks.r4WitnessWeights (0, 0, fun (x : Fin (4 - 3)) => true) = 1 / 78"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.lifted_atoms_unimodular_and_exhaustive_nonvacuous",
+        "statement": "∃ (r : ℕ) (_ : 3 ≤ r), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "SchurMixedUnitaryRankAllRanks.liftedPreimage"
+        ],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftedPreimage_neg",
+        "statement": "SchurMixedUnitaryRankAllRanks.liftedPreimage 4 (0, 0, fun (x : Fin (4 - 3)) => true) 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "SchurMixedUnitaryRankAllRanks.Sanity.liftedChannelMatrix_ranks_nonvacuous",
+        "statement": "∃ (r : ℕ) (_ : 3 ≤ r) (w : Fin 2 × Fin 3 × (Fin (r - 3) → Bool) → ℝ) (_ : ∀ (s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool)), 0 < w s) (_ : ∑ s : Fin 2 × Fin 3 × (Fin (r - 3) → Bool), w s = 1), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "SchurMixedUnitaryRankAllRanks.Sanity.hadamard_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.hasMixedUnitaryDecomp_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.hasToroidalDecomp_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.isCorrelationMatrix_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.isMixedUnitaryRank_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftOffset_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftShift_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomMat_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomVec_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftedChannelMatrix_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftedFrame_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftedPreimage_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.r4WitnessWeights_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.seedChirp_pos",
+        "SchurMixedUnitaryRankAllRanks.Sanity.zeta3_pos"
+      ],
+      "negative": [
+        "SchurMixedUnitaryRankAllRanks.Sanity.hadamard_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.hasMixedUnitaryDecomp_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.hasToroidalDecomp_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.isCorrelationMatrix_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.isMixedUnitaryRank_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftOffset_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftParam_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftShift_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomMat_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftedAtomVec_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftedChannelMatrix_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftedFrame_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.liftedPreimage_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.r4WitnessWeights_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.seedChirp_neg",
+        "SchurMixedUnitaryRankAllRanks.Sanity.zeta3_neg"
+      ]
+    }
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "df6516ab46bcfeaa524106f0fe0911fbdd1c11e26a25655cb16717201e51d7f0",
+      "reader_sha256": "c626776b0bc04b03d3e38b4bccf06c4bf21e9c5141684560c743fce50f4b6b84",
+      "reason": "manifest-name-sync"
+    }
+  }
+}

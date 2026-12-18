@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it as below."
+title: "SchurMixedUnitaryRankAllRanks: Unconditional Quadratic Mixed-Unitary Rank (r - 1)^2 + 1 at Every Choi Rank r >= 3"
+type: software
+authors:
+  - family-names: Hughes
+    given-names: Tyler B.
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: Apache-2.0
+url: "https://mathdiscoveries.org/results/schur-mixed-unitary-rank-all-ranks"
+abstract: >-
+  Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization establishing
+  unconditionally, with zero external hypotheses, that for every integer Choi
+  rank r >= 3 (prime and composite alike) there exists a strictly positive
+  rational probability weight vector w yielding a 2r x 2r Schur channel of Choi
+  rank r, Kraus operator-system dimension s = 2r - 1, and exact mixed-unitary
+  rank N = (r - 1)^2 + 1 = r^2 - 2r + 2, together with an explicit rational
+  witness (1, 2, ..., 12)/78 attaining exact mixed-unitary rank 10 at the first
+  composite Choi rank r = 4 (s = 7). Proves all 6 of 6 tracked compared
+  statements (2 core theorems plus 4 supporting statements) unconditionally in
+  Solution.lean and the SchurMixedUnitaryRankAllRanks library with zero sorry
+  outside Challenge.lean, zero native_decide, and standard axioms {propext,
+  Classical.choice, Quot.sound} only. Generated and checked by AI systems. No
+  human mathematician has yet refereed the proof.

@@ -1,0 +1,93 @@
+{
+  "title": "SchurMixedUnitaryRankAllRanks: Unconditional Quadratic Mixed-Unitary Rank (r - 1)^2 + 1 at Every Choi Rank r >= 3",
+  "upload_type": "software",
+  "description": "Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization establishing unconditionally, with zero external hypotheses, that for every integer Choi rank r >= 3 (prime and composite alike) there exists a strictly positive rational probability weight vector w yielding a 2r x 2r Schur channel Phi_{B_w} of Choi rank r, Kraus operator-system dimension s = 2r - 1, and exact mixed-unitary rank N = (r - 1)^2 + 1 = r^2 - 2r + 2, together with an explicit rational-weight witness (1, 2, ..., 12)/78 attaining exact mixed-unitary rank 10 at the first composite Choi rank r = 4 (s = 7). Proves all 6 of 6 tracked compared statements (2 core theorems plus 4 supporting statements) unconditionally in Solution.lean and the SchurMixedUnitaryRankAllRanks library with zero sorry outside Challenge.lean, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only. The 6 unconditional tracked statements cover Girard et al.'s Schur-toroidal equivalence (following O'Meara and Pereira, Theorem 5), exact classification of the 6 * 2^(r - 3) unimodular phase rays of the lifted p = 3 frame (avoiding general prime-length cyclic-root finiteness), exact real span dimension (r - 1)^2 + 1 via a three-layer projection decomposition, exact Choi rank r and operator-system dimension 2r - 1 for every strictly positive probability mixture, the all-ranks existence theorem, and the explicit r = 4 witness. Paired with Zixuan He's upper bound N <= r^2 - r (10.5281/zenodo.25145439), this pins the maximum mixed-unitary rank among Choi-rank-r channels to [(r - 1)^2 + 1, r^2 - r] for every integer r >= 3. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/schur-mixed-unitary-rank-all-ranks",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "quantum channels",
+    "mixed-unitary rank",
+    "Schur channels",
+    "toroidal rank",
+    "mutually unbiased bases"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/schur-mixed-unitary-rank-all-ranks",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2003.14405",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1210.2579",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1807.06491",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25145439",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25158062",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/0803.2629",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2402.04731",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.1088/0305-4470/14/12/019",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0003-4916(89)90322-9",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/quant-ph/0410120",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1506.06738",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/03081087.2012.661427",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1063/1.5066242",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}
