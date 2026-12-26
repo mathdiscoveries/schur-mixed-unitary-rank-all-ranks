@@ -1,0 +1,1840 @@
+{
+  "checks": [
+    {
+      "detail": "rho^2 == 39/7",
+      "name": "exact_rho_sq",
+      "ok": true
+    },
+    {
+      "detail": "omega^3 == 1",
+      "name": "omega_cube",
+      "ok": true
+    },
+    {
+      "detail": "1 + omega + omega^2 == 0",
+      "name": "omega_sum",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_0_0_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_0_0_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_0_0_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_ac1_0_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_0_0_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_0_0_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_0_0_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_0_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_0_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_0_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_ac1_0_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_0_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_0_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_0_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_0_2_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_0_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_0_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_ac1_0_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_0_2_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_0_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_0_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_1_0_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_1_0_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_1_0_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_ac1_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_1_0_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_1_0_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_1_0_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_1_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_1_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_1_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_ac1_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_1_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_1_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_1_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_1_2_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_1_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_z_norm_1_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_ac1_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_1_2_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_1_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_f_norm_1_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p3_biunim_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_0_0_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_0_0_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_0_0_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_0_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_0_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_0_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_0_2_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_0_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_0_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_1_0_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_1_0_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_1_0_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_1_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_1_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_1_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_1_2_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_1_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_sum_id_1_2_2",
+      "ok": true
+    },
+    {
+      "detail": "Exact Q-linear rank of the 6 seed projectors is 5",
+      "name": "seed_q_rank_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_0_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_0_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_0_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_0_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_0_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_0_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_2_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_2_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_2_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_2_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_3_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_3_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_3_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_4_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_4_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_4_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_4_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_5_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_5_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_5_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_5_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_rat_5_5",
+      "ok": true
+    },
+    {
+      "detail": "eig=18",
+      "name": "seed_gram_eig_0",
+      "ok": true
+    },
+    {
+      "detail": "eig=9",
+      "name": "seed_gram_eig_1",
+      "ok": true
+    },
+    {
+      "detail": "eig=9",
+      "name": "seed_gram_eig_2",
+      "ok": true
+    },
+    {
+      "detail": "eig=9",
+      "name": "seed_gram_eig_3",
+      "ok": true
+    },
+    {
+      "detail": "eig=9",
+      "name": "seed_gram_eig_4",
+      "ok": true
+    },
+    {
+      "detail": "eig=0",
+      "name": "seed_gram_eig_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_0_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_0_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_0_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_0_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_0_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_2_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_2_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_2_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_3_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_3_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "seed_gram_orth_4_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_rad_a_sq",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_rad_b_sq",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_rho_rad_ratio",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_L_normsq_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_-1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_-1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_-1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_-1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_-1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_-1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_-1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_0_-1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_L_normsq_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_-1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_-1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_-1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_-1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_-1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_-1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_-1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_1_-1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_L_normsq_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_-1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_-1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_-1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_-1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_-1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_-1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_-1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_2_-1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_L_normsq_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_-1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_-1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_-1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_-1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_-1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_-1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_-1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_3_-1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_L_normsq_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_-1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_-1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_-1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_-1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_-1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_-1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_-1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_4_-1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_L_normsq_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_-1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_-1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_-1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_-1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_-1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_-1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_-1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_x_norm_5_-1_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_atom_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_0_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_0_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_0_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_0_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_2_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_2_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_3_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_even_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_0_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_0_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_0_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_0_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_2_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_2_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_3_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_ker_odd_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_w_sum",
+      "ok": true
+    },
+    {
+      "detail": "total=220, parallel=124, det_nz=96",
+      "name": "r4_no_concurrent_triples",
+      "ok": true
+    },
+    {
+      "detail": "vertices=8, supports=[10, 10]",
+      "name": "r4_wstar_polygon_exact",
+      "ok": true
+    },
+    {
+      "detail": "rational vertices=[(Fraction(-3, 2), Fraction(1, 2), (0, 1)), (Fraction(15, 2), Fraction(-1, 2), (6, 7))]",
+      "name": "r4_has_rational_vertex",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r4_pick_sum_78",
+      "ok": true
+    },
+    {
+      "detail": "v2=(15/2, -1/2), zeros=(6, 7)",
+      "name": "r4_second_rat_vertex_ok",
+      "ok": true
+    },
+    {
+      "detail": "active=[0, 1, 4, 5, 6, 7, 8, 9], redundant=[2, 3, 10, 11]",
+      "name": "r4_active_facets_exact",
+      "ok": true
+    },
+    {
+      "detail": "uniform vertices=4, min_supp=6",
+      "name": "r4_uniform_fails",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "layer_sum_r3",
+      "ok": true
+    },
+    {
+      "detail": "r=3: rk=5, expected=5, piv=4.500e+00, rem=1.776e-15",
+      "name": "cov_rank_r3",
+      "ok": true
+    },
+    {
+      "detail": "r=3: rankB=3 (piv=9.59e-01, rem=0.00e+00), rankBB=5",
+      "name": "b_ranks_r3",
+      "ok": true
+    },
+    {
+      "detail": "r=3: min ||E_a - E_b||_F = 6.928203",
+      "name": "atom_sep_r3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "layer_sum_r4",
+      "ok": true
+    },
+    {
+      "detail": "r=4: rk=10, expected=10, piv=1.252e+00, rem=8.882e-15",
+      "name": "cov_rank_r4",
+      "ok": true
+    },
+    {
+      "detail": "r=4: rankB=4 (piv=6.65e-01, rem=2.78e-16), rankBB=7",
+      "name": "b_ranks_r4",
+      "ok": true
+    },
+    {
+      "detail": "r=4: min ||E_a - E_b||_F = 7.062223",
+      "name": "atom_sep_r4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "layer_sum_r5",
+      "ok": true
+    },
+    {
+      "detail": "r=5: rk=17, expected=17, piv=6.328e-01, rem=1.865e-14",
+      "name": "cov_rank_r5",
+      "ok": true
+    },
+    {
+      "detail": "r=5: rankB=5 (piv=6.09e-01, rem=2.78e-16), rankBB=9",
+      "name": "b_ranks_r5",
+      "ok": true
+    },
+    {
+      "detail": "r=5: min ||E_a - E_b||_F = 6.775045",
+      "name": "atom_sep_r5",
+      "ok": true
+    },
+    {
+      "detail": "max_even_err=4.446e-15, null_dim=7, half=12",
+      "name": "r5_even_null_collapse",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "layer_sum_r6",
+      "ok": true
+    },
+    {
+      "detail": "r=6: rk=26, expected=26, piv=4.315e-01, rem=8.171e-14",
+      "name": "cov_rank_r6",
+      "ok": true
+    },
+    {
+      "detail": "r=6: rankB=6 (piv=5.76e-01, rem=5.55e-16), rankBB=11",
+      "name": "b_ranks_r6",
+      "ok": true
+    },
+    {
+      "detail": "r=6: min ||E_a - E_b||_F = 6.575879",
+      "name": "atom_sep_r6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "layer_sum_r7",
+      "ok": true
+    },
+    {
+      "detail": "r=7: rk=37, expected=37, piv=3.630e-01, rem=2.256e-13",
+      "name": "cov_rank_r7",
+      "ok": true
+    },
+    {
+      "detail": "r=7: rankB=7 (piv=5.54e-01, rem=2.44e-15), rankBB=13",
+      "name": "b_ranks_r7",
+      "ok": true
+    },
+    {
+      "detail": "r=7: min ||E_a - E_b||_F = 6.434656",
+      "name": "atom_sep_r7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "layer_sum_r8",
+      "ok": true
+    },
+    {
+      "detail": "r=8: rk=50, expected=50, piv=3.534e-01, rem=2.363e-13",
+      "name": "cov_rank_r8",
+      "ok": true
+    },
+    {
+      "detail": "r=8: rankB=8 (piv=5.39e-01, rem=1.67e-16), rankBB=15",
+      "name": "b_ranks_r8",
+      "ok": true
+    },
+    {
+      "detail": "r=8: min ||E_a - E_b||_F = 6.330287",
+      "name": "atom_sep_r8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "layer_sum_r9",
+      "ok": true
+    },
+    {
+      "detail": "r=9: rk=65, expected=65, piv=3.601e-01, rem=1.721e-12",
+      "name": "cov_rank_r9",
+      "ok": true
+    },
+    {
+      "detail": "r=9: rankB=9 (piv=5.28e-01, rem=2.22e-16), rankBB=17",
+      "name": "b_ranks_r9",
+      "ok": true
+    },
+    {
+      "detail": "r=9: min ||E_a - E_b||_F = 6.250298",
+      "name": "atom_sep_r9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "layer_sum_r10",
+      "ok": true
+    },
+    {
+      "detail": "r=10: rk=82, expected=82, piv=4.483e-01, rem=8.257e-12",
+      "name": "cov_rank_r10",
+      "ok": true
+    },
+    {
+      "detail": "r=10: rankB=10 (piv=2.66e-01, rem=1.33e-14), rankBB=19",
+      "name": "b_ranks_r10",
+      "ok": true
+    },
+    {
+      "detail": "r=10: min ||E_a - E_b||_F = 6.187145",
+      "name": "atom_sep_r10",
+      "ok": true
+    },
+    {
+      "detail": "max_mod_err=2.220e-16",
+      "name": "mod_err_all",
+      "ok": true
+    },
+    {
+      "detail": "min_piv=0.3534, max_rem=8.257e-12",
+      "name": "cov_gap_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mod_err_ceil_safe",
+      "ok": true
+    },
+    {
+      "detail": "min_sep=6.187145, floor=6.18",
+      "name": "atom_sep_floor_safe",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "instant_witness_snippet_ok",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "r4NullspaceRows": "$0$ & $(1, 0, +)$ & $\\omega$ & $3/4$ & $\\sqrt{13/12}$ & $1/78$ & $+1$ & $+1$ \\\\\n$1$ & $(1, 0, -)$ & $\\omega$ & $3/4$ & $\\sqrt{13/12}$ & $2/78$ & $+1$ & $-1$ \\\\\n$2$ & $(1, 1, +)$ & $\\omega^2$ & $3/4$ & $\\sqrt{13/12}$ & $3/78$ & $+1$ & $+1$ \\\\\n$3$ & $(1, 1, -)$ & $\\omega^2$ & $3/4$ & $\\sqrt{13/12}$ & $4/78$ & $+1$ & $-1$ \\\\\n$4$ & $(1, 2, +)$ & $1$ & $9/4$ & $\\sqrt{7}/6$ & $5/78$ & $+1$ & $+\\rho$ \\\\\n$5$ & $(1, 2, -)$ & $1$ & $9/4$ & $\\sqrt{7}/6$ & $6/78$ & $+1$ & $-\\rho$ \\\\\n$6$ & $(2, 0, +)$ & $\\omega^2$ & $3/4$ & $\\sqrt{13/12}$ & $7/78$ & $-1$ & $-1$ \\\\\n$7$ & $(2, 0, -)$ & $\\omega^2$ & $3/4$ & $\\sqrt{13/12}$ & $8/78$ & $-1$ & $+1$ \\\\\n$8$ & $(2, 1, +)$ & $1$ & $9/4$ & $\\sqrt{7}/6$ & $9/78$ & $-1$ & $-\\rho$ \\\\\n$9$ & $(2, 1, -)$ & $1$ & $9/4$ & $\\sqrt{7}/6$ & $10/78$ & $-1$ & $+\\rho$ \\\\\n$10$ & $(2, 2, +)$ & $\\omega$ & $3/4$ & $\\sqrt{13/12}$ & $11/78$ & $-1$ & $-1$ \\\\\n$11$ & $(2, 2, -)$ & $\\omega$ & $3/4$ & $\\sqrt{13/12}$ & $12/78$ & $-1$ & $+1$ \\\\",
+    "r4VertexRows": "$V_1$ & $\\{0, 1\\}$ & $-\\tfrac{3}{2}$ & $\\tfrac{1}{2}$ & $10$ & $\\mathbb{Q}$ \\\\[2pt]\n$V_2$ & $\\{0, 4\\}$ & $-\\tfrac{1}{8} + \\tfrac{7}{8}\\rho$ & $-\\tfrac{7}{8} - \\tfrac{7}{8}\\rho$ & $10$ & $\\mathbb{Q}(\\rho)$ \\\\[2pt]\n$V_3$ & $\\{4, 9\\}$ & $\\tfrac{5}{2}$ & $-\\tfrac{35}{26}\\rho$ & $10$ & $\\mathbb{Q}(\\rho)$ \\\\[2pt]\n$V_4$ & $\\{7, 9\\}$ & $\\tfrac{121}{16} - \\tfrac{7}{16}\\rho$ & $-\\tfrac{7}{16} - \\tfrac{7}{16}\\rho$ & $10$ & $\\mathbb{Q}(\\rho)$ \\\\[2pt]\n$V_5$ & $\\{6, 7\\}$ & $\\tfrac{15}{2}$ & $-\\tfrac{1}{2}$ & $10$ & $\\mathbb{Q}$ \\\\[2pt]\n$V_6$ & $\\{6, 8\\}$ & $\\tfrac{105}{16} - \\tfrac{7}{16}\\rho$ & $\\tfrac{7}{16} + \\tfrac{7}{16}\\rho$ & $10$ & $\\mathbb{Q}(\\rho)$ \\\\[2pt]\n$V_7$ & $\\{5, 8\\}$ & $\\tfrac{3}{2}$ & $\\tfrac{35}{26}\\rho$ & $10$ & $\\mathbb{Q}(\\rho)$ \\\\[2pt]\n$V_8$ & $\\{1, 5\\}$ & $-\\tfrac{9}{8} + \\tfrac{7}{8}\\rho$ & $\\tfrac{7}{8} + \\tfrac{7}{8}\\rho$ & $10$ & $\\mathbb{Q}(\\rho)$ \\\\",
+    "scalingRows": "$3$ & prime & $0$ & $6$ & $6$ & $5+0+0=5$ & $5$ & $4$ & $6$ & $1$ \\\\\n$4$ & comp. & $1$ & $8$ & $12$ & $5+5+0=10$ & $7$ & $6$ & $12$ & $2$ \\\\\n$5$ & prime & $2$ & $10$ & $24$ & $5+10+2=17$ & $9$ & $8$ & $20$ & $3$ \\\\\n$6$ & comp. & $3$ & $12$ & $48$ & $5+15+6=26$ & $11$ & $10$ & $30$ & $4$ \\\\\n$7$ & prime & $4$ & $14$ & $96$ & $5+20+12=37$ & $13$ & -- & $42$ & $5$ \\\\\n$8$ & comp. & $5$ & $16$ & $192$ & $5+25+20=50$ & $15$ & $14$ & $56$ & $6$ \\\\\n$9$ & comp. & $6$ & $18$ & $384$ & $5+30+30=65$ & $17$ & $16$ & $72$ & $7$ \\\\\n$10$ & comp. & $7$ & $20$ & $768$ & $5+35+42=82$ & $19$ & $18$ & $90$ & $8$ \\\\"
+  },
+  "values": {
+    "maxModErrCeil": {
+      "auxiliary": false,
+      "key": "maxModErrCeil",
+      "note": "Outward-safe upper bound on observed max | |x_mu| - 1 | across r = 3..10",
+      "ratio": null,
+      "raw": "2.2299999999999998e-16",
+      "tex": "2.23 \\times 10^{-16}",
+      "word": null
+    },
+    "minAtomSepFloor": {
+      "auxiliary": false,
+      "key": "minAtomSepFloor",
+      "note": "Inward-safe lower bound on min_{a < b} ||E_a - E_b||_F across r = 3..10",
+      "ratio": null,
+      "raw": "6.18",
+      "tex": "6.18",
+      "word": null
+    },
+    "p3SeedEntriesCount": {
+      "auxiliary": false,
+      "key": "p3SeedEntriesCount",
+      "note": "Total entries of the 6 lifted p = 3 seed vectors (6 x 6 = 36)",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "r10AtomsCount": {
+      "auxiliary": false,
+      "key": "r10AtomsCount",
+      "note": "6 * 2^7 lifted atoms at r = 10",
+      "ratio": null,
+      "raw": "768",
+      "tex": "768",
+      "word": "seven hundred sixty-eight"
+    },
+    "r10HeUb": {
+      "auxiliary": false,
+      "key": "r10HeUb",
+      "note": "r^2 - r at r = 10",
+      "ratio": null,
+      "raw": "90",
+      "tex": "90",
+      "word": "ninety"
+    },
+    "r10QuadLb": {
+      "auxiliary": false,
+      "key": "r10QuadLb",
+      "note": "(r - 1)^2 + 1 at r = 10",
+      "ratio": null,
+      "raw": "82",
+      "tex": "82",
+      "word": "eighty-two"
+    },
+    "r3HeUb": {
+      "auxiliary": false,
+      "key": "r3HeUb",
+      "note": "r^2 - r at r = 3",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "r3QuadLb": {
+      "auxiliary": false,
+      "key": "r3QuadLb",
+      "note": "(r - 1)^2 + 1 at r = 3",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "r4AtomEntriesCount": {
+      "auxiliary": false,
+      "key": "r4AtomEntriesCount",
+      "note": "Total entries of the 12 lifted r = 4 atom vectors (12 x 8 = 96)",
+      "ratio": null,
+      "raw": "96",
+      "tex": "96",
+      "word": "ninety-six"
+    },
+    "r4HeUb": {
+      "auxiliary": false,
+      "key": "r4HeUb",
+      "note": "r^2 - r at r = 4",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "r4PolygonVertices": {
+      "auxiliary": false,
+      "key": "r4PolygonVertices",
+      "note": "Exact number of feasible vertices of the r = 4 witness weight polygon",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "r4QuadLb": {
+      "auxiliary": false,
+      "key": "r4QuadLb",
+      "note": "(r - 1)^2 + 1 at r = 4",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "r4RatVertCount": {
+      "auxiliary": false,
+      "key": "r4RatVertCount",
+      "note": "Feasible vertices of the r = 4 witness polygon with rational (X, Y)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "r4TriplesCount": {
+      "auxiliary": false,
+      "key": "r4TriplesCount",
+      "note": "Unordered triples C(12, 3) = 220 at r = 4",
+      "ratio": null,
+      "raw": "220",
+      "tex": "220",
+      "word": "two hundred twenty"
+    },
+    "r4TriplesDetNonzero": {
+      "auxiliary": false,
+      "key": "r4TriplesDetNonzero",
+      "note": "Non-parallel triples at r = 4 with (det_A, det_B) != (0, 0)",
+      "ratio": null,
+      "raw": "96",
+      "tex": "96",
+      "word": "ninety-six"
+    },
+    "r4TriplesParallel": {
+      "auxiliary": false,
+      "key": "r4TriplesParallel",
+      "note": "Triples at r = 4 containing a parallel row pair (ratio +-1)",
+      "ratio": null,
+      "raw": "124",
+      "tex": "124",
+      "word": "one hundred twenty-four"
+    },
+    "r4UnifMinSupp": {
+      "auxiliary": false,
+      "key": "r4UnifMinSupp",
+      "note": "Minimum toroidal decomposition length for uniform weights at r = 4",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "r4UnifVertices": {
+      "auxiliary": false,
+      "key": "r4UnifVertices",
+      "note": "Feasible vertices of the uniform r = 4 weight polygon",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "r4VertShiftX": {
+      "auxiliary": false,
+      "key": "r4VertShiftX",
+      "note": "Scaled nullspace shift 78*c_1 of rational r = 4 vertex",
+      "ratio": null,
+      "raw": "-3/2",
+      "tex": "-\\frac{3}{2}",
+      "word": null
+    },
+    "r4VertShiftY": {
+      "auxiliary": false,
+      "key": "r4VertShiftY",
+      "note": "Scaled nullspace shift 78*c_2 of rational r = 4 vertex",
+      "ratio": null,
+      "raw": "1/2",
+      "tex": "\\frac{1}{2}",
+      "word": null
+    },
+    "r4WitnessDenom": {
+      "auxiliary": false,
+      "key": "r4WitnessDenom",
+      "note": "Sum 1 + 2 + ... + 12 = 78",
+      "ratio": null,
+      "raw": "78",
+      "tex": "78",
+      "word": "seventy-eight"
+    },
+    "r5HeUb": {
+      "auxiliary": false,
+      "key": "r5HeUb",
+      "note": "r^2 - r at r = 5",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "r5NullDim": {
+      "auxiliary": false,
+      "key": "r5NullDim",
+      "note": "Nullspace dimension 24 - 17 = 7 of the lifted atoms at r = 5",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "r5QuadLb": {
+      "auxiliary": false,
+      "key": "r5QuadLb",
+      "note": "(r - 1)^2 + 1 at r = 5",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "r5UnifCollSupp": {
+      "auxiliary": false,
+      "key": "r5UnifCollSupp",
+      "note": "Upper bound on uniform-weight toroidal length at r = 5 via even nullspace drop",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "r6HeUb": {
+      "auxiliary": false,
+      "key": "r6HeUb",
+      "note": "r^2 - r at r = 6",
+      "ratio": null,
+      "raw": "30",
+      "tex": "30",
+      "word": "thirty"
+    },
+    "r6QuadLb": {
+      "auxiliary": false,
+      "key": "r6QuadLb",
+      "note": "(r - 1)^2 + 1 at r = 6",
+      "ratio": null,
+      "raw": "26",
+      "tex": "26",
+      "word": "twenty-six"
+    },
+    "r8HeUb": {
+      "auxiliary": false,
+      "key": "r8HeUb",
+      "note": "r^2 - r at r = 8",
+      "ratio": null,
+      "raw": "56",
+      "tex": "56",
+      "word": "fifty-six"
+    },
+    "r8QuadLb": {
+      "auxiliary": false,
+      "key": "r8QuadLb",
+      "note": "(r - 1)^2 + 1 at r = 8",
+      "ratio": null,
+      "raw": "50",
+      "tex": "50",
+      "word": "fifty"
+    },
+    "r9HeUb": {
+      "auxiliary": false,
+      "key": "r9HeUb",
+      "note": "r^2 - r at r = 9",
+      "ratio": null,
+      "raw": "72",
+      "tex": "72",
+      "word": "seventy-two"
+    },
+    "r9QuadLb": {
+      "auxiliary": false,
+      "key": "r9QuadLb",
+      "note": "(r - 1)^2 + 1 at r = 9",
+      "ratio": null,
+      "raw": "65",
+      "tex": "65",
+      "word": "sixty-five"
+    },
+    "ranksCheckedCount": {
+      "auxiliary": false,
+      "key": "ranksCheckedCount",
+      "note": "Number of consecutive integer Choi ranks r = 3..10 checked",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "totalChecksCount": {
+      "auxiliary": false,
+      "key": "totalChecksCount",
+      "note": "Total exact and numerical assertions verified in compute.py",
+      "ratio": null,
+      "raw": "306",
+      "tex": "306",
+      "word": "three hundred six"
+    }
+  }
+}
