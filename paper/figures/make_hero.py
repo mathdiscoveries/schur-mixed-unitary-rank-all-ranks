@@ -95,7 +95,8 @@ def main() -> None:
                    fontweight='bold', color=navy, loc='left', pad=6)
 
     r_cont = np.linspace(2.0, 10.4, 200)
-    ax_b.plot(r_cont, r_cont**2 - r_cont + 1, color='#94A3B8', ls=':', lw=1.0)
+    ax_b.plot(r_cont, r_cont**2 - r_cont + 1, color='#94A3B8', ls=':', lw=1.0,
+              label=r'Girard et al. (2022) UB: $r^2-r+1$')
     ax_b.plot(r_cont, r_cont**2 - r_cont, color=navy, ls='--', lw=1.5,
               label=r'He (2026) UB: $r^2-r$')
     ax_b.fill_between(r_cont, (r_cont - 1)**2 + 1, r_cont**2 - r_cont,
@@ -128,6 +129,21 @@ def main() -> None:
                   fontsize=7.0, color=crimson)
     ax_b.annotate('(10, 82)', xy=(10, 82), xytext=(8.0, 86.0),
                   fontsize=7.1, fontweight='bold', color=crimson)
+    # Enlarged inset: at r = 3 the values 6, 5 and 4 nearly coincide above
+    ax_i = ax_b.inset_axes([8.4, 25.0, 1.9, 17.0], transform=ax_b.transData)
+    r_in = np.linspace(2.75, 3.25, 40)
+    ax_i.plot(r_in, r_in**2 - r_in, color=navy, ls='--', lw=1.1)
+    ax_i.scatter([3], [5], color=teal, s=22, edgecolor='white', lw=0.4, zorder=5)
+    ax_i.scatter([3], [4], color='#7C3AED', s=16, marker='^',
+                 edgecolor='white', lw=0.3, zorder=5)
+    ax_i.set_xlim(2.75, 3.25)
+    ax_i.set_ylim(3.2, 7.4)
+    ax_i.set_xticks([3])
+    ax_i.set_yticks([4, 5, 6])
+    ax_i.tick_params(labelsize=5.4, length=1.6, pad=1.2)
+    ax_i.set_title('$r = 3$, enlarged', fontsize=5.8, color=navy, pad=1.6)
+    ax_i.grid(True, color='#E2E8F0', lw=0.4)
+    ax_i.set_axisbelow(True)
     ax_b.set_xlim(2.6, 10.45)
     ax_b.set_ylim(-2, 102)
     ax_b.set_xticks(range(3, 11))

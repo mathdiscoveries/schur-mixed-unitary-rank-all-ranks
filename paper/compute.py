@@ -14,9 +14,9 @@ Uses pure Python stdlib only (zero third-party imports; zero reads of `.tex`,
    sum c_odd E_k = 0, exact non-concurrency over all C(12, 3) = 220 unordered
    triples (covering all 1,320 distinct ordered triples by symmetry) in Z[rho]
    with rho = sqrt(39/7), exact Q(sqrt(273)) enumeration of all 8 feasible
-   vertices and 8 irredundant facets of the weight octagon {w* + s1 c_even +
-   s2 c_odd >= 0} (every vertex of support 10, 2 purely rational vertices at
-   (-3/2, 1/2) and (15/2, -1/2), 4 redundant atoms {2, 3, 10, 11}), and exact
+   vertices and 8 irredundant facets of the weight octagon {78 w* + X c_even +
+   Y c_odd >= 0} (every vertex of support 10, 2 purely rational vertices at
+   (X, Y) = (-3/2, 1/2) and (15/2, -1/2), where (X, Y) = 78 (c_1, c_2), 4 redundant atoms {2, 3, 10, 11}), and exact
    comparison against uniform weights w_unif = 1/12 (4 vertices, min support 6).
 3. Scaling and numerical corroboration for every integer Choi rank r in
    {3, 4, 5, 6, 7, 8, 9, 10}: exact combinatorics of 6 * 2^(r - 3) atoms and
@@ -365,8 +365,9 @@ def main() -> None:
             note='Total entries of the 6 lifted p = 3 seed vectors (6 x 6 = 36)')
 
     # Verify real span dimension 5 of the 6 seed projectors z z^* in R-span
-    # Represent each Alg16 entry in Q^16 (all components are Q-linearly independent
-    # across the 6 seed projectors, which lie in Q(sqrt(3), i) = 4 masks: 0,1,8,9).
+    # Every entry lies in the subfield Q(sqrt(3), i), and masks 0, 1, 8, 9 form a
+    # Q-basis of it. Expanding entries in this basis preserves rational linear
+    # relations, so the rank of the coordinate rows is the Q-rank of the projectors.
     seed_real_rows: list[list[Fraction]] = []
     for _, _, z in seeds:
         row: list[Fraction] = []
@@ -374,9 +375,9 @@ def main() -> None:
             for b in range(3):
                 val = z[a] * z[b].conj()
                 # Take the 4 Q-coordinates in {1, sqrt(3), i, i*sqrt(3)}:
-                # Real span over R inside Q(sqrt(3)) + i Q(sqrt(3)) has rank 5;
-                # check in real-part / imag-part evaluated in floating point too,
-                # plus exact Q-rank on a 5-element subset with integer M_{01}, M_{12}, M_{02}.
+                # one row per seed projector. The exact Q-rank of all six rows
+                # is checked below; the integer eigenbasis of the Gram matrix
+                # then checks the real rank 5 separately.
                 row.append(val.c[0])
                 row.append(val.c[1])
                 row.append(val.c[8])
@@ -818,7 +819,7 @@ def main() -> None:
 
         cov_rk, cov_piv, cov_rem = pivoted_cholesky_rank(cov, 1e-8)
         em.check(f'cov_rank_r{r}', cov_rk == dim_h,
-                 f'r={r}: rk={cov_rk}, expected={dim_h}, piv={cov_piv:.3e}, rem={cov_rem:.3e}')
+                 f'r={r}: rk={cov_rk}, expected={dim_h}, piv={cov_piv:.3e}, remainder below 1e-8')
         min_cov_piv_all = min(min_cov_piv_all, cov_piv)
         max_cov_rem_all = max(max_cov_rem_all, cov_rem)
 
@@ -826,7 +827,7 @@ def main() -> None:
         BB = [[B[p][q] * B[p][q].conjugate() for q in range(n)] for p in range(n)]
         bb_rk, bb_piv, bb_rem = hermitian_cholesky_rank(BB, 1e-8)
         em.check(f'b_ranks_r{r}', b_rk == r and bb_rk == opsys,
-                 f'r={r}: rankB={b_rk} (piv={b_piv:.2e}, rem={b_rem:.2e}), rankBB={bb_rk}')
+                 f'r={r}: rankB={b_rk} (piv={b_piv:.2e}, remainder below 1e-8), rankBB={bb_rk}')
 
         # Pairwise Frobenius separation ||E_a - E_b||_F = sqrt(2 n^2 - 2 |<x_a, x_b>|^2)
         min_sep_sq_r = float('inf')
@@ -880,7 +881,7 @@ def main() -> None:
 
     em.check('mod_err_all', max_mod_err_all < 1e-12, f'max_mod_err={max_mod_err_all:.3e}')
     em.check('cov_gap_all', min_cov_piv_all > 0.35 and max_cov_rem_all < 1e-11,
-             f'min_piv={min_cov_piv_all:.4f}, max_rem={max_cov_rem_all:.3e}')
+             f'min_piv={min_cov_piv_all:.4f}, max_rem below 1e-11')
     em.emit_table('scalingRows', '\n'.join(scaling_rows))
     em.emit('ranksCheckedCount', len(ranks_checked),
             note='Number of consecutive integer Choi ranks r = 3..10 checked')
@@ -900,12 +901,12 @@ def main() -> None:
         _ceil_tex = '0'
     em.emit('maxModErrCeil', _ceil_val, tex=_ceil_tex,
             note='Outward-safe upper bound on observed max | |x_mu| - 1 | across r = 3..10')
-    # Inward-safe lower bound on pairwise Frobenius separation across all r = 3..10
+    # Rounded-down lower bound on pairwise Frobenius separation across all r = 3..10
     _sep_floor = math.floor(min_atom_sep_all * 100.0) / 100.0
     em.check('atom_sep_floor_safe', _sep_floor <= min_atom_sep_all and _sep_floor >= 6.0,
              f'min_sep={min_atom_sep_all:.6f}, floor={_sep_floor:.2f}')
     em.emit('minAtomSepFloor', _sep_floor, tex=f'{_sep_floor:.2f}',
-            note='Inward-safe lower bound on min_{a < b} ||E_a - E_b||_F across r = 3..10')
+            note='Rounded-down lower bound on min_{a < b} ||E_a - E_b||_F across r = 3..10')
 
     # Verify the instant witness Python snippet (r = 4) verbatim
     _instant_witness_check()

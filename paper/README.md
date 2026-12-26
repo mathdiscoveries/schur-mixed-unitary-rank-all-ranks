@@ -19,11 +19,11 @@ The paper's list of its claims ties no statement to a program.
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
 They need Python 3 and matplotlib, numpy.
 
-These files belong to the edition 2026-12-21-v4 of the paper.
+These files belong to the edition 2026-12-26-v5 of the paper.
 
 ## Checksums
 
 `SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
-- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `860f8167d9c63878ad8b73aa84303a3e7f53ffff3fffbb1c2f2b16de6681cfa1`; of this copy: `570ed3ab703ca27027e1af919590cdcbd6dc36b6341f9eb26c7f46d519f53fb9`.
+- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `26368a140aa55a54d31d1c5bd8740d4b9c594df6e77b43304cc13b83124defa4`; of this copy: `f6f05770455849a97c3eef0a60287c7933b4580a3bd4f159322ca570448d8294`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `941c61859267edf4387ad4a1dba83687dce4241a965b7f071ce4a191ed51f254`.

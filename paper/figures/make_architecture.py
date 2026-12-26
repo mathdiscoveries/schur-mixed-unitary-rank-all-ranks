@@ -10,16 +10,23 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 
 
+# Coordinates are inches on an 11.0 x 2.75 canvas. The paper prints it at the
+# full text width (about 7.1 in), so 9.4 pt here is about 6 pt on the page.
+BODY = 9.4
+BOX_W, BOX_H = 3.47, 1.17
+COL = (0.06, 3.765, 7.47)
+ROW = (1.55, 0.27)
+
+
 def draw_box(ax, x, y, w, h, title, lines, fc, ec, title_color='#1B365D'):
-    patch = FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.08,rounding_size=0.16',
+    patch = FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0,rounding_size=0.07',
                            facecolor=fc, edgecolor=ec, linewidth=1.25)
     ax.add_patch(patch)
-    ax.text(x + 0.18, y + h - 0.20, title, fontsize=7.9, fontweight='bold',
+    ax.text(x + 0.09, y + h - 0.06, title, fontsize=10.2, fontweight='bold',
             color=title_color, va='top', ha='left')
-    y_cur = y + h - 0.58
-    for line in lines:
-        ax.text(x + 0.18, y_cur, line, fontsize=7.0, color='#1E293B', va='top', ha='left')
-        y_cur -= 0.37
+    for k, line in enumerate(lines):
+        ax.text(x + 0.09, y + h - 0.385 - 0.215 * k, line, fontsize=BODY,
+                color='#1E293B', va='center', ha='left')
 
 
 def main() -> None:
@@ -31,9 +38,10 @@ def main() -> None:
         'mathtext.fontset': 'dejavusans',
     })
 
-    fig, ax = plt.subplots(figsize=(11.0, 4.05), dpi=300, facecolor='white')
-    ax.set_xlim(0, 16.9)
-    ax.set_ylim(0, 7.25)
+    fig, ax = plt.subplots(figsize=(11.0, 2.75), dpi=300, facecolor='white')
+    ax.set_position([0, 0, 1, 1])
+    ax.set_xlim(0, 11.0)
+    ax.set_ylim(0, 2.75)
     ax.axis('off')
 
     navy = '#1B365D'
@@ -41,16 +49,9 @@ def main() -> None:
     green = '#15803D'
     slate = '#475569'
 
-    ax.text(0.20, 6.92,
-            r'Proof Architecture: Unconditional Quadratic Mixed-Unitary Rank $(r - 1)^2 + 1$ for Every $r \geq 3$',
-            fontsize=10.2, fontweight='bold', color=navy, va='center')
-    ax.text(0.20, 6.50,
-            'All 6 of 6 tracked Lean 4 statements (v4.35.0) are proved unconditionally with zero external hypotheses (2 core theorems + 4 supporting results)',
-            fontsize=7.65, color=slate, va='center')
-
     # Column 1
     draw_box(
-        ax, 0.20, 3.92, 5.05, 2.15,
+        ax, COL[0], ROW[0], BOX_W, BOX_H,
         '1. Lifted p = 3 Frame & Reduction',
         [
             r'• $m = r - 3$, $t_k = (k+1)/(r-2) \in (0, 1)$',
@@ -61,7 +62,7 @@ def main() -> None:
         fc='#EFF6FF', ec=navy,
     )
     draw_box(
-        ax, 0.20, 1.32, 5.05, 2.15,
+        ax, COL[0], ROW[1], BOX_W, BOX_H,
         '2. Exact Phase-Ray Classification',
         [
             r'• Seed $p = 3$: Vieta gives exactly $6$ chirps $z_{t,j}$',
@@ -74,7 +75,7 @@ def main() -> None:
 
     # Column 2
     draw_box(
-        ax, 5.92, 3.92, 5.05, 2.15,
+        ax, COL[1], ROW[0], BOX_W, BOX_H,
         '3. Three-Layer Span Dimension',
         [
             r'• Layer 1 (seed block $\pi_1$): $\dim = 5$',
@@ -85,7 +86,7 @@ def main() -> None:
         fc='#F0FDFA', ec=teal,
     )
     draw_box(
-        ax, 5.92, 1.32, 5.05, 2.15,
+        ax, COL[1], ROW[1], BOX_W, BOX_H,
         '4. Frame Operators & Channel Ranks',
         [
             r'• $2r$ operators $q_\mu q_\mu^*$ span dim $2r - 1$',
@@ -98,7 +99,7 @@ def main() -> None:
 
     # Column 3
     draw_box(
-        ax, 11.64, 3.92, 5.05, 2.15,
+        ax, COL[2], ROW[0], BOX_W, BOX_H,
         r'5a. All Integer Ranks $r \geq 3$',
         [
             r'• Moment-curve rational point avoids all affine',
@@ -109,7 +110,7 @@ def main() -> None:
         fc='#F0FDF4', ec=green, title_color='#14532D',
     )
     draw_box(
-        ax, 11.64, 1.32, 5.05, 2.15,
+        ax, COL[2], ROW[1], BOX_W, BOX_H,
         '5b. Explicit Composite Witness r = 4',
         [
             r'• $w^* = (1, 2, \dots, 12)/78$ on $12$ lifted rays',
@@ -121,27 +122,22 @@ def main() -> None:
     )
 
     arrow_kw = dict(arrowstyle='-|>', color=slate, lw=1.35)
-    ax.annotate('', xy=(2.72, 3.56), xytext=(2.72, 3.84), arrowprops=arrow_kw)
-    ax.annotate('', xy=(5.82, 4.98), xytext=(5.34, 2.75), arrowprops=arrow_kw)
-    ax.annotate('', xy=(5.82, 2.38), xytext=(5.34, 2.38), arrowprops=arrow_kw)
-    ax.annotate('', xy=(8.44, 3.56), xytext=(8.44, 3.84), arrowprops=arrow_kw)
-    ax.annotate('', xy=(11.54, 4.98), xytext=(11.06, 4.98), arrowprops=arrow_kw)
-    ax.annotate('', xy=(11.54, 4.60), xytext=(11.06, 2.65), arrowprops=arrow_kw)
-    ax.annotate('', xy=(11.54, 2.38), xytext=(11.06, 2.38), arrowprops=arrow_kw)
+    top, low = ROW[0] + BOX_H / 2, ROW[1] + BOX_H / 2
+    gap = [(COL[c] + BOX_W, COL[c + 1]) for c in (0, 1)]
+    for c in (0, 1):
+        mid = COL[c] + BOX_W / 2
+        ax.annotate('', xy=(mid, ROW[1] + BOX_H), xytext=(mid, ROW[0]), arrowprops=arrow_kw)
+        ax.annotate('', xy=(gap[c][1], top - 0.25), xytext=(gap[c][0], low + 0.25), arrowprops=arrow_kw)
+        ax.annotate('', xy=(gap[c][1], low), xytext=(gap[c][0], low), arrowprops=arrow_kw)
+    ax.annotate('', xy=(gap[1][1], top + 0.1), xytext=(gap[1][0], top + 0.1), arrowprops=arrow_kw)
 
-    ax.plot([0.20, 16.69], [0.94, 0.94], color='#CBD5E1', lw=0.9)
     ax.text(
-        0.20, 0.64,
-        'Verification scope: 126 Lean 4 declarations checked (0 sorry outside Challenge.lean, 0 native_decide, standard axioms only); 37 Sanity checks; 0 external hypotheses.',
-        fontsize=7.25, fontweight='bold', color=navy, va='center', ha='left',
-    )
-    ax.text(
-        0.20, 0.27,
-        r'Remaining gap: paired with He (2026), $N_{\max}(r) \in [(r-1)^2 + 1,\, r^2 - r]$ of width $r - 2$ (e.g. $\{5, 6\}$ at $r = 3$, $[10, 12]$ at $r = 4$); closing that gap remains open.',
-        fontsize=7.3, color='#475569', va='center', ha='left',
+        0.06, 0.12,
+        'Scope: 126 Lean 4 declarations checked (0 sorry outside Challenge.lean, 0 native_decide, standard axioms only); 37 Sanity checks.',
+        fontsize=BODY, fontweight='bold', color=navy, va='center', ha='left',
     )
 
-    fig.savefig(out_png, dpi=300, facecolor='white', bbox_inches='tight', pad_inches=0.06)
+    fig.savefig(out_png, dpi=300, facecolor='white', bbox_inches='tight', pad_inches=0.03)
     plt.close(fig)
     print(f'WROTE {out_png.name}')
 

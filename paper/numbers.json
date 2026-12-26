@@ -1346,12 +1346,12 @@
       "ok": true
     },
     {
-      "detail": "r=3: rk=5, expected=5, piv=4.500e+00, rem=1.776e-15",
+      "detail": "r=3: rk=5, expected=5, piv=4.500e+00, remainder below 1e-8",
       "name": "cov_rank_r3",
       "ok": true
     },
     {
-      "detail": "r=3: rankB=3 (piv=9.59e-01, rem=0.00e+00), rankBB=5",
+      "detail": "r=3: rankB=3 (piv=9.59e-01, remainder below 1e-8), rankBB=5",
       "name": "b_ranks_r3",
       "ok": true
     },
@@ -1366,12 +1366,12 @@
       "ok": true
     },
     {
-      "detail": "r=4: rk=10, expected=10, piv=1.252e+00, rem=8.882e-15",
+      "detail": "r=4: rk=10, expected=10, piv=1.252e+00, remainder below 1e-8",
       "name": "cov_rank_r4",
       "ok": true
     },
     {
-      "detail": "r=4: rankB=4 (piv=6.65e-01, rem=2.78e-16), rankBB=7",
+      "detail": "r=4: rankB=4 (piv=6.65e-01, remainder below 1e-8), rankBB=7",
       "name": "b_ranks_r4",
       "ok": true
     },
@@ -1386,12 +1386,12 @@
       "ok": true
     },
     {
-      "detail": "r=5: rk=17, expected=17, piv=6.328e-01, rem=1.865e-14",
+      "detail": "r=5: rk=17, expected=17, piv=6.328e-01, remainder below 1e-8",
       "name": "cov_rank_r5",
       "ok": true
     },
     {
-      "detail": "r=5: rankB=5 (piv=6.09e-01, rem=2.78e-16), rankBB=9",
+      "detail": "r=5: rankB=5 (piv=6.09e-01, remainder below 1e-8), rankBB=9",
       "name": "b_ranks_r5",
       "ok": true
     },
@@ -1411,12 +1411,12 @@
       "ok": true
     },
     {
-      "detail": "r=6: rk=26, expected=26, piv=4.315e-01, rem=8.171e-14",
+      "detail": "r=6: rk=26, expected=26, piv=4.315e-01, remainder below 1e-8",
       "name": "cov_rank_r6",
       "ok": true
     },
     {
-      "detail": "r=6: rankB=6 (piv=5.76e-01, rem=5.55e-16), rankBB=11",
+      "detail": "r=6: rankB=6 (piv=5.76e-01, remainder below 1e-8), rankBB=11",
       "name": "b_ranks_r6",
       "ok": true
     },
@@ -1431,12 +1431,12 @@
       "ok": true
     },
     {
-      "detail": "r=7: rk=37, expected=37, piv=3.630e-01, rem=2.256e-13",
+      "detail": "r=7: rk=37, expected=37, piv=3.630e-01, remainder below 1e-8",
       "name": "cov_rank_r7",
       "ok": true
     },
     {
-      "detail": "r=7: rankB=7 (piv=5.54e-01, rem=2.44e-15), rankBB=13",
+      "detail": "r=7: rankB=7 (piv=5.54e-01, remainder below 1e-8), rankBB=13",
       "name": "b_ranks_r7",
       "ok": true
     },
@@ -1451,12 +1451,12 @@
       "ok": true
     },
     {
-      "detail": "r=8: rk=50, expected=50, piv=3.534e-01, rem=2.363e-13",
+      "detail": "r=8: rk=50, expected=50, piv=3.534e-01, remainder below 1e-8",
       "name": "cov_rank_r8",
       "ok": true
     },
     {
-      "detail": "r=8: rankB=8 (piv=5.39e-01, rem=1.67e-16), rankBB=15",
+      "detail": "r=8: rankB=8 (piv=5.39e-01, remainder below 1e-8), rankBB=15",
       "name": "b_ranks_r8",
       "ok": true
     },
@@ -1471,12 +1471,12 @@
       "ok": true
     },
     {
-      "detail": "r=9: rk=65, expected=65, piv=3.601e-01, rem=1.721e-12",
+      "detail": "r=9: rk=65, expected=65, piv=3.601e-01, remainder below 1e-8",
       "name": "cov_rank_r9",
       "ok": true
     },
     {
-      "detail": "r=9: rankB=9 (piv=5.28e-01, rem=2.22e-16), rankBB=17",
+      "detail": "r=9: rankB=9 (piv=5.28e-01, remainder below 1e-8), rankBB=17",
       "name": "b_ranks_r9",
       "ok": true
     },
@@ -1491,12 +1491,12 @@
       "ok": true
     },
     {
-      "detail": "r=10: rk=82, expected=82, piv=4.483e-01, rem=8.257e-12",
+      "detail": "r=10: rk=82, expected=82, piv=4.483e-01, remainder below 1e-8",
       "name": "cov_rank_r10",
       "ok": true
     },
     {
-      "detail": "r=10: rankB=10 (piv=2.66e-01, rem=1.33e-14), rankBB=19",
+      "detail": "r=10: rankB=10 (piv=2.66e-01, remainder below 1e-8), rankBB=19",
       "name": "b_ranks_r10",
       "ok": true
     },
@@ -1511,7 +1511,7 @@
       "ok": true
     },
     {
-      "detail": "min_piv=0.3534, max_rem=8.257e-12",
+      "detail": "min_piv=0.3534, max_rem below 1e-11",
       "name": "cov_gap_all",
       "ok": true
     },
@@ -1551,7 +1551,7 @@
     "minAtomSepFloor": {
       "auxiliary": false,
       "key": "minAtomSepFloor",
-      "note": "Inward-safe lower bound on min_{a < b} ||E_a - E_b||_F across r = 3..10",
+      "note": "Rounded-down lower bound on min_{a < b} ||E_a - E_b||_F across r = 3..10",
       "ratio": null,
       "raw": "6.18",
       "tex": "6.18",
