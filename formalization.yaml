@@ -180,6 +180,25 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "arXiv:1506.06738v1 (2015). Harmonic-analysis study of biunimodular vectors for general unitary matrices (arXiv metadata and abstract verified directly)."
+  - title: "Notes About the Carathéodory Number"
+    authors:
+      - "Imre Bárány"
+      - "Roman Karasev"
+    id: "doi:10.1007/s00454-012-9439-z"
+    type: paper
+    location: "https://arxiv.org/abs/1112.5942"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Discrete Comput. Geom. 48 (2012), 783-792; arXiv:1112.5942v1. Theorem 1.5 states the Fenchel-Bunt theorem used in the paper's written remark on He's upper bound; not used in Lean. Full arXiv PDF checked."
+  - title: "Quadratic growth of the mixed-unitary rank of quantum channels"
+    authors:
+      - "Jérôme Nicolas"
+    id: "doi:10.13140/RG.2.2.20559.52648"
+    type: paper
+    location: "https://doi.org/10.13140/RG.2.2.20559.52648"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Preprint; DOI registered 2026-12-17, before the first version of this package. It may concern the same bound; we have not been able to read it. Background, not formalized in Lean here."
 
 related_formalizations:
   - id: "https://github.com/facebookresearch/atlas-lean/pull/45897"
