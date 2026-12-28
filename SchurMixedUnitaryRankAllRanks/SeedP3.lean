@@ -11,12 +11,14 @@ public import SchurMixedUnitaryRankAllRanks.SchurToroidal
 
 Proves completely from scratch (zero external hypotheses):
 1. Basic algebraic and analytic identities for `ζ₃ = exp(2πi / 3)` (`zeta3_pow_three`,
-   `zeta3_sum_zero`, `zeta3_im_eq`, `star_zeta3`).
-2. `seedChirp_unimodular` and `seedChirp_fourier_unimodular` for all six `p = 3` chirps.
-3. `p3_biunimodular_classification`: every `z : Fin 3 → ℂ` with `z 0 = 1`, `‖z i‖ = 1`, and
-   `‖(F₃^* z)_k‖ = 1` equals `seedChirp t j` for a unique `(t, j) : Fin 2 × Fin 3`.
+   `zeta3_sum_zero`, `zeta3_im`, `star_zeta3`).
+2. `seedChirp_norm` and `seedChirp_fourier_norm` for all six `p = 3` chirps.
+3. `p3_biunimodular_classification`: every `z : Fin 3 → ℂ` with `z 0 = 1`, `‖z i‖ = 1` for all `i`,
+   and `‖(F₃^* z)_k‖ = 1` for all `k` equals `seedChirp t j` for some `(t, j) : Fin 2 × Fin 3`.
+   By `seedChirp_injective`, different pairs `(t, j)` give different chirps, so the pair is unique.
 4. `seedSpan5`: exact 5-dimensional real span of `{seedChirp t j ⊗ (seedChirp t j)^*}` in
-   `M_3(ℂ)`, its Hermitian/equal-diagonal/zero-cyclic-sum characterization, and
+   `M_3(ℂ)` (`finrank_seedSpan5`); every `M` in it is Hermitian with equal diagonal entries and
+   `M 0 1 + M 1 2 + M 2 0 = 0` (`mem_seedSpan5_props`, this direction only); and
    `seedSpan5_mulVec_a_injective` for every `0 < t < 1` (`a = (1, t, 0)^T`).
 -/
 

@@ -4,19 +4,21 @@ version: "v0.4"
 project:
   name: "Unconditional Quadratic Mixed-Unitary Rank (r - 1)^2 + 1 for Every Choi Rank r >= 3"
   description: >-
-    This pure-kernel Lean 4 + Mathlib formalization proves all 6 of 6 tracked
-    compared statements unconditionally with zero external hypotheses:
-    equivalence of length-N mixed-unitary and toroidal decompositions for Schur
-    channels (Girard et al., arXiv:2003.14405, Proposition 12); unimodularity,
-    exact count 6 * 2^(r - 3), and exhaustiveness of all admissible phase rays
-    for a lifted p = 3 MUB frame on C^{2r} for every integer r >= 3; exact real
-    span dimension (r - 1)^2 + 1 of the lifted rank-1 correlation atoms; exact
-    Choi rank r and Kraus operator-system dimension 2r - 1 for every positive
-    mixture; existence for every integer r >= 3 of a rational-weight Schur
-    channel on M_{2r}(C) of Choi rank r, operator-system dimension 2r - 1, and
-    exact mixed-unitary rank (r - 1)^2 + 1; and an explicit rational witness
-    (1, ..., 12)/78 attaining mixed-unitary rank 10 at the first composite Choi
-    rank r = 4.
+    Lean 4 and Mathlib prove all six compared theorems unconditionally.
+    For all natural n and N and every n × n complex correlation matrix B,
+    C01 shows that the associated Schur channel admits a length-N
+    mixed-unitary decomposition exactly when B admits a length-N toroidal
+    decomposition (Girard et al., Proposition 12 in length-specific form).
+    The toroidal outer products x x* of unimodular vectors have rank one
+    for n >= 1 and rank zero under the empty-matrix convention for n = 0.
+    For every integer r >= 3, the lifted frame has exactly 6 × 2^(r - 3)
+    unimodular phase rays. Their correlation atoms span a real space of
+    dimension (r - 1)^2 + 1. Every strictly positive probability mixture of
+    these atoms gives a Schur channel on M_{2r}(C) with Choi rank r and
+    operator-system dimension 2r - 1. For each such r, strictly positive rational
+    probability weights exist that give mixed-unitary rank exactly
+    (r - 1)^2 + 1. At r = 4, the weights (1, ..., 12)/78 in chirp-major
+    order give mixed-unitary rank 10.
     https://mathdiscoveries.org/results/schur-mixed-unitary-rank-all-ranks
   authors:
     - "Tyler B. Hughes"
@@ -37,7 +39,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25384485"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion catalog record (https://mathdiscoveries.org/results/schur-mixed-unitary-rank-all-ranks). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion paper (doi:10.5281/zenodo.25384485). For every integer r >= 3, C02-C04 formalize the lifted-frame construction, the classification of its phase rays, the dimension of the real span of its atoms and the two matrix ranks of strictly positive probability mixtures. C05 formalizes the all-ranks theorem for every integer r >= 3 and C06 the explicit witness at r = 4. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/schur-mixed-unitary-rank-all-ranks."
   - title: "On the mixed-unitary rank of quantum channels"
     authors:
       - "Mark Girard"
@@ -50,9 +52,18 @@ sources:
     id: "arXiv:2003.14405"
     type: paper
     location: "https://arxiv.org/abs/2003.14405"
-    relationship: background
+    relationship: formalizes
     author_endorsement: n/a
-    note: "Commun. Math. Phys. 394 (2022), 919-951, doi:10.1007/s00220-022-04412-y. Establishes N <= r^2 - s + 1 (Theorem 3), N <= r^2 - r + 1 (Corollary 4), Schur-channel mixed-unitary/toroidal equivalence (Proposition 12, formalized in C01), and linear lower bounds N = 2r - 2 (Examples 10, 16, 17). Full PDF checked."
+    note: "Commun. Math. Phys. 394 (2022), 919-951, doi:10.1007/s00220-022-04412-y. Establishes N <= r^2 - s + 1 (Theorem 3), N <= r^2 - r + 1 (Corollary 4), equality of mixed-unitary and toroidal ranks for mixed-unitary Schur channels (Proposition 12, formalized in C01 via equivalence at each length), and linear lower bounds N = 2r - 2 (Examples 10, 16, 17). Example 17, equations (103)-(107), constructs a correlation matrix and its toroidal decomposition from d + 1 mutually unbiased bases in dimension d. Full PDF checked."
+  - title: "Nonsaturation of the mixed-unitary rank bound"
+    authors:
+      - "Zixuan He"
+    id: "doi:10.5281/zenodo.25145439"
+    type: paper
+    location: "https://api.datacite.org/dois/10.5281/zenodo.25145438"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Zenodo preprint, 2026-12-13. Proves N <= r^2 - r for every mixed-unitary channel of Choi rank r >= 2 (Theorem 1). Read in full, then removed by Zenodo on 2026-12-18. The linked DataCite concept record lists version 25145439 and preserves the abstract. The companion paper follows He's argument only in its written remark on this bound. The Lean proofs do not use it."
   - title: "Self-dual maps and symmetric bistochastic matrices"
     authors:
       - "Corey O'Meara"
@@ -60,9 +71,9 @@ sources:
     id: "doi:10.1080/03081087.2012.661427"
     type: paper
     location: "https://arxiv.org/abs/1210.2579"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Linear Multilinear Algebra 61 (2013), 23-34; arXiv:1210.2579v2. Theorem 5 proves a Schur channel Phi_C is mixed unitary if and only if C is a convex combination of rank-one correlation matrices, preserving weights and term count in both directions (direct antecedent of C01 alongside Girard et al. Proposition 12). Full arXiv PDF (pp. 1-11) checked directly."
+    note: "Linear Multilinear Algebra 61 (2013), 23-34; arXiv:1210.2579v2. Theorem 5 proves a Schur channel Phi_C is mixed unitary if and only if C is a convex combination of rank-one correlation matrices, preserving weights and term count in both directions. C01 adapts the diagonal matrix unit argument of Theorem 5 to prove the equivalence at each length. Full arXiv PDF (pp. 1-11) checked directly."
   - title: "Schur multipliers and mixed unitary maps"
     authors:
       - "Samuel J. Harris"
@@ -75,25 +86,62 @@ sources:
     location: "https://arxiv.org/abs/1807.06491"
     relationship: background
     author_endorsement: n/a
-    note: "J. Math. Phys. 59 (2018), 112201; arXiv:1807.06491v2. Theorem 2.2 recalls O'Meara and Pereira Theorem 5 and extends the characterization to factorizable Schur multipliers. Full arXiv PDF (pp. 1-15) checked directly."
-  - title: "Quadratic Mixed-Unitary Rank p^2 - 2p + 2 for Odd-Prime Schur Channels (unpublished companion work)"
+    note: "J. Math. Phys. 59 (2018), 112201; arXiv:1807.06491v2. Theorem 2.2 recalls O'Meara and Pereira Theorem 5; Theorem 2.3 and Remark 2.5 characterize the Schur multipliers S_C that are factorizable of degree d, that is, those for which the tensor product of S_C with the completely depolarizing channel on M_d is mixed unitary. Full arXiv PDF (pp. 1-15) checked directly."
+  - title: "Quadratic Mixed-Unitary Rank p^2 - 2p + 2 for Odd-Prime Schur Channels"
     authors:
       - "Tyler B. Hughes"
-    id: "unpublished-companion:schur-mixed-unitary-rank-odd-prime"
-    type: other
-    location: "https://mathdiscoveries.org/results/schur-mixed-unitary-rank-all-ranks"
+    id: "doi:10.5281/zenodo.25384505"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25384505"
     relationship: background
     author_endorsement: participated
-    note: "Unpublished companion work (December 2026) using p x 2p odd-prime Fourier-MUB frames to obtain N = (p - 1)^2 + 1 for odd primes p conditional on Haagerup's cyclic p-root finiteness theorem (arXiv:0803.2629, Theorem 3.5), leaving composite Choi ranks open. The present formalization uses a distinct fixed 3-dimensional seed with an all-rank lift to attain N = (r - 1)^2 + 1 unconditionally for every integer r >= 3 with zero external hypotheses, plus an explicit composite-rank r = 4 witness."
-  - title: "Nonsaturation of the mixed-unitary rank bound"
+    note: "Companion paper (2026-12-18) using p x 2p odd-prime Fourier-MUB frames to obtain N = (p - 1)^2 + 1 for odd primes p conditional on Haagerup's cyclic p-root finiteness theorem (arXiv:0803.2629, Theorem 3.5), leaving composite Choi ranks open. The present formalization uses a distinct fixed 3-dimensional seed with an all-rank lift to attain N = (r - 1)^2 + 1 unconditionally for every integer r >= 3 with zero external hypotheses, plus an explicit composite-rank r = 4 witness."
+  - title: "Exact Maximum Mixed-Unitary Rank at Choi Rank Three"
     authors:
-      - "Zixuan He"
-    id: "doi:10.5281/zenodo.25145439"
+      - "Tyler B. Hughes"
+    id: "doi:10.5281/zenodo.25371685"
     type: paper
-    location: "https://doi.org/10.5281/zenodo.25145439"
+    location: "https://doi.org/10.5281/zenodo.25371685"
+    relationship: background
+    author_endorsement: participated
+    note: "Companion paper (2026-12-18). The exact maximum mixed-unitary rank at Choi rank 3 is 5."
+  - title: "Toroidal rank (r-1)^2+1 in order 2r-1 from pairs of phase tests (rainwangphy/aftd)"
+    authors:
+      - "rainwangphy/aftd contributors"
+    id: "https://github.com/rainwangphy/aftd"
+    type: other
+    location: "https://github.com/rainwangphy/aftd/blob/efd9143ab7db0b28f6039b4f6875ce26d68bb5d5/lean/AFTD/Kb/Tcs/SchurChannelWorstMixedUnitaryRankLowerBoundAttained.lean"
     relationship: background
     author_endorsement: not-contacted
-    note: "Zenodo preprint (2026-12-13). Proves upper bound N <= r^2 - r for all Choi ranks r >= 2 without constructing lower-bound channels; paired with C05, narrows the maximum rank-only bound to [(r - 1)^2 + 1, r^2 - r] for every integer Choi rank r >= 3. Full PDF checked."
+    note: "Public note with Lean 4 source (2026-12-19; unrefereed; later than the first version of this package). States that for every r >= 2 some correlation matrix of order 2r - 1 and rank r has toroidal rank exactly (r - 1)^2 + 1. Background, not formalized in Lean here; proofs not checked and Lean code not compiled."
+  - title: "An octagon construction exceeds the proposed toroidal rank bound (r-1)^2+1 (rainwangphy/aftd-platform)"
+    authors:
+      - "rainwangphy/aftd contributors"
+    id: "https://github.com/rainwangphy/aftd-platform"
+    type: other
+    location: "https://github.com/rainwangphy/aftd-platform/blob/49ae81b866ee1ddc536bcdce0b4354ed8248865e/web/blog/2026-12-19-op-3980.json"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Public note with Lean 4 source (dated 2026-12-19; unrefereed; later than the first version of this package). States rank r and toroidal rank exactly d in every order n >= 2r - 1 - floor((r - 1)/9) for r <= d <= (r - 1)^2 + 1 + floor((r - 1)/9), which is more than (r - 1)^2 + 1 for every r >= 10. Background, not formalized in Lean here; proofs not checked and Lean code not compiled."
+  - title: "Quadratic growth of the mixed-unitary rank of quantum channels"
+    authors:
+      - "Jérôme Nicolas"
+    id: "doi:10.13140/RG.2.2.20559.52648"
+    type: paper
+    location: "https://doi.org/10.13140/RG.2.2.20559.52648"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Preprint; DOI registered 2026-12-17, before the first version of this package. It may concern the same bound; we have not been able to read it. Background, not formalized in Lean here."
+  - title: "Notes About the Carathéodory Number"
+    authors:
+      - "Imre Bárány"
+      - "Roman Karasev"
+    id: "doi:10.1007/s00454-012-9439-z"
+    type: paper
+    location: "https://arxiv.org/abs/1112.5942"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Discrete Comput. Geom. 48 (2012), 783-792; arXiv:1112.5942v1. Theorem 1.5 states the Fenchel-Bunt theorem used in the paper's written remark on He's upper bound; not used in Lean. Full arXiv PDF checked."
   - title: "The complex cut body on four labels"
     authors:
       - "Jon McBee"
@@ -103,7 +151,7 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Zenodo preprint (2026-12-13). Proves every 4 x 4 toroidal correlation matrix has toroidal rank <= 4 (Theorem 3), showing n = 4 cannot attain N = 5 at Choi rank 3. Full PDF checked."
-  - title: "Cyclic p-roots of prime lengths p and related complex Hadamard matrices"
+  - title: "Cyclic p-roots of prime length p and related complex Hadamard matrices"
     authors:
       - "Uffe Haagerup"
     id: "arXiv:0803.2629"
@@ -147,9 +195,9 @@ sources:
     id: "doi:10.1088/0305-4470/14/12/019"
     type: paper
     location: "https://doi.org/10.1088/0305-4470/14/12/019"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "I. D. Ivanovic (indexed in Crossref as I. D. Ivonovic), J. Phys. A: Math. Gen. 14 (1981), 3241-3245. Original prime-dimension quadratic-phase MUB construction used here at p = 3 (cited via Girard et al.; Crossref metadata verified, original 1981 journal text unread)."
+    note: "I. D. Ivanovic (indexed in Crossref as I. D. Ivonovic), J. Phys. A: Math. Gen. 14 (1981), 3241-3245. Its construction of p + 1 mutually unbiased bases in prime dimension p, at p = 3, is the seed seedChirp for C02. It is used as quoted in Klappenecker and Roetteler, Theorem 2, whose introduction credits the case of prime dimension to this paper and the extension to prime powers to Wootters and Fields. Crossref metadata verified. The original 1981 paper was not read."
   - title: "Optimal state-determination by mutually unbiased measurements"
     authors:
       - "William K. Wootters"
@@ -157,9 +205,19 @@ sources:
     id: "doi:10.1016/0003-4916(89)90322-9"
     type: paper
     location: "https://doi.org/10.1016/0003-4916(89)90322-9"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Annals of Physics 191 (1989), 363-381. Extension of complete sets of d + 1 mutually unbiased bases to all prime-power dimensions d (cited via Girard et al.; Crossref metadata verified, original 1989 journal text unread)."
+    note: "Annals of Physics 191 (1989), 363-381. Wootters and Fields extend complete sets of mutually unbiased bases to prime-power dimensions. Their quadratic phases at p = 3 are used in seedChirp for C02. The construction is used as quoted in Klappenecker and Roetteler, Theorem 2. Crossref metadata verified. The original 1989 paper was not read."
+  - title: "Constructions of Mutually Unbiased Bases"
+    authors:
+      - "Andreas Klappenecker"
+      - "Martin Roetteler"
+    id: "arXiv:quant-ph/0309120"
+    type: paper
+    location: "https://arxiv.org/abs/quant-ph/0309120"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "arXiv:quant-ph/0309120v1 (2003). Theorem 2 states the quadratic phases of the mutually unbiased bases for powers of odd primes, with a short proof, and credits the first proof to Wootters and Fields. At q = 3, a = t + 1 and b = j its vectors are seedChirp in C02 times 3^(-1/2). Example 1 lists these bases. Read in full."
   - title: "Mutually Unbiased Bases and The Complementarity Polytope"
     authors:
       - "Ingemar Bengtsson"
@@ -180,30 +238,17 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "arXiv:1506.06738v1 (2015). Harmonic-analysis study of biunimodular vectors for general unitary matrices (arXiv metadata and abstract verified directly)."
-  - title: "Notes About the Carathéodory Number"
-    authors:
-      - "Imre Bárány"
-      - "Roman Karasev"
-    id: "doi:10.1007/s00454-012-9439-z"
-    type: paper
-    location: "https://arxiv.org/abs/1112.5942"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "Discrete Comput. Geom. 48 (2012), 783-792; arXiv:1112.5942v1. Theorem 1.5 states the Fenchel-Bunt theorem used in the paper's written remark on He's upper bound; not used in Lean. Full arXiv PDF checked."
-  - title: "Quadratic growth of the mixed-unitary rank of quantum channels"
-    authors:
-      - "Jérôme Nicolas"
-    id: "doi:10.13140/RG.2.2.20559.52648"
-    type: paper
-    location: "https://doi.org/10.13140/RG.2.2.20559.52648"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "Preprint; DOI registered 2026-12-17, before the first version of this package. It may concern the same bound; we have not been able to read it. Background, not formalized in Lean here."
 
 related_formalizations:
   - id: "https://github.com/facebookresearch/atlas-lean/pull/45897"
     relationship: independent
     note: "Independent open Lean 4 PR formalizing the Girard et al. Theorem 3 upper bound N <= r^2 - s + 1. This package neither imports nor references that code and proves the unconditional quadratic lower-bound family (r - 1)^2 + 1 for every integer Choi rank r >= 3."
+  - id: "https://github.com/rainwangphy/aftd"
+    relationship: other
+    note: "Later public Lean 4 source (2026-12-19; not refereed; not compiled here). It states the same toroidal-rank value (r - 1)^2 + 1 at rank r in order 2r - 1 for every r >= 2, with a different construction. This package neither imports nor references that code."
+  - id: "https://github.com/rainwangphy/aftd-platform"
+    relationship: other
+    note: "Later public note with Lean 4 source (dated 2026-12-19; not refereed; not compiled here). It states toroidal ranks up to (r - 1)^2 + 1 + floor((r - 1)/9), more than the value proved here for every r >= 10. This package neither imports nor references that code."
 
 status:
   scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the SchurMixedUnitaryRankAllRanks library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 6 Palomar Comparator specification sorry placeholders). Proves all 6 of 6 compared claims unconditionally in pure-kernel Lean 4 with zero external hypotheses. Verify.lean runs 126 explicit axiom queries covering all 16 specification definitions, all 6 compared theorems, and all 104 supporting public declarations."
@@ -216,7 +261,7 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -232,7 +277,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Checked via SchurMixedUnitaryRankAllRanks/Verify.lean and SchurMixedUnitaryRankAllRanks/Sanity.lean (126 explicit axiom queries in Verify.lean covering all 16 specification definitions, all 6 compared theorems, and all 104 supporting public declarations; 37 public Sanity theorems covering affirmative and negative tests for all 16 specification definitions in Challenge.lean plus 5 explicit hypothesis-satisfiability witnesses for all 5 binder-bearing compared theorems; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 6 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in SchurMixedUnitaryRankAllRanks/fidelity.json maps and compares all 6 formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references, domain-model checks for all 16 definitions, and all 21 footgun signoffs (0 blocking reds, 6/6 claims exact, 16/16 domain-model checks exact, 0 external hypotheses). No human mathematician has yet refereed the proof."
+  notes: "Checked via SchurMixedUnitaryRankAllRanks/Verify.lean and SchurMixedUnitaryRankAllRanks/Sanity.lean (126 explicit axiom queries in Verify.lean covering all 16 specification definitions, all 6 compared theorems, and all 104 supporting public declarations; 37 public Sanity theorems covering affirmative and negative tests for all 16 specification definitions in Challenge.lean plus 5 explicit hypothesis-satisfiability witnesses for all 5 binder-bearing compared theorems; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 6 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in SchurMixedUnitaryRankAllRanks/fidelity.json maps and compares all 6 formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references, domain-model checks for all 16 definitions, and all 21 footgun signoffs (6/6 claims exact, 16/16 domain-model checks exact, 0 external hypotheses). No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "SchurMixedUnitaryRankAllRanks"
@@ -241,7 +286,7 @@ alignment:
       lean: "SchurMixedUnitaryRankAllRanks.schur_mixed_unitary_iff_toroidal"
       module: "Challenge"
       status: proved
-      note: "Unconditional equivalence between length-N mixed-unitary decompositions of a Schur channel X |-> hadamard B X and length-N toroidal decompositions of its correlation matrix B (Girard et al., arXiv:2003.14405, Proposition 12)."
+      note: "For all natural n and N and every n x n complex correlation matrix B, the Schur channel X |-> hadamard B X admits a mixed-unitary decomposition of length N if and only if B admits a toroidal decomposition of length N (length-specific form of Girard et al., arXiv:2003.14405, Proposition 12). Both decompositions require strictly positive real weights summing to 1. The toroidal terms are outer products x x* of unimodular vectors. Each has rank one for n >= 1 and rank zero under the empty-matrix convention for n = 0."
     - source: "C02 (Challenge.lean)"
       lean: "SchurMixedUnitaryRankAllRanks.lifted_atoms_unimodular_and_exhaustive"
       module: "Challenge"

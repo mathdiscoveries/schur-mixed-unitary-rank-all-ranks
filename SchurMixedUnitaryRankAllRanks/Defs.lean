@@ -41,9 +41,10 @@ def HasMixedUnitaryDecomp {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ) (N : ℕ) :
     (∀ X : Matrix (Fin n) (Fin n) ℂ,
       hadamard B X = ∑ a : Fin N, (w a : ℂ) • (U a * X * (U a)ᴴ))
 
-/-- A matrix `B` admits a toroidal decomposition of length `N`: a convex
-combination with strictly positive weights of rank-1 unimodular outer products
-`x_a x_a^*`. -/
+/-- A toroidal decomposition of length `N` expresses `B` as a convex combination of
+`N` outer products `x_a x_a^*` of unimodular vectors with strictly positive weights.
+Each outer product has rank one for `n ≥ 1`. Under the empty-matrix convention
+for `n = 0`, each has rank zero. -/
 def HasToroidalDecomp {n : ℕ} (B : Matrix (Fin n) (Fin n) ℂ) (N : ℕ) : Prop :=
   ∃ (w : Fin N → ℝ) (x : Fin N → Fin n → ℂ),
     (∀ a, 0 < w a) ∧

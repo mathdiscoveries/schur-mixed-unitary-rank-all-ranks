@@ -13,8 +13,8 @@ Proves unconditionally for every integer `r ≥ 3` (zero external hypotheses):
 1. `lifted_atoms_unimodular_and_exhaustive` (Theorem 2): all `6 · 2^(r - 3)` lifted phase rays
    are unimodular, distinct, and exhaust `𝕋^{2r} ∩ range (liftedFrame r)ᴴ`.
 2. `lifted_span_finrank_eq` (Theorem 3): exact real span dimension `(r - 1)² + 1` of the
-   `6 · 2^(r - 3)` lifted rank-1 correlation atoms via a 3-layer block filtration and row-projector
-   codimension `2r - 2`.
+   `6 · 2^(r - 3)` lifted rank-1 correlation atoms via a 3-layer block filtration and
+   a codimension bound of at least `2r - 2` from the column outer products.
 3. `liftedChannelMatrix_ranks` (Theorem 4): every strictly positive probability mixture
    `B = liftedChannelMatrix r w` is a correlation matrix with `B.rank = r` and
    `(hadamard B (B.map star)).rank = 2 * r - 1`.
@@ -500,7 +500,7 @@ theorem lifted_atoms_unimodular_and_exhaustive (r : ℕ) (hr : 3 ≤ r) :
     dsimp [x']
     rw [hv'_eq]
 
-/-! ### Section 3: Row-projector span (`2r - 1`) and upper bound `dim H ≤ (r - 1)² + 1` -/
+/-! ### Section 3: Span of the column outer products (`2r - 1`) and upper bound `dim H ≤ (r - 1)² + 1` -/
 
 lemma liftedFrame_conj_vecMulVec (r : ℕ) (c : Fin r → ℂ) :
     (liftedFrame r)ᴴ * Matrix.vecMulVec c (star c) * liftedFrame r =
@@ -658,7 +658,7 @@ noncomputable def hermEquiv (r : ℕ) :
 lemma finrank_hermSubmodule (r : ℕ) : Module.finrank ℝ (hermSubmodule r) = r * r := by
   rw [(hermEquiv r).finrank_eq, Module.finrank_pi, Fintype.card_prod, Fintype.card_fin]
 
-/-- Rank-1 Hermitian row projector `P_μ = q_μ q_μ^*` of column `μ` of `liftedFrame r`. -/
+/-- Rank-one Hermitian outer product `P_μ = q_μ q_μ^*` of column `μ` of `liftedFrame r`. -/
 noncomputable def rowProj (r : ℕ) (μ : Fin (2 * r)) : Matrix (Fin r) (Fin r) ℂ :=
   Matrix.vecMulVec (fun i => liftedFrame r i μ) (star fun i => liftedFrame r i μ)
 

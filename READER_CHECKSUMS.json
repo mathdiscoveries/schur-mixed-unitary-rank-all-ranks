@@ -1,45 +1,493 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
   "files": [
     {
-      "path": ".zenodo.json",
-      "source_sha256": "ed995c527f54ff580b7a335276a049f5f0bbe1cac11a180bae3112ff2395be68",
-      "source_lines": 83,
-      "reader_sha256": "dc845e0735b2468fde1b57441b8c3bdd25bf093a8b39e6ba27020e0a016c4c17",
-      "reader_lines": 98,
+      "path": "CITATION.cff",
+      "source_sha256": "521a9ed707612c5b416b5de6e99e4694e9c9cded3ce2045bad1e485e54063b13",
+      "source_lines": 24,
+      "reader_sha256": "d860928446ce236695570e9092ce1e3d2e1fe07616d781273c23f300659b10b5",
+      "reader_lines": 25,
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "Challenge.lean",
+      "source_sha256": "c5baf3180b2ab25da39dc09604d0cabe0fe98ed1c833a6cca79ba610ccd49ca7",
+      "source_lines": 227,
+      "reader_sha256": "c5baf3180b2ab25da39dc09604d0cabe0fe98ed1c833a6cca79ba610ccd49ca7",
+      "reader_lines": 227,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "7240924b9a9115c9d128371d7a8c4cf28b19485d86b56125a13a99a4a00cd575",
+      "dossier_code_sha256": "958a2ccd73e5160a4273ed891b42d43e5e568c77d2a0c3cfd94847dc0f22553b",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "README.md",
-      "source_sha256": "a65074e055cd15b63b79cb576b51b66bc532d9f01ea6f0338897dea3ff63c5b4",
-      "source_lines": 41,
-      "reader_sha256": "bceb13ba5a4fca7be998986b8598e0eb77d10a2ae8298433ae66b93d3693c751",
-      "reader_lines": 45,
+      "source_sha256": "8b4a8ca38b0d1c21eae319f342ac4e40a444c721f3fac0107d2fcccd6cb3c530",
+      "source_lines": 49,
+      "reader_sha256": "132fd9115667237267f66b08ad1881dcdb87ab5e90751e91317b60e125357268",
+      "reader_lines": 51,
       "summary": "reader checksum note added"
     },
     {
+      "path": "SchurMixedUnitaryRankAllRanks/Defs.lean",
+      "source_sha256": "493f3e4b141513e6edc9e2b3dc6de361fd17f2a916cfc93553736b244ca3d3e8",
+      "source_lines": 134,
+      "reader_sha256": "493f3e4b141513e6edc9e2b3dc6de361fd17f2a916cfc93553736b244ca3d3e8",
+      "reader_lines": 134,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "9b8995582e38040e1fa44fb357a6e6260f6297d45e03ad28bfca382e645f6f9e",
+      "dossier_code_sha256": "d13dc3c0407b5d458303227984fb19bece9c208a6b6771478eba729517d3b889",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchurMixedUnitaryRankAllRanks/LiftedFrame.lean",
+      "source_sha256": "5a0953cb6b573de13a6eb62308a7a9068030412baff96759b66a200aa7e4e80f",
+      "source_lines": 2524,
+      "reader_sha256": "5a0953cb6b573de13a6eb62308a7a9068030412baff96759b66a200aa7e4e80f",
+      "reader_lines": 2524,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "bfbde2e7ace3c77aa388fbe9201e47b0458bde8aa54d09249901ecda9cdf8a97",
+      "dossier_code_sha256": "8aad9e731cba7329cb145601756f74855e2c57c0adc90c2af3e69654577d4c33",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "mod_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ],
+        [
+          442,
+          false,
+          "mod_doc"
+        ],
+        [
+          452,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          492,
+          false,
+          "decl_doc"
+        ],
+        [
+          501,
+          false,
+          "decl_doc"
+        ],
+        [
+          584,
+          false,
+          "decl_doc"
+        ],
+        [
+          589,
+          false,
+          "decl_doc"
+        ],
+        [
+          594,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          774,
+          false,
+          "decl_doc"
+        ],
+        [
+          1064,
+          false,
+          "decl_doc"
+        ],
+        [
+          1191,
+          false,
+          "decl_doc"
+        ],
+        [
+          1221,
+          false,
+          "mod_doc"
+        ],
+        [
+          1221,
+          false,
+          "decl_doc"
+        ],
+        [
+          1226,
+          false,
+          "decl_doc"
+        ],
+        [
+          1241,
+          false,
+          "decl_doc"
+        ],
+        [
+          1255,
+          false,
+          "decl_doc"
+        ],
+        [
+          1386,
+          false,
+          "decl_doc"
+        ],
+        [
+          1434,
+          false,
+          "decl_doc"
+        ],
+        [
+          1720,
+          false,
+          "decl_doc"
+        ],
+        [
+          1736,
+          false,
+          "mod_doc"
+        ],
+        [
+          1736,
+          false,
+          "decl_doc"
+        ],
+        [
+          1752,
+          false,
+          "decl_doc"
+        ],
+        [
+          2203,
+          false,
+          "decl_doc"
+        ],
+        [
+          2214,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchurMixedUnitaryRankAllRanks/SeedP3.lean",
+      "source_sha256": "f8b7317ed5b01a172d35d7657f9338b7afeb3727144fcd0b561882f474ed6dda",
+      "source_lines": 700,
+      "reader_sha256": "f8b7317ed5b01a172d35d7657f9338b7afeb3727144fcd0b561882f474ed6dda",
+      "reader_lines": 700,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "37b489168afd44d6bd8a9694ff915fa956461ec6d3f8d3f66f26fccad46b49fc",
+      "dossier_code_sha256": "6154fe8900908f2e0c609c24bd7f6c4199e4610effc4061d0c03007a8a07b8a9",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          96,
+          false,
+          "mod_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ],
+        [
+          419,
+          false,
+          "mod_doc"
+        ],
+        [
+          419,
+          false,
+          "decl_doc"
+        ],
+        [
+          457,
+          false,
+          "decl_doc"
+        ],
+        [
+          555,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "SchurMixedUnitaryRankAllRanks/fidelity.json",
-      "source_sha256": "fffd866da6c2de51a4f82ddd6ba86cdca6a13643ff4a42c2c121a762b1cacedf",
-      "source_lines": 536,
-      "reader_sha256": "69b331cf450e221ad76e2d6326fabbc9306c51d8272fefc3a39f11861a06c4fb",
-      "reader_lines": 462,
+      "source_sha256": "bfd1058174d2ef269cb748208380b8955ec80a2f1d00154ed717dbfe4d375f91",
+      "source_lines": 398,
+      "reader_sha256": "65347353dd64d4167db1ae617c58161baf062b83f7097e1c96e2a6b179904f85",
+      "reader_lines": 380,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "SchurMixedUnitaryRankAllRanks/receipt.json",
-      "source_sha256": "fd8a164a6b2d9e9bc4b0f6c816cd0c3e4c423e620978b2c0f4c37567d2353c44",
-      "source_lines": 2038,
-      "reader_sha256": "52fcc0edd19cf899f9c5371f4a16715572fa57c3dccd3f425b1a0edfb0420ef5",
-      "reader_lines": 1891,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "source_sha256": "2f6c868db89b48b9411822bc4f9e51816b0607b18c514187eee3060f5bfe2ec5",
+      "source_lines": 2093,
+      "reader_sha256": "3fea92baf1f1be1c051e0cfb2dfe9417828b365b5c81470435ce89e42a5ac7d9",
+      "reader_lines": 1885,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "86cd45a696e409cec79d88090512105b5abf69bcf8f57a22e75bfd3f15a4a67d",
-      "source_lines": 250,
-      "reader_sha256": "a19e2515963bb2078faf4031cfd262d14cbc2a01b359ac7af5e8f84cd00a3eac",
-      "reader_lines": 269,
+      "source_sha256": "2193bcd1493a21b1bd3a275c2fd9d7b9869cd20eb182bdfa49cdc5b7823e980e",
+      "source_lines": 314,
+      "reader_sha256": "2820a7b4e09a4816381fa1f2e50972bfdd91ac8bdb4a1b97b2427d5ccbd38358",
+      "reader_lines": 314,
       "summary": "standalone reader metadata export"
     },
     {
@@ -49,13 +497,6 @@
       "reader_sha256": "c626776b0bc04b03d3e38b4bccf06c4bf21e9c5141684560c743fce50f4b6b84",
       "reader_lines": 117,
       "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "CITATION.cff",
-      "source_sha256": "521a9ed707612c5b416b5de6e99e4694e9c9cded3ce2045bad1e485e54063b13",
-      "source_lines": 24,
-      "reader_sha256": "d860928446ce236695570e9092ce1e3d2e1fe07616d781273c23f300659b10b5",
-      "reader_lines": 25
     }
   ]
 }

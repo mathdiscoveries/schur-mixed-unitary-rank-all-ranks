@@ -1,7 +1,7 @@
 {
   "title": "SchurMixedUnitaryRankAllRanks: Unconditional Quadratic Mixed-Unitary Rank (r - 1)^2 + 1 at Every Choi Rank r >= 3",
   "upload_type": "software",
-  "description": "Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization establishing unconditionally, with zero external hypotheses, that for every integer Choi rank r >= 3 (prime and composite alike) there exists a strictly positive rational probability weight vector w yielding a 2r x 2r Schur channel Phi_{B_w} of Choi rank r, Kraus operator-system dimension s = 2r - 1, and exact mixed-unitary rank N = (r - 1)^2 + 1 = r^2 - 2r + 2, together with an explicit rational-weight witness (1, 2, ..., 12)/78 attaining exact mixed-unitary rank 10 at the first composite Choi rank r = 4 (s = 7). Proves all 6 of 6 tracked compared statements (2 core theorems plus 4 supporting statements) unconditionally in Solution.lean and the SchurMixedUnitaryRankAllRanks library with zero sorry outside Challenge.lean, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only. The 6 unconditional tracked statements cover Girard et al.'s Schur-toroidal equivalence (following O'Meara and Pereira, Theorem 5), exact classification of the 6 * 2^(r - 3) unimodular phase rays of the lifted p = 3 frame (avoiding general prime-length cyclic-root finiteness), exact real span dimension (r - 1)^2 + 1 via a three-layer projection decomposition, exact Choi rank r and operator-system dimension 2r - 1 for every strictly positive probability mixture, the all-ranks existence theorem, and the explicit r = 4 witness. Paired with Zixuan He's upper bound N <= r^2 - r (10.5281/zenodo.25145439), this pins the maximum mixed-unitary rank among Choi-rank-r channels to [(r - 1)^2 + 1, r^2 - r] for every integer r >= 3. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/schur-mixed-unitary-rank-all-ranks",
+  "description": "Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization establishing unconditionally, with zero external hypotheses, that for every integer Choi rank r >= 3 (prime and composite alike) there exists a strictly positive rational probability weight vector w yielding a 2r x 2r Schur channel Phi_{B_w} of Choi rank r, Kraus operator-system dimension s = 2r - 1, and exact mixed-unitary rank N = (r - 1)^2 + 1 = r^2 - 2r + 2, together with an explicit rational-weight witness (1, 2, ..., 12)/78 attaining exact mixed-unitary rank 10 at the first composite Choi rank r = 4 (s = 7). Proves all 6 of 6 tracked compared statements (2 core theorems plus 4 supporting statements) unconditionally in Solution.lean and the SchurMixedUnitaryRankAllRanks library with zero sorry outside Challenge.lean, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only. The 6 unconditional tracked statements cover Girard et al.'s Schur-toroidal equivalence (following O'Meara and Pereira, Theorem 5), exact classification of the 6 * 2^(r - 3) unimodular phase rays of the lifted p = 3 frame (avoiding general prime-length cyclic-root finiteness), exact real span dimension (r - 1)^2 + 1 via a three-layer projection decomposition, exact Choi rank r and operator-system dimension 2r - 1 for every strictly positive probability mixture, the all-ranks existence theorem, and the explicit r = 4 witness. Paired with Zixuan He's upper bound N <= r^2 - r, this places the maximum mixed-unitary rank among Choi-rank-r channels in [(r - 1)^2 + 1, r^2 - r] for every integer r >= 3; the exact maximum at Choi rank 3 is 5 (10.5281/zenodo.25371685). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/schur-mixed-unitary-rank-all-ranks",
   "creators": [
     {
       "name": "Hughes, Tyler B.",
@@ -35,7 +35,22 @@
       "scheme": "url"
     },
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25145439",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://api.datacite.org/dois/10.5281/zenodo.25145438",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
       "identifier": "https://arxiv.org/abs/1210.2579",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/03081087.2012.661427",
       "relation": "references",
       "scheme": "url"
     },
@@ -45,7 +60,7 @@
       "scheme": "url"
     },
     {
-      "identifier": "https://doi.org/10.5281/zenodo.25145439",
+      "identifier": "https://doi.org/10.1063/1.5066242",
       "relation": "references",
       "scheme": "url"
     },
@@ -85,14 +100,34 @@
       "scheme": "url"
     },
     {
-      "identifier": "https://doi.org/10.1080/03081087.2012.661427",
+      "identifier": "https://doi.org/10.5281/zenodo.25384505",
       "relation": "references",
-      "resource_type": "publication-article"
+      "scheme": "url"
     },
     {
-      "identifier": "https://doi.org/10.1063/1.5066242",
+      "identifier": "https://doi.org/10.5281/zenodo.25371685",
       "relation": "references",
-      "resource_type": "publication-article"
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.13140/RG.2.2.20559.52648",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00454-012-9439-z",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/rainwangphy/aftd",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/rainwangphy/aftd-platform",
+      "relation": "references",
+      "scheme": "url"
     }
   ]
 }
